@@ -59,6 +59,7 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   min-height: 100dvh;
+  isolation: isolate;
 }
 
 ::selection { background: color-mix(in srgb, var(--sun) 35%, transparent); }
@@ -527,6 +528,65 @@ dialog.sheet::backdrop { background: rgb(30 20 10 / 0.35); backdrop-filter: blur
   0% { opacity: 1; transform: translate(0, 0) rotate(0); }
   85% { opacity: 1; }
   100% { opacity: 0; transform: translate(var(--drift), 105vh) rotate(var(--spin)); }
+}
+
+/* Animated isometric backdrop */
+.backdrop {
+  /* Lively on the home, join and lobby screens; calmer once a game is running. */
+  --px: 0; --py: 0; --grid: 0.2; --cube: 0.75;
+  position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+}
+.iso-grid {
+  position: absolute; inset: -120px;
+  background-color: var(--ink);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='46.188'%3E%3Cpath d='M0 0L80 46.188M0 46.188L80 0M0 0V46.188M40 0V46.188' stroke='black' stroke-width='1' fill='none'/%3E%3C/svg%3E") 0 0 / 80px 46.188px repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='46.188'%3E%3Cpath d='M0 0L80 46.188M0 46.188L80 0M0 0V46.188M40 0V46.188' stroke='black' stroke-width='1' fill='none'/%3E%3C/svg%3E") 0 0 / 80px 46.188px repeat;
+  opacity: var(--grid);
+  transition: opacity 1.2s ease;
+  animation: iso-drift 45s linear infinite;
+}
+.iso-wrap {
+  /* Fade the grid out behind the content column so text stays calm. */
+  position: absolute; inset: 0;
+  -webkit-mask: radial-gradient(ellipse 55% 62% at 50% 45%, transparent 30%, #000 100%);
+  mask: radial-gradient(ellipse 55% 62% at 50% 45%, transparent 30%, #000 100%);
+}
+.cube {
+  position: absolute; z-index: 1; translate: -50% -50%;
+  opacity: var(--cube);
+  transition: opacity 1.2s ease;
+  animation-name: cube-float; animation-timing-function: ease-in-out; animation-iteration-count: infinite;
+}
+.cube svg {
+  width: 100%; height: 100%; display: block;
+  transform: translate(calc(var(--px) * var(--depth) * 6px), calc(var(--py) * var(--depth) * 6px));
+  transition: transform 0.8s var(--ease-out);
+}
+.cube .face { fill: var(--tone); }
+.cube .top { fill-opacity: 0.18; }
+.cube .left { fill-opacity: 0.32; }
+.cube .right { fill-opacity: 0.5; }
+.cube .edge { fill: none; stroke: var(--tone); stroke-opacity: 0.55; stroke-width: 1.5; stroke-linejoin: round; }
+.tone-krillion { --tone: var(--krillion); }
+.tone-chainle { --tone: var(--chainle); }
+.tone-sun { --tone: var(--sun); }
+:root[data-scene="game"] .backdrop { --grid: 0.06; --cube: 0.22; }
+:root[data-scene="game"] .cube.extra { opacity: 0; }
+@media (prefers-color-scheme: dark) {
+  .backdrop { --grid: 0.22; --cube: 0.6; }
+  :root[data-scene="game"] .backdrop { --grid: 0.07; --cube: 0.18; }
+}
+@media (max-width: 760px) {
+  .backdrop { --cube: 0.45; }
+  :root[data-scene="game"] .backdrop { --cube: 0.14; }
+  .cube { scale: 0.7; }
+  .cube.extra, .cube.wide-only { display: none; }
+  .iso-wrap { -webkit-mask: radial-gradient(ellipse 80% 60% at 50% 45%, transparent 35%, #000 100%); mask: radial-gradient(ellipse 80% 60% at 50% 45%, transparent 35%, #000 100%); }
+}
+@keyframes iso-drift { to { transform: translate(80px, 46.188px); } }
+@keyframes cube-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-14px) rotate(4deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
