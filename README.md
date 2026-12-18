@@ -26,6 +26,9 @@ The app creates its tables on the first request (from `db/schema.sql`), so a new
    - `CREATE_ROOM_KEY` (optional): if set, only people who know it can host rooms
 4. Deploy. In the project's **Settings → Functions**, set the region to match your Supabase region.
 
+After deploying, open `/api/health` on your site. It says `connected`, or names the setup problem (wrong password,
+unreachable host, missing variable) without showing any settings.
+
 Any Postgres works (Neon from the Vercel marketplace is fine too).
 
 ## How it works
