@@ -8,20 +8,23 @@ Private, password-protected word games for up to 10 friends per room. A host cre
 ```bash
 cp .env.example .env.local   # set DATABASE_URL and SESSION_SECRET
 npm install
-npm run db:migrate           # applies db/schema.sql
 npm run dev
 ```
 
-Tests (`npm test`) need a Postgres reachable at `DATABASE_URL` (defaults to `postgres://mashle:mashle@localhost:5432/mashle`).
+The app creates its tables on the first request (from `db/schema.sql`), so a new database needs no setup.
+`npm run db:migrate` does the same by hand. Tests (`npm test`) need a Postgres at `DATABASE_URL`
+(defaults to `postgres://mashle:mashle@localhost:5432/mashle`).
 
 ## Deploy on Vercel
 
-1. Create a free Supabase project. Under **Connect**, copy the **Transaction pooler** connection string (port 6543).
-2. Run `DATABASE_URL="<that string>" npm run db:migrate` once.
-3. Import this repo in Vercel and set the environment variables:
+1. Create a free project at supabase.com. Pick the region closest to you, and note the database password.
+2. In Supabase, open **Connect** and copy the **Transaction pooler** connection string (port 6543). Put your database
+   password in place of `[YOUR-PASSWORD]`.
+3. In Vercel, **Add New → Project**, import `mashle` from GitHub, and add these environment variables:
    - `DATABASE_URL`: the pooler connection string
-   - `SESSION_SECRET`: output of `openssl rand -hex 32`
-   - `CREATE_ROOM_KEY` (optional): if set, only people with this key can host rooms
+   - `SESSION_SECRET`: any long random string (40+ characters, e.g. from a password manager)
+   - `CREATE_ROOM_KEY` (optional): if set, only people who know it can host rooms
+4. Deploy. In the project's **Settings → Functions**, set the region to match your Supabase region.
 
 Any Postgres works (Neon from the Vercel marketplace is fine too).
 

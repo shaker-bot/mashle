@@ -1,9 +1,11 @@
+import { ensureSchema } from "@/lib/db";
 import { answer } from "@/lib/rooms";
 import { errorResponse } from "@/lib/errors";
 import { body, session, type Ctx } from "@/lib/http";
 
 export async function POST(req: Request, { params }: Ctx) {
   try {
+    await ensureSchema();
     const { code } = await params;
     const b = await body(req);
     await answer(session(req), code, { round: b.round, answer: b.answer });

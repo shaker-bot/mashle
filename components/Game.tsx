@@ -241,8 +241,8 @@ function Finished({ state, token, refresh }: Props) {
   return (
     <div className="round">
       <p className="eyebrow">Winner</p>
-      <h1 className="clue">{winners.join(" & ")}</h1>
-      <p className="hint" style={{ marginBottom: 24 }}>{top.toLocaleString()} points</p>
+      <h1 className="clue" style={{ marginBottom: 6 }}>{winners.join(" & ")}</h1>
+      <p className="hint">{top.toLocaleString()} points</p>
       <Standings state={state} />
       <div className="footer-actions">
         {state.you.isHost ? (

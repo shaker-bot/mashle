@@ -212,3 +212,5 @@ dialog.sheet::backdrop { background: rgb(0 0 0 / 0.4); }
 .results .meter { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--accent); }
 .best-link { margin-top: 16px; }
 .best-link strong { font-family: var(--font-display), serif; font-size: 1.2rem; font-weight: 600; color: var(--accent); }
+
+.offline { position: sticky; top: 0; z-index: 5; margin: -16px 0 16px; padding: 8px 12px; background: var(--ink); color: var(--paper); font-size: 0.85rem; border-radius: var(--radius); }

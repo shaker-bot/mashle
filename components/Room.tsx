@@ -47,19 +47,34 @@ export function Room({ code }: { code: string }) {
     return <p className="hint">{error ? error.message : "Loading room…"}</p>;
   }
 
+  const offline =
+    error && error.status !== 401 && error.status !== 404 ? (
+      <p className="offline" role="status">
+        Connection lost. Reconnecting…
+      </p>
+    ) : null;
+
   if (state.phase === "lobby") {
     return (
-      <Lobby
-        state={state}
-        token={token}
-        refresh={refresh}
-        onLeft={() => {
-          clearSession(code);
-          router.push("/");
-        }}
-      />
+      <>
+        {offline}
+        <Lobby
+          state={state}
+          token={token}
+          refresh={refresh}
+          onLeft={() => {
+            clearSession(code);
+            router.push("/");
+          }}
+        />
+      </>
     );
   }
 
-  return <Game state={state} token={token} refresh={refresh} />;
+  return (
+    <>
+      {offline}
+      <Game state={state} token={token} refresh={refresh} />
+    </>
+  );
 }
