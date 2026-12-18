@@ -4,6 +4,8 @@ import { useState } from "react";
 import { ModePicker } from "./ModePicker";
 import { RoundsStepper } from "./RoundsStepper";
 import { Rules } from "./Rules";
+import { Avatar } from "./Avatar";
+import { RoomCode } from "./RoomCode";
 import { api } from "@/lib/client";
 import { MAX_PLAYERS, MODE_NAMES, type Mode } from "@/lib/game";
 import type { RoomState } from "@/lib/rooms";
@@ -42,18 +44,20 @@ export function Lobby({ state, token, refresh, onLeft }: { state: RoomState; tok
 
   return (
     <div className={`mode-${state.mode}`}>
-      <p className="eyebrow">Room code</p>
-      <div className="row" style={{ justifyContent: "space-between", marginTop: 6 }}>
-        <div className="room-code">{state.code}</div>
-        <button type="button" className="btn btn-ghost btn-small" onClick={copyLink}>
-          {copied ? "Link copied" : "Copy invite link"}
-        </button>
+      <div className="enter">
+        <p className="eyebrow">Room code</p>
+        <div className="room-head">
+          <RoomCode code={state.code} />
+          <button type="button" className="btn btn-ghost btn-small" onClick={copyLink}>
+            {copied ? "✓ Link copied" : "Copy invite link"}
+          </button>
+        </div>
+        <p className="hint" style={{ marginTop: 10 }}>Send the link or code, and tell people the password separately.</p>
       </div>
-      <p className="hint" style={{ marginTop: 8 }}>Send the link or code, and tell people the password separately.</p>
 
-      <div className="lobby-grid" style={{ marginTop: 32 }}>
-        <div>
-          <section className="panel">
+      <div className="lobby-grid" style={{ marginTop: 28 }}>
+        <div className="enter enter-2">
+          <section className="panel panel-accent">
             <div className="panel-head">
               <h2>How {MODE_NAMES[state.mode]} works</h2>
               <span className="eyebrow">{state.totalRounds} rounds</span>
@@ -76,7 +80,7 @@ export function Lobby({ state, token, refresh, onLeft }: { state: RoomState; tok
           </section>
         </div>
 
-        <div className="lobby-side">
+        <div className="lobby-side enter enter-1">
           <section className="panel">
             <div className="panel-head">
               <h2>Players</h2>
@@ -85,7 +89,10 @@ export function Lobby({ state, token, refresh, onLeft }: { state: RoomState; tok
             <ul className="players">
               {state.players.map((p) => (
                 <li key={p.id}>
-                  <span className={`dot ${p.online ? "" : "off"}`} title={p.online ? "Here" : "Away"} />
+                  <span className="avatar-wrap" title={p.online ? "Here" : "Away"}>
+                    <Avatar name={p.name} />
+                    <span className={`dot ${p.online ? "live" : "off"}`} />
+                  </span>
                   <span className="name">
                     {p.name} {p.id === state.you.id && <span className="you">(you)</span>}
                   </span>
@@ -97,19 +104,25 @@ export function Lobby({ state, token, refresh, onLeft }: { state: RoomState; tok
                   )}
                 </li>
               ))}
+              {state.players.length < MAX_PLAYERS && (
+                <li className="empty-seat">
+                  <span className="avatar avatar-md">+</span>
+                  <span className="name">{state.players.length < 2 ? "Waiting for friends to join" : "Room for more"}</span>
+                </li>
+              )}
             </ul>
             <div style={{ marginTop: 20 }}>
               {host ? (
-                <button type="button" className="btn btn-accent btn-block" disabled={busy} onClick={() => act("start")}>
+                <button type="button" className="btn btn-accent btn-block btn-big" disabled={busy} onClick={() => act("start")}>
                   Start {MODE_NAMES[state.mode]}
                 </button>
               ) : (
-                <p className="notice">Waiting for the host to start the game.</p>
+                <p className="notice waiting">Waiting for the host to start the game</p>
               )}
             </div>
           </section>
           {error && <p className="error" role="alert" style={{ marginTop: 12 }}>{error}</p>}
-          <div className="footer-actions">
+          <div className="footer-actions" style={{ marginTop: 4 }}>
             <button type="button" className="btn-link" onClick={async () => (await act("leave")) && onLeft()}>
               Leave room
             </button>

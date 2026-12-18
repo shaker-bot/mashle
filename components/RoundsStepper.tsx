@@ -8,7 +8,9 @@ export function RoundsStepper({ value, onChange, disabled }: { value: number; on
       <button type="button" aria-label="Fewer rounds" disabled={disabled || value <= MIN_ROUNDS} onClick={() => onChange?.(value - 1)}>
         −
       </button>
-      <output aria-live="polite">{value}</output>
+      <output aria-live="polite">
+        <span key={value}>{value}</span>
+      </output>
       <button type="button" aria-label="More rounds" disabled={disabled || value >= MAX_ROUNDS} onClick={() => onChange?.(value + 1)}>
         +
       </button>

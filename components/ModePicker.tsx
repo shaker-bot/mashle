@@ -18,6 +18,11 @@ export function ModePicker({ value, onChange, disabled }: { value: Mode; onChang
           <div className="mode-name">{MODE_NAMES[m]}</div>
           <div className="mode-desc">{MODE_TAGLINES[m]}</div>
           <div className="mode-meta">{SECONDS_PER_ROUND[m]} seconds a round</div>
+          <span className="mode-check" aria-hidden>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M3.5 8.5l3 3 6-7" />
+            </svg>
+          </span>
         </button>
       ))}
     </div>

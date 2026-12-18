@@ -52,7 +52,10 @@ export function JoinForm({ fixedCode, onJoined }: { fixedCode?: string; onJoined
         <input id="join-pw" type="password" value={password} autoComplete="current-password" onChange={(e) => setPassword(e.target.value)} required />
       </div>
       {error && <p className="error" role="alert">{error}</p>}
-      <button className="btn" disabled={busy}>{busy ? "Joining…" : "Join room"}</button>
+      <button className="btn btn-big" disabled={busy}>
+        {busy && <span className="spinner" aria-hidden />}
+        {busy ? "Joining…" : "Join room"}
+      </button>
     </form>
   );
 }
