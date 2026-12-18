@@ -4,10 +4,9 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { JoinForm } from "./JoinForm";
 import { Lobby } from "./Lobby";
-import { RulesButton } from "./Rules";
+import { Game } from "./Game";
 import { useRoom } from "./useRoom";
 import { clearSession, loadSession } from "@/lib/client";
-import { MODE_NAMES } from "@/lib/game";
 
 export function Room({ code }: { code: string }) {
   const router = useRouter();
@@ -62,18 +61,5 @@ export function Room({ code }: { code: string }) {
     );
   }
 
-  return (
-    <div className={`mode-${state.mode}`}>
-      <div className="panel-head">
-        <p className="eyebrow">
-          {MODE_NAMES[state.mode]} · Round {state.currentRound} of {state.totalRounds}
-        </p>
-        <RulesButton mode={state.mode} />
-      </div>
-      <div className="center-block" style={{ textAlign: "center" }}>
-        <div className="big-number">{state.currentRound}</div>
-        <p className="lede" style={{ margin: "12px auto 0" }}>The game has started. Round screens are coming in the next build.</p>
-      </div>
-    </div>
-  );
+  return <Game state={state} token={token} refresh={refresh} />;
 }

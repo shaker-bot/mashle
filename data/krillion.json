@@ -1,0 +1,68 @@
+[
+  {
+    "id": "red-fruit",
+    "clue": "A fruit that is red",
+    "answers": {
+      "1": ["apple", "strawberry", "cherry"],
+      "2": ["raspberry", "watermelon", "pomegranate|pomegranite", "cranberry", "tomato"],
+      "3": ["red grape", "plum", "red currant|redcurrant", "dragon fruit|dragonfruit|pitaya", "blood orange"],
+      "4": ["lingonberry", "goji berry|goji|wolfberry", "lychee|litchi", "rambutan", "red banana"],
+      "5": ["salmonberry", "acerola|barbados cherry", "cornelian cherry", "surinam cherry|pitanga", "rose hip|rosehip"]
+    }
+  },
+  {
+    "id": "planet-moon",
+    "clue": "A moon in our solar system",
+    "answers": {
+      "1": ["the moon|moon|luna"],
+      "2": ["titan", "europa", "io", "ganymede"],
+      "3": ["callisto", "phobos", "deimos", "triton", "enceladus"],
+      "4": ["charon", "miranda", "oberon", "titania", "mimas", "iapetus", "rhea", "dione"],
+      "5": ["hyperion", "nereid", "umbriel", "ariel", "amalthea", "tethys", "proteus", "pan", "himalia", "phoebe"]
+    }
+  },
+  {
+    "id": "board-game",
+    "clue": "A board game",
+    "answers": {
+      "1": ["monopoly", "chess", "scrabble", "checkers|draughts"],
+      "2": ["clue|cluedo", "risk", "battleship", "connect four|connect 4", "backgammon", "sorry"],
+      "3": ["catan|settlers of catan", "ticket to ride", "trivial pursuit", "pictionary", "candy land|candyland", "mouse trap", "operation", "guess who"],
+      "4": ["go", "carcassonne", "pandemic", "chutes and ladders|snakes and ladders", "othello|reversi", "mancala", "parcheesi|ludo", "stratego", "the game of life|life", "chinese checkers"],
+      "5": ["agricola", "twilight imperium", "gloomhaven", "terraforming mars", "wingspan", "puerto rico", "azul", "power grid", "shogi", "hnefatafl", "senet", "xiangqi"]
+    }
+  },
+  {
+    "id": "breakfast",
+    "clue": "Something people eat for breakfast",
+    "answers": {
+      "1": ["eggs|egg", "cereal", "toast", "pancakes|pancake", "bacon"],
+      "2": ["waffles|waffle", "oatmeal|porridge", "bagel", "yogurt|yoghurt", "french toast", "sausage", "muffin"],
+      "3": ["granola", "hash browns|hash brown", "croissant", "omelette|omelet", "grits", "smoothie", "breakfast burrito", "avocado toast"],
+      "4": ["shakshuka", "congee", "eggs benedict", "huevos rancheros", "kippers", "black pudding", "chilaquiles", "muesli", "biscuits and gravy"],
+      "5": ["idli", "dosa", "natto", "menemen", "full english", "poha", "kedgeree", "khachapuri", "ful medames", "arepa", "upma"]
+    }
+  },
+  {
+    "id": "dog-breed",
+    "clue": "A breed of dog",
+    "answers": {
+      "1": ["labrador|labrador retriever|lab", "golden retriever", "german shepherd", "poodle", "bulldog"],
+      "2": ["beagle", "chihuahua", "pug", "dachshund", "husky|siberian husky", "rottweiler", "boxer", "corgi"],
+      "3": ["border collie", "great dane", "shih tzu", "pomeranian", "doberman", "yorkshire terrier|yorkie", "dalmatian", "french bulldog|frenchie", "greyhound"],
+      "4": ["bichon frise", "weimaraner", "basenji", "akita", "shiba inu", "vizsla", "whippet", "samoyed", "newfoundland", "saint bernard|st bernard", "bernese mountain dog"],
+      "5": ["xoloitzcuintli|xolo", "komondor", "puli", "lagotto romagnolo", "otterhound", "azawakh", "mudi", "catahoula", "bergamasco", "kooikerhondje", "lundehund"]
+    }
+  },
+  {
+    "id": "instrument",
+    "clue": "A musical instrument",
+    "answers": {
+      "1": ["guitar", "piano", "drums|drum", "violin"],
+      "2": ["flute", "trumpet", "saxophone|sax", "cello", "bass|bass guitar", "clarinet", "ukulele"],
+      "3": ["harp", "trombone", "harmonica", "banjo", "tuba", "oboe", "accordion", "xylophone", "keyboard"],
+      "4": ["bassoon", "french horn", "viola", "mandolin", "bagpipes", "sitar", "tambourine", "marimba", "harpsichord", "piccolo", "triangle"],
+      "5": ["theremin", "hurdy gurdy", "didgeridoo", "erhu", "kalimba", "oud", "shamisen", "glockenspiel", "sousaphone", "balalaika", "tabla", "bouzouki", "koto"]
+    }
+  }
+]

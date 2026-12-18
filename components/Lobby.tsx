@@ -100,9 +100,12 @@ export function Lobby({ state, token, refresh, onLeft }: { state: RoomState; tok
             </ul>
             <div style={{ marginTop: 20 }}>
               {host ? (
-                <button type="button" className="btn btn-accent btn-block" disabled={busy} onClick={() => act("start")}>
-                  Start {MODE_NAMES[state.mode]}
-                </button>
+                <>
+                  <button type="button" className="btn btn-accent btn-block" disabled={busy || state.mode === "chainle"} onClick={() => act("start")}>
+                    Start {MODE_NAMES[state.mode]}
+                  </button>
+                  {state.mode === "chainle" && <p className="hint" style={{ marginTop: 8 }}>Chainle rounds are still being built. Pick Krillion to play now.</p>}
+                </>
               ) : (
                 <p className="notice">Waiting for the host to start the game.</p>
               )}
