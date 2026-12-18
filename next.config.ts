@@ -2,8 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  // The clue packs are read from disk at runtime; make sure Vercel ships them with the API functions.
-  outputFileTracingIncludes: { "/api/**/*": ["./data/krillion.txt", "./data/chainle.json", "./db/schema.sql"] },
+  // The schema is read from disk at runtime. The clue packs aren't: the build copies them into the database.
+  outputFileTracingIncludes: { "/api/**/*": ["./db/schema.sql"] },
+  outputFileTracingExcludes: { "/api/**/*": ["./data/**/*"] },
 };
 
 export default nextConfig;

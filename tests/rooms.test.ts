@@ -14,6 +14,9 @@ const create = (over: Record<string, unknown> = {}) =>
 beforeAll(async () => {
   await db().unsafe(readFileSync("db/schema.sql", "utf8"));
   await db()`truncate rooms, players, join_attempts, answers cascade`;
+  const { syncPacks } = await import("@/lib/packs");
+  const { parseKrillionPack } = await import("@/lib/modes/krillion-pack");
+  await syncPacks(db(), parseKrillionPack(readFileSync("data/krillion.txt", "utf8")), JSON.parse(readFileSync("data/chainle.json", "utf8")));
 });
 afterAll(async () => {
   await db().end();

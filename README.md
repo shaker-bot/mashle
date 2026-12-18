@@ -11,9 +11,9 @@ npm install
 npm run dev
 ```
 
-The app creates its tables on the first request (from `db/schema.sql`), so a new database needs no setup.
-`npm run db:migrate` does the same by hand. Tests (`npm test`) need a Postgres at `DATABASE_URL`
-(defaults to `postgres://mashle:mashle@localhost:5432/mashle`).
+The app creates its tables on the first request (from `db/schema.sql`). The clues and puzzles live in the database too,
+so load them once with `DATABASE_URL=... npm run db:seed` (safe to rerun after editing the packs).
+Tests (`npm test`) need a Postgres at `DATABASE_URL` (defaults to `postgres://mashle:mashle@localhost:5432/mashle`).
 
 ## Deploy on Vercel
 
@@ -26,7 +26,11 @@ The app creates its tables on the first request (from `db/schema.sql`), so a new
    - `CREATE_ROOM_KEY` (optional): if set, only people who know it can host rooms
 4. Deploy. In the project's **Settings → Functions**, set the region to match your Supabase region.
 
-After deploying, open `/api/health` on your site. It says `connected`, or names the setup problem (wrong password,
+Every production build starts by copying the clue packs into the database (`npm run build` runs `db:seed` first), so
+editing a pack and merging it to `main` is all it takes to update the live clues. Preview builds skip this, so a branch
+can't change the live clues. If `DATABASE_URL` isn't set at build time the step is skipped.
+
+After deploying, open `/api/health` on your site. It says `connected` with how many clues each mode has loaded, or names the setup problem (wrong password,
 unreachable host, missing variable) without showing any settings.
 
 Any Postgres works (Neon from the Vercel marketplace is fine too).
@@ -41,6 +45,11 @@ Any Postgres works (Neon from the Vercel marketplace is fine too).
 - Rooms idle for 24 hours are deleted the next time someone creates a room.
 
 ## Clue packs
+
+The files in `data/` are the master copy. `npm run db:seed` copies them into the `krillion_clues` and `chainle_puzzles`
+tables: new items are added, changed ones updated, and items deleted from a file are kept but marked inactive (a game
+in progress may still be using one). The app reads only the tables, so the files aren't shipped with the deployed
+functions. All tables have row-level security on with no policies, which keeps them hidden from Supabase's public web API.
 
 **Krillion** clues live in `data/krillion.txt`, a plain-text file you can edit directly:
 
@@ -64,3 +73,5 @@ npm pack an-array-of-english-words && tar xzf an-array-of-english-words-*.tgz
 pip install numpy
 python3 scripts/build_chainle.py --glove glove300.gz --words package/index.json
 ```
+
+Then run `npm run db:seed` (or merge to `main` and let the deploy do it).

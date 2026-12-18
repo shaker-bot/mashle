@@ -7,8 +7,13 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   try {
     await ensureSchema();
-    await db()`select 1`;
-    return Response.json({ ok: true, database: "connected" }, { headers: { "cache-control": "no-store" } });
+    const [c] = await db()<{ krillion: number; chainle: number }[]>`
+      select (select count(*)::int from krillion_clues where active) as krillion,
+             (select count(*)::int from chainle_puzzles where active) as chainle`;
+    const clues = { krillion: c.krillion, chainle: c.chainle };
+    if (!clues.krillion || !clues.chainle)
+      return Response.json({ ok: false, database: "connected", clues, problem: "No clues loaded. Run npm run db:seed." }, { status: 503, headers: { "cache-control": "no-store" } });
+    return Response.json({ ok: true, database: "connected", clues }, { headers: { "cache-control": "no-store" } });
   } catch (e) {
     console.error(e);
     return Response.json({ ok: false, problem: setupHint(e) ?? "Unknown database error. See the server logs." }, { status: 503 });

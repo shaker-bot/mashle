@@ -45,3 +45,35 @@ create table if not exists answers (
   submitted_at  timestamptz not null default now(),
   primary key (room_code, round, player_id)
 );
+
+-- Step 4: clue banks. The files in data/ are the master copy; `npm run db:seed` (run by `npm run build`)
+-- copies them in. Rows removed from the files are kept but marked inactive, so games in progress still work.
+create table if not exists krillion_clues (
+  id          text primary key,
+  clue        text not null,
+  answers     jsonb not null,   -- {"1": ["apple", "tv|television"], ..., "5": [...]}
+  active      boolean not null default true,
+  updated_at  timestamptz not null default now()
+);
+
+create table if not exists chainle_puzzles (
+  id          text primary key,
+  clues       text[] not null check (cardinality(clues) between 1 and 3),
+  kind        text generated always as (
+                case cardinality(clues) when 1 then 'closest' when 2 then 'bridge2' else 'bridge3' end
+              ) stored,
+  best        text not null,
+  answers     jsonb not null,   -- {"word": points 0-1000, ...}, precomputed by scripts/build_chainle.py
+  active      boolean not null default true,
+  updated_at  timestamptz not null default now()
+);
+
+-- Supabase serves the public schema through its web API to anyone holding the project's anon key.
+-- With row-level security on and no policies, that API sees nothing; the app connects as the table
+-- owner, which isn't affected.
+alter table rooms enable row level security;
+alter table players enable row level security;
+alter table join_attempts enable row level security;
+alter table answers enable row level security;
+alter table krillion_clues enable row level security;
+alter table chainle_puzzles enable row level security;

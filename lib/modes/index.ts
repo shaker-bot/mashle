@@ -1,10 +1,9 @@
 import { randomInt } from "node:crypto";
-import { readFileSync } from "node:fs";
-import path from "node:path";
 import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainleKind, type ChainlePuzzle } from "./chainle";
+import { db } from "../db";
+import { AppError } from "../errors";
 import type { Mode } from "../game";
 import { answerKey } from "../text";
-import { parseKrillionPack } from "./krillion-pack";
 import { rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
 
 export interface Submission {
@@ -20,10 +19,10 @@ export interface Scored {
 
 /** What the server needs from each game mode. Prompts and reveals go to the browser as-is. */
 export interface ModeEngine {
-  pick(n: number): string[];
-  prompt(itemId: string): Record<string, unknown>;
-  score(itemId: string, subs: Submission[]): Scored[];
-  revealExtra(itemId: string, scored: Scored[]): Record<string, unknown>;
+  pick(n: number): Promise<string[]>;
+  prompt(itemId: string): Promise<Record<string, unknown>>;
+  score(itemId: string, subs: Submission[]): Promise<Scored[]>;
+  revealExtra(itemId: string, scored: Scored[]): Promise<Record<string, unknown>>;
 }
 
 function shuffledSample<T>(items: T[], n: number): T[] {
@@ -37,50 +36,70 @@ function shuffledSample<T>(items: T[], n: number): T[] {
   return out;
 }
 
-// Packs are read from disk rather than imported, so TypeScript doesn't type-check megabytes of JSON.
-function loadPack<T>(file: string): T[] {
-  return JSON.parse(readFileSync(path.join(process.cwd(), "data", file), "utf8")) as T[];
+/** Clues and puzzles live in the database (see lib/packs.ts); each server instance caches the ones it has used. */
+const CACHE_MS = 10 * 60 * 1000;
+const cache = new Map<string, { at: number; item: Promise<unknown> }>();
+
+function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
+  const hit = cache.get(key);
+  if (hit && Date.now() - hit.at < CACHE_MS) return hit.item as Promise<T>;
+  const item = load().catch((e) => {
+    cache.delete(key);
+    throw e;
+  });
+  cache.set(key, { at: Date.now(), item });
+  return item;
 }
 
-const krillionClues = new Map(
-  parseKrillionPack(readFileSync(path.join(process.cwd(), "data", "krillion.txt"), "utf8")).map((c) => [c.id, c]),
-);
+const NO_CLUES = "No clues are loaded yet. Run npm run db:seed against this database.";
 
-function krillionClue(id: string): KrillionClue {
-  const c = krillionClues.get(id);
-  if (!c) throw new Error(`Unknown Krillion clue ${id}`);
-  return c;
+async function activeIds(table: "krillion_clues" | "chainle_puzzles"): Promise<{ id: string; kind?: ChainleKind }[]> {
+  const rows =
+    table === "krillion_clues"
+      ? await db()<{ id: string }[]>`select id from krillion_clues where active`
+      : await db()<{ id: string; kind: ChainleKind }[]>`select id, kind from chainle_puzzles where active`;
+  if (rows.length === 0) throw new AppError(503, NO_CLUES);
+  return rows;
+}
+
+// Inactive rows are still served: a game in progress may have picked one before it was retired.
+function krillionClue(id: string): Promise<KrillionClue> {
+  return cached(`k:${id}`, async () => {
+    const [c] = await db()<KrillionClue[]>`select id, clue, answers from krillion_clues where id = ${id}`;
+    if (!c) throw new Error(`Unknown Krillion clue ${id}`);
+    return c;
+  });
+}
+
+function chainlePuzzle(id: string): Promise<ChainlePuzzle> {
+  return cached(`c:${id}`, async () => {
+    const [p] = await db()<ChainlePuzzle[]>`select id, clues, best, answers from chainle_puzzles where id = ${id}`;
+    if (!p) throw new Error(`Unknown Chainle puzzle ${id}`);
+    return p;
+  });
 }
 
 const krillion: ModeEngine = {
-  pick: (n) => shuffledSample([...krillionClues.keys()], n),
-  prompt: (id) => ({ clue: krillionClue(id).clue }),
-  score: (id, subs) =>
-    scoreRound(krillionClue(id), subs).map((r) => ({
+  pick: async (n) => shuffledSample((await activeIds("krillion_clues")).map((r) => r.id), n),
+  prompt: async (id) => ({ clue: (await krillionClue(id)).clue }),
+  score: async (id, subs) =>
+    scoreRound(await krillionClue(id), subs).map((r) => ({
       playerId: r.playerId,
       points: r.points,
       detail: r.match
         ? { answer: r.match.answer, tier: r.match.tier, tierName: TIERS[r.match.tier - 1].name, tierPoints: r.match.points, bonus: r.bonus }
         : { invalid: r.raw !== null },
     })),
-  revealExtra: (id, scored) => {
+  revealExtra: async (id, scored) => {
     const given = new Set(scored.map((s) => s.detail.answer).filter((a): a is string => typeof a === "string").map(answerKey));
-    return { rare: rareExamples(krillionClue(id), given) };
+    return { rare: rareExamples(await krillionClue(id), given) };
   },
 };
 
-const chainlePuzzles = new Map(loadPack<ChainlePuzzle>("chainle.json").map((p) => [p.id, p]));
-
-function chainlePuzzle(id: string): ChainlePuzzle {
-  const p = chainlePuzzles.get(id);
-  if (!p) throw new Error(`Unknown Chainle puzzle ${id}`);
-  return p;
-}
-
 const chainle: ModeEngine = {
-  pick: (n) => {
+  pick: async (n) => {
     const byKind = new Map<ChainleKind, string[]>();
-    for (const p of chainlePuzzles.values()) byKind.set(kindOf(p), [...(byKind.get(kindOf(p)) ?? []), p.id]);
+    for (const r of await activeIds("chainle_puzzles")) byKind.set(r.kind!, [...(byKind.get(r.kind!) ?? []), r.id]);
     const mix = roundMix(n);
     const out: string[] = [];
     for (const kind of ["bridge2", "bridge3", "closest"] as const) {
@@ -89,12 +108,12 @@ const chainle: ModeEngine = {
     }
     return out;
   },
-  prompt: (id) => {
-    const p = chainlePuzzle(id);
+  prompt: async (id) => {
+    const p = await chainlePuzzle(id);
     return { clues: p.clues, kind: kindOf(p), label: KIND_LABELS[kindOf(p)] };
   },
-  score: (id, subs) => {
-    const p = chainlePuzzle(id);
+  score: async (id, subs) => {
+    const p = await chainlePuzzle(id);
     return subs.map((s) => {
       const v = judge(p, s.raw);
       const points = v.kind === "scored" ? v.points : 0;
@@ -103,8 +122,8 @@ const chainle: ModeEngine = {
       return { playerId: s.playerId, points, detail };
     });
   },
-  revealExtra: (id) => {
-    const p = chainlePuzzle(id);
+  revealExtra: async (id) => {
+    const p = await chainlePuzzle(id);
     return { best: p.best, top: topAnswers(p) };
   },
 };
