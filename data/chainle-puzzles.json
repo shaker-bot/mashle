@@ -1,0 +1,14 @@
+[
+  {"id": "pizza-pasta", "clues": ["pizza", "pasta"]},
+  {"id": "present-title", "clues": ["present", "title"]},
+  {"id": "mortgage-supply", "clues": ["mortgage", "supply"]},
+  {"id": "ocean-salt", "clues": ["ocean", "salt"]},
+  {"id": "king-chess", "clues": ["king", "chess"]},
+  {"id": "bank-river", "clues": ["bank", "river"]},
+  {"id": "minute-deposit-jail", "clues": ["minute", "deposit", "jail"]},
+  {"id": "winter-snow-mountain", "clues": ["winter", "snow", "mountain"]},
+  {"id": "doctor-hospital-medicine", "clues": ["doctor", "hospital", "medicine"]},
+  {"id": "lighting", "clues": ["lighting"]},
+  {"id": "guitar", "clues": ["guitar"]},
+  {"id": "library", "clues": ["library"]}
+]

@@ -35,7 +35,7 @@ export const RULES: Record<Mode, RuleSection[]> = {
       points: [
         "Any correct answer scores. Rarer answers score more: Common 10, Familiar 30, Rare 60, Deep cut 85, One in a krillion 100.",
         "Wrong, misspelled beyond recognition, or blank answers score 0.",
-        "Room bonus: if your correct answer is one nobody else in the room gave, you get 15 extra points.",
+        "Room bonus: 15 extra points if your correct answer is one nobody else in the room gave. It applies when at least two players answered correctly.",
       ],
     },
     {
@@ -58,6 +58,7 @@ export const RULES: Record<Mode, RuleSection[]> = {
         "Each guess scores 0 to 1,000 based on how closely it connects to the clues.",
         "With two clues, a word that only fits one of them scores 0.",
         "With three clues, fitting two of them still earns partial points.",
+        "The clue words themselves (and forms of them, like \u201cpizzas\u201d) score 0. Plurals and small typos are fine.",
       ],
     },
     {

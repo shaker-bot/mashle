@@ -13,7 +13,7 @@ const create = (over: Record<string, unknown> = {}) =>
 
 beforeAll(async () => {
   await db().unsafe(readFileSync("db/schema.sql", "utf8"));
-  await db()`truncate rooms, players, join_attempts cascade`;
+  await db()`truncate rooms, players, join_attempts, answers cascade`;
 });
 afterAll(async () => {
   await db().end();
@@ -78,6 +78,7 @@ describe("rooms", () => {
     await rooms.startGame(host, r.code);
     s = await rooms.getRoomState(host, r.code);
     expect([s.phase, s.currentRound]).toEqual(["playing", 1]);
+    expect(Array.isArray(s.round?.prompt.clues)).toBe(true);
     await expect(rooms.joinRoom(r.code, { name: "Late", password: "hunter22" })).rejects.toThrow(/already started/);
     // A player who was already in can still get back in.
     await expect(rooms.joinRoom(r.code, { name: "Ana", password: "hunter22" })).resolves.toBeTruthy();
@@ -99,5 +100,75 @@ describe("rooms", () => {
     const b = await create();
     expect(readToken(a.token + "x")).toBeNull();
     await expect(rooms.getRoomState(readToken(a.token), b.code)).rejects.toThrow(/Join this room/);
+  });
+});
+
+describe("krillion game flow", () => {
+  it("plays rounds, scores them once, reveals, and finishes", async () => {
+    const { advance } = await import("@/lib/play");
+    const r = await create({ rounds: 6 });
+    const host = readToken(r.token);
+    const j = await rooms.joinRoom(r.code, { name: "Ana", password: "hunter22" });
+    const guest = readToken(j.token);
+    await rooms.startGame(host, r.code);
+
+    let s = await rooms.getRoomState(guest, r.code);
+    expect(s.phase).toBe("playing");
+    expect(typeof s.round?.prompt.clue).toBe("string");
+    const [{ plan }] = await db()`select plan from rooms where code = ${r.code}`;
+    expect(plan).toHaveLength(6);
+
+    await rooms.answer(host, r.code, { round: 1, answer: "zzzz not an answer" });
+    await expect(rooms.answer(host, r.code, { round: 1, answer: "again" })).rejects.toThrow(/already answered/);
+    s = await rooms.getRoomState(guest, r.code);
+    expect(s.round?.answeredCount).toBe(1);
+    expect(s.reveal).toBeNull();
+
+    // Last answer in ends the round right away.
+    await rooms.answer(guest, r.code, { round: 1, answer: "also wrong" });
+    s = await rooms.getRoomState(guest, r.code);
+    expect(s.phase).toBe("reveal");
+    expect(s.reveal?.results).toHaveLength(2);
+    expect(s.reveal?.results.every((x) => x.points === 0)).toBe(true);
+
+    // Extra advance calls must not score twice or skip rounds.
+    await advance(r.code);
+    await advance(r.code);
+    s = await rooms.getRoomState(guest, r.code);
+    expect([s.phase, s.currentRound]).toEqual(["reveal", 1]);
+
+    await expect(rooms.nextRound(guest, r.code)).rejects.toThrow(/Only the host/);
+    await rooms.nextRound(host, r.code);
+    s = await rooms.getRoomState(guest, r.code);
+    expect([s.phase, s.currentRound]).toEqual(["playing", 2]);
+
+    // A deadline passing with nobody answering still ends the round.
+    for (let round = 2; round <= 6; round++) {
+      await db()`update rooms set phase_ends_at = now() - interval '1 second' where code = ${r.code}`;
+      s = await rooms.getRoomState(guest, r.code);
+      expect([s.phase, s.currentRound]).toEqual(["reveal", round]);
+      await rooms.nextRound(host, r.code);
+    }
+    s = await rooms.getRoomState(guest, r.code);
+    expect(s.phase).toBe("finished");
+    await expect(rooms.answer(guest, r.code, { round: 6, answer: "late" })).rejects.toThrow(/Time's up/);
+
+    await rooms.returnToLobby(host, r.code);
+    s = await rooms.getRoomState(guest, r.code);
+    expect([s.phase, s.currentRound, s.players.every((p) => p.score === 0)]).toEqual(["lobby", 0, true]);
+  });
+
+  it("adds points to player totals", async () => {
+    const r = await create();
+    const host = readToken(r.token);
+    await rooms.startGame(host, r.code);
+    const [{ plan }] = await db()`select plan from rooms where code = ${r.code}`;
+    const { parseKrillionPack } = await import("@/lib/modes/krillion-pack");
+    const pack = parseKrillionPack(readFileSync("data/krillion.txt", "utf8"));
+    const clue = pack.find((c) => c.id === plan[0])!;
+    await rooms.answer(host, r.code, { round: 1, answer: clue.answers["1"]![0].split("|")[0] });
+    const s = await rooms.getRoomState(host, r.code);
+    expect(s.players[0].score).toBe(10);
+    expect(s.reveal?.results[0].detail.tierName).toBe("Common");
   });
 });

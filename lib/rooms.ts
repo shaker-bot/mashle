@@ -2,6 +2,7 @@ import { randomInt, randomUUID } from "node:crypto";
 import { db } from "./db";
 import { hashPassword, issueToken, verifyPassword, type Session } from "./auth";
 import { AppError } from "./errors";
+import { advanceIfDue, backToLobby, beginGame, roundViews, skipReveal, submitAnswer, type RevealView, type RoundView } from "./play";
 import { MAX_PLAYERS, MAX_ROUNDS, MIN_ROUNDS, MODES, type Mode, type Phase } from "./game";
 
 // No 0/O, 1/I/L, so codes are easy to read out loud.
@@ -27,8 +28,11 @@ export interface RoomState {
   currentRound: number;
   phaseEndsAt: string | null;
   version: number;
+  serverNow: string;
   players: PublicPlayer[];
   you: { id: string; isHost: boolean };
+  round: RoundView | null;
+  reveal: RevealView | null;
 }
 
 export function normalizeCode(code: string): string {
@@ -158,6 +162,7 @@ interface RoomRow {
   phase_ends_at: Date | null;
   host_id: string;
   version: number;
+  plan: string[] | null;
 }
 
 async function requireMember(session: Session | null, rawCode: string) {
@@ -165,7 +170,7 @@ async function requireMember(session: Session | null, rawCode: string) {
   if (!session || session.room !== code) throw new AppError(401, "Join this room first.");
   const sql = db();
   const [room] = await sql<RoomRow[]>`
-    select code, mode, total_rounds, phase, current_round, phase_ends_at, host_id, version
+    select code, mode, total_rounds, phase, current_round, phase_ends_at, host_id, version, plan
     from rooms where code = ${code}`;
   if (!room) throw new AppError(404, "This room has closed.");
   const [me] = await sql<{ id: string }[]>`
@@ -175,12 +180,15 @@ async function requireMember(session: Session | null, rawCode: string) {
 }
 
 export async function getRoomState(session: Session | null, rawCode: string): Promise<RoomState> {
+  await advanceIfDue(normalizeCode(rawCode));
   const { sql, room, playerId, isHost } = await requireMember(session, rawCode);
   await sql`update players set last_seen = now() where id = ${playerId}`;
   const players = await sql<{ id: string; name: string; score: number; online: boolean }[]>`
     select id, name, score, (last_seen > now() - interval '8 seconds') as online
     from players where room_code = ${room.code}
     order by joined_at`;
+  const [{ now }] = await sql<{ now: Date }[]>`select now()`;
+  const views = await roundViews(room.code, room.mode, room.phase, room.current_round, room.plan, playerId);
   return {
     code: room.code,
     mode: room.mode,
@@ -189,8 +197,10 @@ export async function getRoomState(session: Session | null, rawCode: string): Pr
     currentRound: room.current_round,
     phaseEndsAt: room.phase_ends_at ? room.phase_ends_at.toISOString() : null,
     version: room.version,
+    serverNow: now.toISOString(),
     players: players.map((p) => ({ ...p, isHost: p.id === room.host_id })),
     you: { id: playerId, isHost },
+    ...views,
   };
 }
 
@@ -208,12 +218,30 @@ export async function updateSettings(session: Session | null, rawCode: string, i
 export async function startGame(session: Session | null, rawCode: string) {
   const { sql, room, isHost } = await requireMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can start the game.");
-  const updated = await sql`
-    update rooms set phase = 'playing', current_round = 1, phase_ends_at = null,
-      version = version + 1, updated_at = now()
-    where code = ${room.code} and phase = 'lobby'
-    returning code`;
-  if (updated.length === 0) throw new AppError(409, "The game has already started.");
+  await sql.begin(async (tx) => {
+    const [locked] = await tx<{ phase: Phase; mode: Mode; total_rounds: number }[]>`
+      select phase, mode, total_rounds from rooms where code = ${room.code} for update`;
+    if (locked.phase !== "lobby") throw new AppError(409, "The game has already started.");
+    await beginGame(tx, room.code, locked.mode, locked.total_rounds);
+  });
+}
+
+export async function answer(session: Session | null, rawCode: string, input: { round?: unknown; answer?: unknown }) {
+  const { room, playerId } = await requireMember(session, rawCode);
+  await submitAnswer(room.code, playerId, input.round, input.answer);
+}
+
+export async function nextRound(session: Session | null, rawCode: string) {
+  const { room, isHost } = await requireMember(session, rawCode);
+  if (!isHost) throw new AppError(403, "Only the host can skip ahead.");
+  await skipReveal(room.code);
+}
+
+export async function returnToLobby(session: Session | null, rawCode: string) {
+  const { room, isHost } = await requireMember(session, rawCode);
+  if (!isHost) throw new AppError(403, "Only the host can do that.");
+  if (room.phase !== "finished") throw new AppError(409, "Finish the game first.");
+  await backToLobby(room.code);
 }
 
 export async function leaveRoom(session: Session | null, rawCode: string) {
