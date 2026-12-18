@@ -7,14 +7,20 @@ import { useEffect, useRef } from "react";
  * isometric cubes floating at the edges. The cubes lean gently toward the pointer.
  * Purely decorative and fixed behind the page; it stops moving under reduced motion.
  */
-const CUBES = [
+const CUBES: { x: number; y: number; size: number; tone: string; dur: number; delay: number; wide?: boolean; extra?: boolean }[] = [
   { x: 6, y: 18, size: 64, tone: "krillion", dur: 14, delay: 0 },
   { x: 88, y: 10, size: 44, tone: "sun", dur: 11, delay: -3 },
   { x: 93, y: 58, size: 80, tone: "chainle", dur: 17, delay: -6 },
   { x: 3, y: 72, size: 40, tone: "sun", dur: 12, delay: -8 },
-  { x: 76, y: 88, size: 52, tone: "krillion", dur: 15, delay: -2 },
-  { x: 18, y: 92, size: 30, tone: "chainle", dur: 10, delay: -5 },
-  { x: 52, y: 4, size: 26, tone: "krillion", dur: 13, delay: -9 },
+  { x: 76, y: 88, size: 52, tone: "krillion", dur: 15, delay: -2, wide: true },
+  { x: 18, y: 92, size: 30, tone: "chainle", dur: 10, delay: -5, wide: true },
+  { x: 52, y: 4, size: 26, tone: "krillion", dur: 13, delay: -9, wide: true },
+  // Extra cubes only show on the home, join and lobby screens.
+  { x: 14, y: 44, size: 34, tone: "chainle", dur: 12, delay: -4, extra: true },
+  { x: 84, y: 34, size: 30, tone: "krillion", dur: 14, delay: -7, extra: true },
+  { x: 34, y: 82, size: 46, tone: "sun", dur: 16, delay: -1, extra: true },
+  { x: 97, y: 86, size: 36, tone: "sun", dur: 13, delay: -10, extra: true },
+  { x: 30, y: 8, size: 38, tone: "chainle", dur: 15, delay: -12, extra: true },
 ];
 
 function Cube() {
@@ -59,7 +65,7 @@ export function Backdrop() {
       {CUBES.map((c, i) => (
         <div
           key={i}
-          className={`cube tone-${c.tone}`}
+          className={`cube tone-${c.tone}${c.extra ? " extra" : ""}${c.wide ? " wide-only" : ""}`}
           style={
             {
               left: `${c.x}%`,
@@ -77,4 +83,15 @@ export function Backdrop() {
       ))}
     </div>
   );
+}
+
+/** Switches the backdrop to its calmer gameplay look while mounted. */
+export function useCalmBackdrop() {
+  useEffect(() => {
+    const root = document.documentElement;
+    root.dataset.scene = "game";
+    return () => {
+      delete root.dataset.scene;
+    };
+  }, []);
 }
