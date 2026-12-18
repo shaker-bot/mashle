@@ -1,5 +1,7 @@
 import { randomInt } from "node:crypto";
-import krillionPack from "@/data/krillion.json";
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainleKind, type ChainlePuzzle } from "./chainle";
 import type { Mode } from "../game";
 import { answerKey } from "../text";
 import { rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
@@ -34,7 +36,12 @@ function shuffledSample<T>(items: T[], n: number): T[] {
   return out;
 }
 
-const krillionClues = new Map((krillionPack as KrillionClue[]).map((c) => [c.id, c]));
+// Packs are read from disk rather than imported, so TypeScript doesn't type-check megabytes of JSON.
+function loadPack<T>(file: string): T[] {
+  return JSON.parse(readFileSync(path.join(process.cwd(), "data", file), "utf8")) as T[];
+}
+
+const krillionClues = new Map(loadPack<KrillionClue>("krillion.json").map((c) => [c.id, c]));
 
 function krillionClue(id: string): KrillionClue {
   const c = krillionClues.get(id);
@@ -59,7 +66,47 @@ const krillion: ModeEngine = {
   },
 };
 
-export const ENGINES: Partial<Record<Mode, ModeEngine>> = { krillion };
+const chainlePuzzles = new Map(loadPack<ChainlePuzzle>("chainle.json").map((p) => [p.id, p]));
+
+function chainlePuzzle(id: string): ChainlePuzzle {
+  const p = chainlePuzzles.get(id);
+  if (!p) throw new Error(`Unknown Chainle puzzle ${id}`);
+  return p;
+}
+
+const chainle: ModeEngine = {
+  pick: (n) => {
+    const byKind = new Map<ChainleKind, string[]>();
+    for (const p of chainlePuzzles.values()) byKind.set(kindOf(p), [...(byKind.get(kindOf(p)) ?? []), p.id]);
+    const mix = roundMix(n);
+    const out: string[] = [];
+    for (const kind of ["bridge2", "bridge3", "closest"] as const) {
+      const want = mix.filter((k) => k === kind).length;
+      out.push(...shuffledSample(byKind.get(kind) ?? [], want));
+    }
+    return out;
+  },
+  prompt: (id) => {
+    const p = chainlePuzzle(id);
+    return { clues: p.clues, kind: kindOf(p), label: KIND_LABELS[kindOf(p)] };
+  },
+  score: (id, subs) => {
+    const p = chainlePuzzle(id);
+    return subs.map((s) => {
+      const v = judge(p, s.raw);
+      const points = v.kind === "scored" ? v.points : 0;
+      const detail: Record<string, unknown> = { verdict: s.raw === null ? "none" : v.kind };
+      if ("word" in v) detail.word = v.word;
+      return { playerId: s.playerId, points, detail };
+    });
+  },
+  revealExtra: (id) => {
+    const p = chainlePuzzle(id);
+    return { best: p.best, top: topAnswers(p) };
+  },
+};
+
+export const ENGINES: Partial<Record<Mode, ModeEngine>> = { krillion, chainle };
 
 export function engineFor(mode: Mode): ModeEngine | null {
   return ENGINES[mode] ?? null;

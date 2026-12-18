@@ -199,3 +199,16 @@ dialog.sheet::backdrop { background: rgb(0 0 0 / 0.4); }
 .standings.compact li { padding: 7px 0; font-size: 0.95rem; }
 .standings li.me { font-weight: 600; }
 .standings .place { font-family: var(--font-mono), monospace; color: var(--muted); }
+
+/* Chainle */
+.chain { margin: 8px 0 28px; }
+.chain-words { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-top: 10px; }
+.chain-item { display: inline-flex; align-items: baseline; gap: 14px; }
+.chain-word { font-family: var(--font-display), serif; font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.1; border-bottom: 3px solid var(--accent); padding-bottom: 2px; }
+.chain-plus { font-family: var(--font-mono), monospace; color: var(--muted); font-size: 1.4rem; }
+.chain-small { margin-bottom: 20px; }
+.chain-small .chain-word { font-size: clamp(1.4rem, 4.5vw, 2rem); border-bottom-width: 2px; }
+.results li { position: relative; }
+.results .meter { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--accent); }
+.best-link { margin-top: 16px; }
+.best-link strong { font-family: var(--font-display), serif; font-size: 1.2rem; font-weight: 600; color: var(--accent); }

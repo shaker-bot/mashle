@@ -75,10 +75,10 @@ describe("rooms", () => {
     let s = await rooms.getRoomState(host, r.code);
     expect([s.mode, s.totalRounds]).toEqual(["chainle", 10]);
     await expect(rooms.startGame(guest, r.code)).rejects.toThrow(/Only the host/);
-    await rooms.updateSettings(host, r.code, { mode: "krillion" });
     await rooms.startGame(host, r.code);
     s = await rooms.getRoomState(host, r.code);
     expect([s.phase, s.currentRound]).toEqual(["playing", 1]);
+    expect(Array.isArray(s.round?.prompt.clues)).toBe(true);
     await expect(rooms.joinRoom(r.code, { name: "Late", password: "hunter22" })).rejects.toThrow(/already started/);
     // A player who was already in can still get back in.
     await expect(rooms.joinRoom(r.code, { name: "Ana", password: "hunter22" })).resolves.toBeTruthy();

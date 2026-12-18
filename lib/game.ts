@@ -58,6 +58,7 @@ export const RULES: Record<Mode, RuleSection[]> = {
         "Each guess scores 0 to 1,000 based on how closely it connects to the clues.",
         "With two clues, a word that only fits one of them scores 0.",
         "With three clues, fitting two of them still earns partial points.",
+        "The clue words themselves (and forms of them, like \u201cpizzas\u201d) score 0. Plurals and small typos are fine.",
       ],
     },
     {

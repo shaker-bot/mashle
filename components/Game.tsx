@@ -76,7 +76,7 @@ function PlayingRound({ state, token, refresh }: Props) {
   return (
     <div className="round">
       <Timer state={state} />
-      <h1 className="clue">{String(round.prompt.clue ?? "")}</h1>
+      <Prompt prompt={round.prompt} />
       {locked ? (
         <div className="locked">
           <span className="eyebrow">Your answer</span>
@@ -90,7 +90,7 @@ function PlayingRound({ state, token, refresh }: Props) {
             type="text"
             value={value}
             maxLength={60}
-            placeholder="Your answer"
+            placeholder={state.mode === "chainle" ? "One word" : "Your answer"}
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}
@@ -117,6 +117,32 @@ function PlayingRound({ state, token, refresh }: Props) {
 }
 
 const TIER_CLASS = ["", "t1", "t2", "t3", "t4", "t5"];
+const VERDICTS: Record<string, string> = { clue: "Uses a clue word", far: "Too far off", invalid: "Not one word" };
+
+function Prompt({ prompt, small }: { prompt: Record<string, unknown>; small?: boolean }) {
+  if (Array.isArray(prompt.clues)) {
+    const clues = prompt.clues as string[];
+    return (
+      <div className={small ? "chain chain-small" : "chain"}>
+        <p className="eyebrow">{String(prompt.label ?? "")}</p>
+        <div className="chain-words">
+          {clues.map((c, i) => (
+            <span key={c} className="chain-item">
+              {i > 0 && <span className="chain-plus" aria-hidden>+</span>}
+              <span className="chain-word">{c}</span>
+            </span>
+          ))}
+        </div>
+      </div>
+    );
+  }
+  return (
+    <>
+      {small && <p className="eyebrow">The clue was</p>}
+      <h1 className={small ? "clue clue-small" : "clue"}>{String(prompt.clue ?? "")}</h1>
+    </>
+  );
+}
 
 function Reveal({ state, token, refresh }: Props) {
   const reveal = state.reveal!;
@@ -124,15 +150,29 @@ function Reveal({ state, token, refresh }: Props) {
   const names = new Map(state.players.map((p) => [p.id, p.name]));
   const results = [...reveal.results].sort((a, b) => b.points - a.points);
   const rare = (reveal.extra.rare as { answer: string; tier: number }[] | undefined) ?? [];
+  const best = reveal.extra.best as string | undefined;
+  const top = (reveal.extra.top as { word: string; points: number }[] | undefined) ?? [];
   const last = state.currentRound >= state.totalRounds;
 
   return (
     <div className="round">
-      <p className="eyebrow">The clue was</p>
-      <h2 className="clue clue-small">{String(reveal.prompt.clue ?? "")}</h2>
+      <Prompt prompt={reveal.prompt} small />
       <ul className="results">
         {results.map((r) => {
-          const d = r.detail as { answer?: string; tier?: number; tierName?: string; tierPoints?: number; bonus?: number; invalid?: boolean };
+          const d = r.detail as { answer?: string; tier?: number; tierName?: string; tierPoints?: number; bonus?: number; invalid?: boolean; verdict?: string };
+          if (state.mode === "chainle") {
+            return (
+              <li key={r.playerId} className={r.playerId === state.you.id ? "me" : ""}>
+                <span className="who">{names.get(r.playerId) ?? "Someone"}</span>
+                <span className="what">
+                  {r.raw ? <span className={r.points ? "" : "struck"}>{r.raw}</span> : <span className="hint">No answer</span>}
+                  {d.verdict && VERDICTS[d.verdict] && <span className="tier t0">{VERDICTS[d.verdict]}</span>}
+                </span>
+                <span className="pts">{r.points}</span>
+                {r.raw && <span className="meter" style={{ width: `${r.points / 10}%` }} />}
+              </li>
+            );
+          }
           return (
             <li key={r.playerId} className={r.playerId === state.you.id ? "me" : ""}>
               <span className="who">{names.get(r.playerId) ?? "Someone"}</span>
@@ -147,6 +187,12 @@ function Reveal({ state, token, refresh }: Props) {
           );
         })}
       </ul>
+      {best && (
+        <p className="best-link">
+          Best link: <strong>{best}</strong>
+          {top.length > 1 && <span className="hint"> · also strong: {top.filter((t) => t.word !== best).slice(0, 4).map((t) => t.word).join(", ")}</span>}
+        </p>
+      )}
       {rare.length > 0 && (
         <p className="hint" style={{ marginTop: 16 }}>
           Rare answers nobody tried: {rare.map((x) => x.answer).join(", ")}
