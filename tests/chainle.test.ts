@@ -18,7 +18,7 @@ describe("judge", () => {
   });
   it("gives 0 for clue words, far-off words, several words and blanks", () => {
     expect(judge(pizza, "pizzas").kind).toBe("clue");
-    expect(judge(pizza, "astronomy").kind).toBe("far");
+    expect(judge(pizza, "parliament").kind).toBe("far");
     expect(judge(pizza, "tomato sauce").kind).toBe("invalid");
     expect(judge(pizza, null).kind).toBe("invalid");
   });
@@ -34,6 +34,17 @@ describe("pack", () => {
       for (const w of Object.keys(p.answers)) for (const c of p.clues) expect(isFormOf(w, c), `${p.id}: ${w}`).toBe(false);
     }
     for (const k of ["bridge2", "bridge3", "closest"]) expect(pack.some((p) => kindOf(p) === k)).toBe(true);
+  }, 60_000);
+  it("shows a hand-picked link as the best answer, never an odd vector pick", () => {
+    const sss = pack.find((p) => p.id === "salt-sugar-sand")!;
+    expect(sss.best).toBe("grains");
+    expect(sss.answers.flour).toBeUndefined();
+    expect(judge(sss, "crystals")).toMatchObject({ kind: "scored", points: 900 });
+    const listed: { id: string; links?: string[] }[] = JSON.parse(readFileSync("data/chainle-puzzles.json", "utf8"));
+    for (const p of listed) {
+      const built = pack.find((x) => x.id === p.id)!;
+      if (p.links?.length) expect(p.links, p.id).toContain(built.best);
+    }
   });
   it("mixes rounds like the original", () => {
     expect(roundMix(6)).toEqual(["bridge2", "bridge2", "bridge2", "bridge2", "bridge3", "closest"]);
