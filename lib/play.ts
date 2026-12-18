@@ -27,7 +27,7 @@ type Tx = postgres.TransactionSql;
 export async function beginGame(tx: Tx, code: string, mode: Mode, totalRounds: number) {
   const engine = engineFor(mode);
   if (!engine) throw new AppError(409, "This mode isn't playable yet.");
-  const plan = engine.pick(totalRounds);
+  const plan = await engine.pick(totalRounds);
   await tx`delete from answers where room_code = ${code}`;
   await tx`update players set score = 0 where room_code = ${code}`;
   await tx`
@@ -44,7 +44,7 @@ async function scoreCurrentRound(tx: Tx, room: LockedRoom) {
     select p.id as player_id, a.raw from players p
     left join answers a on a.player_id = p.id and a.room_code = p.room_code and a.round = ${room.current_round}
     where p.room_code = ${room.code}`;
-  const scored = engine.score(itemId, rows.map((r) => ({ playerId: r.player_id, raw: r.raw })));
+  const scored = await engine.score(itemId, rows.map((r) => ({ playerId: r.player_id, raw: r.raw })));
   for (const s of scored) {
     await tx`
       insert into answers (room_code, round, player_id, raw, points, detail)
@@ -167,7 +167,7 @@ export async function roundViews(code: string, mode: Mode, phase: Phase, round: 
     const mine = rows.find((r) => r.player_id === playerId);
     const round_: RoundView = {
       number: round,
-      prompt: engine.prompt(itemId),
+      prompt: await engine.prompt(itemId),
       answeredCount: rows.length,
       answeredIds: rows.map((r) => r.player_id),
       yourAnswer: mine?.raw ?? null,
@@ -178,9 +178,9 @@ export async function roundViews(code: string, mode: Mode, phase: Phase, round: 
     const results = rows.map((r) => ({ playerId: r.player_id, raw: r.raw, points: r.points ?? 0, detail: r.detail ?? {} }));
     const reveal: RevealView = {
       number: round,
-      prompt: engine.prompt(itemId),
+      prompt: await engine.prompt(itemId),
       results,
-      extra: engine.revealExtra(itemId, results.map((r) => ({ playerId: r.playerId, points: r.points, detail: r.detail }))),
+      extra: await engine.revealExtra(itemId, results.map((r) => ({ playerId: r.playerId, points: r.points, detail: r.detail }))),
     };
     return { round: null, reveal };
   }
