@@ -59,3 +59,39 @@ export async function syncPacks(sql: postgres.Sql, krillion: KrillionClue[], cha
     };
   });
 }
+
+/** An item in data/packs/<mode>.json. Everything but the id is stored as the row's data. */
+export interface PackItem {
+  id: string;
+  [key: string]: unknown;
+}
+
+/**
+ * Same as syncPacks, for the newer modes that keep their content in the shared pack_items table.
+ * Ids starting with "_" are shared data for the mode (a word list, say) rather than rounds.
+ */
+export async function syncModePack(sql: postgres.Sql, mode: string, items: PackItem[]): Promise<SyncCounts> {
+  const ids = new Set<string>();
+  for (const it of items) {
+    if (typeof it.id !== "string" || !it.id) throw new Error(`${mode}: every item needs a string id`);
+    if (ids.has(it.id)) throw new Error(`${mode}: duplicate id ${it.id}`);
+    ids.add(it.id);
+  }
+  return sql.begin(async (tx) => {
+    await tx`select pg_advisory_xact_lock(7331003)`;
+    let changed = 0;
+    for (let i = 0; i < items.length; i += BATCH) {
+      const rows = items.slice(i, i + BATCH).map(({ id, ...data }) => ({ id, data }));
+      const res = await tx`
+        insert into pack_items (mode, id, data)
+        select ${mode}, id, data from jsonb_to_recordset(${tx.json(rows as postgres.JSONValue)}) as x(id text, data jsonb)
+        on conflict (mode, id) do update set data = excluded.data, active = true, updated_at = now()
+        where (pack_items.data, pack_items.active) is distinct from (excluded.data, true)`;
+      changed += res.count;
+    }
+    const gone = await tx`
+      update pack_items set active = false, updated_at = now()
+      where mode = ${mode} and active and id <> all(${[...ids]})`;
+    return { changed, deactivated: gone.count, total: items.length };
+  });
+}

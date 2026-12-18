@@ -1,12 +1,14 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef } from "react";
 import { RulesButton } from "./Rules";
 import { useCountdown } from "./useCountdown";
 import { Avatar } from "./Avatar";
 import { Confetti, CountUp } from "./motion";
 import { api } from "@/lib/client";
-import { MODE_NAMES, SECONDS_PER_ROUND } from "@/lib/game";
+import { MODE_META, MODE_NAMES } from "@/lib/game";
+import { MODE_UI } from "./modes";
+import { AnswerForm } from "./modes/common";
 import type { RoomState } from "@/lib/rooms";
 
 interface Props {
@@ -44,7 +46,7 @@ export function Game(props: Props) {
 
 function Timer({ state }: { state: RoomState }) {
   const left = useCountdown(state.phaseEndsAt, state.serverNow);
-  const total = SECONDS_PER_ROUND[state.mode];
+  const total = state.round?.stageSeconds ?? MODE_META[state.mode].stages[0];
   if (left === null) return null;
   const shown = Math.min(total, Math.ceil(left));
   return (
@@ -57,79 +59,24 @@ function Timer({ state }: { state: RoomState }) {
   );
 }
 
-function PlayingRound({ state, token, refresh }: Props) {
+function PlayingRound(props: Props) {
+  const { state } = props;
   const round = state.round!;
-  const [value, setValue] = useState("");
-  const [error, setError] = useState("");
-  const [busy, setBusy] = useState(false);
-  const input = useRef<HTMLInputElement>(null);
-  const locked = round.yourAnswer !== null;
-
-  useEffect(() => {
-    if (!locked) input.current?.focus();
-  }, [locked]);
-
-  async function submit(e: React.FormEvent) {
-    e.preventDefault();
-    if (!value.trim()) return;
-    setBusy(true);
-    setError("");
-    try {
-      await api(`/api/rooms/${state.code}/answer`, { body: { round: round.number, answer: value }, token });
-      await refresh();
-    } catch (err) {
-      setError((err as Error).message);
-    } finally {
-      setBusy(false);
-    }
-  }
-
+  const ui = MODE_UI[state.mode];
+  const ModePrompt = ui?.Prompt;
   const answered = new Set(round.answeredIds);
   return (
     <div className="round">
       <div className="stage enter">
-        <Timer state={state} />
-        <Prompt prompt={round.prompt} />
-        {locked ? (
-          <div className="locked">
-            <span className="locked-badge" aria-hidden>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12.5l4.5 4.5L19 7.5" />
-              </svg>
-            </span>
-            <div>
-              <span className="eyebrow">Locked in</span>
-              <div className="locked-answer">{round.yourAnswer}</div>
-              <p className="hint waiting">Nice. Waiting on the others</p>
-            </div>
-          </div>
-        ) : (
-          <form className="answer-form" onSubmit={submit}>
-            <input
-              ref={input}
-              type="text"
-              value={value}
-              maxLength={60}
-              placeholder={state.mode === "chainle" ? "One word" : "Your answer"}
-              autoComplete="off"
-              autoCorrect="off"
-              spellCheck={false}
-              enterKeyHint="send"
-              aria-label="Your answer"
-              onChange={(e) => setValue(e.target.value)}
-            />
-            <button className="btn btn-accent" disabled={busy || !value.trim()}>
-              {busy ? <span className="spinner" aria-label="Sending" /> : "Submit"}
-            </button>
-          </form>
-        )}
-        {error && <p className="error" role="alert" style={{ marginTop: 10 }}>{error}</p>}
+        <Timer key={round.stage} state={state} />
+        {ModePrompt ? <ModePrompt prompt={round.prompt} state={state} /> : <Prompt prompt={round.prompt} />}
+        {ui?.Play ? <ui.Play {...props} /> : <AnswerForm {...props} />}
       </div>
       <div className="answered-head enter enter-2">
-        <span className="eyebrow">Answers in</span>
+        <span className="eyebrow">{ui?.doneLabel?.(round.stage) ?? "Answers in"}</span>
         <span className="hint">{answered.size} of {state.players.length}</span>
       </div>
-      <ul className="answered enter enter-2" aria-label="Who has answered">
+      <ul className="answered enter enter-2" aria-label="Who's done">
         {state.players.map((p) => (
           <li key={p.id} data-done={answered.has(p.id)}>
             <Avatar name={p.name} size="sm" />
@@ -178,15 +125,30 @@ function Reveal({ state, token, refresh }: Props) {
   const best = reveal.extra.best as string | undefined;
   const top = (reveal.extra.top as { word: string; points: number }[] | undefined) ?? [];
   const last = state.currentRound >= state.totalRounds;
+  const ui = MODE_UI[state.mode];
+  const ModePrompt = ui?.Prompt;
 
   return (
     <div className="round">
       <div className="stage enter">
-        <Prompt prompt={reveal.prompt} small />
+        {ModePrompt ? <ModePrompt prompt={reveal.prompt} small state={state} /> : <Prompt prompt={reveal.prompt} small />}
+        {ui?.RevealBody ? <ui.RevealBody reveal={reveal} state={state} /> : (
         <ul className="results">
           {results.map((r, i) => {
             const rowStyle = { "--i": i } as React.CSSProperties;
             const d = r.detail as { answer?: string; tier?: number; tierName?: string; tierPoints?: number; bonus?: number; invalid?: boolean; verdict?: string };
+            if (ui) {
+              return (
+                <li key={r.playerId} className={r.playerId === state.you.id ? "me" : ""} style={rowStyle}>
+                  <Avatar name={names.get(r.playerId) ?? "?"} />
+                  <span className="who">{names.get(r.playerId) ?? "Someone"}</span>
+                  <span className="what">
+                    {ui.ResultWhat ? <ui.ResultWhat result={r} state={state} /> : r.raw ? r.raw : <span className="hint">No answer</span>}
+                  </span>
+                  <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} /></span>
+                </li>
+              );
+            }
             if (state.mode === "chainle") {
               return (
                 <li key={r.playerId} className={r.playerId === state.you.id ? "me" : ""} style={rowStyle}>
@@ -216,6 +178,8 @@ function Reveal({ state, token, refresh }: Props) {
             );
           })}
         </ul>
+        )}
+        {ui?.RevealExtra && <ui.RevealExtra reveal={reveal} state={state} />}
         {best && (
           <p className="best-link">
             Best link: <strong>{best}</strong>

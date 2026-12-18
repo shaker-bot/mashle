@@ -1,17 +1,42 @@
-export type Mode = "krillion" | "chainle";
+import { meta as fakedef } from "./modes/fakedef.meta";
+import { meta as herd } from "./modes/herd.meta";
+import { meta as hotcold } from "./modes/hotcold.meta";
+import { meta as ladder } from "./modes/ladder.meta";
+
+export type Mode = "krillion" | "chainle" | "hotcold" | "herd" | "ladder" | "fakedef";
 export type Phase = "lobby" | "playing" | "reveal" | "finished";
 
-export const MODES: Mode[] = ["krillion", "chainle"];
+export const MODES: Mode[] = ["krillion", "chainle", "hotcold", "herd", "ladder", "fakedef"];
+
+/**
+ * Everything about a mode that the browser needs too. Newer modes keep theirs in lib/modes/<mode>.meta.ts
+ * (which may only import types, since this file is shipped to the browser).
+ */
+export interface ModeMeta {
+  name: string;
+  tagline: string;
+  /**
+   * Seconds for each stage of a round. Most modes have one stage. A mode with a second stage (such as a vote)
+   * lists it here; the round moves on when everyone is done with a stage or its time runs out.
+   */
+  stages: number[];
+  /** Longest text accepted for an answer or a move. */
+  maxAnswerLength: number;
+  placeholder: string;
+  rules: RuleSection[];
+}
+
+const NEW_MODES = { hotcold, herd, ladder, fakedef } satisfies Record<string, ModeMeta>;
 export const MIN_ROUNDS = 6;
 export const MAX_ROUNDS = 10;
 export const DEFAULT_ROUNDS = 6;
 export const MAX_PLAYERS = 10;
 
-export const SECONDS_PER_ROUND: Record<Mode, number> = { krillion: 45, chainle: 60 };
+const OLD_SECONDS = { krillion: 45, chainle: 60 };
 
-export const MODE_NAMES: Record<Mode, string> = { krillion: "Krillion", chainle: "Chainle" };
+const OLD_NAMES = { krillion: "Krillion", chainle: "Chainle" };
 
-export const MODE_TAGLINES: Record<Mode, string> = {
+const OLD_TAGLINES = {
   krillion: "Name something that fits the clue. The rarer your answer, the more it's worth.",
   chainle: "Find the one word that links the clues. The closer the link, the higher the score.",
 };
@@ -21,7 +46,7 @@ export interface RuleSection {
   points: string[];
 }
 
-export const RULES: Record<Mode, RuleSection[]> = {
+const OLD_RULES: Record<"krillion" | "chainle", RuleSection[]> = {
   krillion: [
     {
       heading: "Each round",
@@ -67,3 +92,17 @@ export const RULES: Record<Mode, RuleSection[]> = {
     },
   ],
 };
+
+export const MODE_META: Record<Mode, ModeMeta> = {
+  krillion: { name: OLD_NAMES.krillion, tagline: OLD_TAGLINES.krillion, stages: [OLD_SECONDS.krillion], maxAnswerLength: 60, placeholder: "Your answer", rules: OLD_RULES.krillion },
+  chainle: { name: OLD_NAMES.chainle, tagline: OLD_TAGLINES.chainle, stages: [OLD_SECONDS.chainle], maxAnswerLength: 60, placeholder: "One word", rules: OLD_RULES.chainle },
+  ...NEW_MODES,
+};
+
+const each = <T>(f: (m: ModeMeta) => T) => Object.fromEntries(MODES.map((m) => [m, f(MODE_META[m])])) as Record<Mode, T>;
+
+/** Seconds in the first (answering) stage of a round. */
+export const SECONDS_PER_ROUND = each((m) => m.stages[0]);
+export const MODE_NAMES = each((m) => m.name);
+export const MODE_TAGLINES = each((m) => m.tagline);
+export const RULES = each((m) => m.rules);

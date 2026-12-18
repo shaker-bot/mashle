@@ -35,7 +35,7 @@ describe("rooms", () => {
   it("validates settings", async () => {
     await expect(create({ rounds: 5 })).rejects.toThrow(/between 6 and 10/);
     await expect(create({ rounds: 11 })).rejects.toThrow(/between 6 and 10/);
-    await expect(create({ mode: "chess" })).rejects.toThrow(/Krillion or Chainle/);
+    await expect(create({ mode: "chess" })).rejects.toThrow(/game mode/);
     await expect(create({ password: "abc" })).rejects.toThrow(/4 to 64/);
   });
 
