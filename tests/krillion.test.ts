@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { matchAnswer, scoreRound, type KrillionClue } from "@/lib/modes/krillion";
-import pack from "@/data/krillion.json";
+import { readFileSync } from "node:fs";
+import { parseKrillionPack } from "@/lib/modes/krillion-pack";
+const pack = parseKrillionPack(readFileSync("data/krillion.txt", "utf8"));
 import { answerKey } from "@/lib/text";
 
 const fruit: KrillionClue = {
@@ -53,7 +55,8 @@ describe("scoreRound", () => {
 
 describe("clue pack", () => {
   it("has unique ids and no answer listed twice in a clue", () => {
-    const clues = pack as KrillionClue[];
+    const clues = pack;
+    expect(clues.length).toBeGreaterThanOrEqual(50);
     expect(new Set(clues.map((c) => c.id)).size).toBe(clues.length);
     for (const c of clues) {
       const seen = new Set<string>();
@@ -63,6 +66,8 @@ describe("clue pack", () => {
             expect(seen.has(k), `${c.id}: ${entry}`).toBe(false);
             seen.add(k);
           }
+      expect(seen.size, `${c.id} needs more answers`).toBeGreaterThanOrEqual(15);
+      for (const t of ["1", "2", "3"] as const) expect(c.answers[t]?.length ?? 0, `${c.id} tier ${t}`).toBeGreaterThan(0);
     }
   });
 });

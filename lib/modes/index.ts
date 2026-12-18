@@ -4,6 +4,7 @@ import path from "node:path";
 import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainleKind, type ChainlePuzzle } from "./chainle";
 import type { Mode } from "../game";
 import { answerKey } from "../text";
+import { parseKrillionPack } from "./krillion-pack";
 import { rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
 
 export interface Submission {
@@ -41,7 +42,9 @@ function loadPack<T>(file: string): T[] {
   return JSON.parse(readFileSync(path.join(process.cwd(), "data", file), "utf8")) as T[];
 }
 
-const krillionClues = new Map(loadPack<KrillionClue>("krillion.json").map((c) => [c.id, c]));
+const krillionClues = new Map(
+  parseKrillionPack(readFileSync(path.join(process.cwd(), "data", "krillion.txt"), "utf8")).map((c) => [c.id, c]),
+);
 
 function krillionClue(id: string): KrillionClue {
   const c = krillionClues.get(id);

@@ -163,9 +163,10 @@ describe("krillion game flow", () => {
     const host = readToken(r.token);
     await rooms.startGame(host, r.code);
     const [{ plan }] = await db()`select plan from rooms where code = ${r.code}`;
-    const pack = (await import("@/data/krillion.json")).default as { id: string; answers: Record<string, string[]> }[];
+    const { parseKrillionPack } = await import("@/lib/modes/krillion-pack");
+    const pack = parseKrillionPack(readFileSync("data/krillion.txt", "utf8"));
     const clue = pack.find((c) => c.id === plan[0])!;
-    await rooms.answer(host, r.code, { round: 1, answer: clue.answers["1"][0].split("|")[0] });
+    await rooms.answer(host, r.code, { round: 1, answer: clue.answers["1"]![0].split("|")[0] });
     const s = await rooms.getRoomState(host, r.code);
     expect(s.players[0].score).toBe(10);
     expect(s.reveal?.results[0].detail.tierName).toBe("Common");

@@ -1,0 +1,460 @@
+# Krillion clue pack. See lib/modes/krillion-pack.ts for the format.
+# Tiers: 1 Common (10), 2 Familiar (30), 3 Rare (60), 4 Deep cut (85), 5 One in a krillion (100).
+
+## A fruit that is red
+1: apple, strawberry, cherry
+2: raspberry, watermelon, pomegranate | pomegranite, cranberry, tomato
+3: red grape, plum, red currant | redcurrant, dragon fruit | dragonfruit | pitaya, blood orange
+4: lingonberry, goji berry | goji | wolfberry, lychee | litchi, rambutan, red banana
+5: salmonberry, acerola | barbados cherry, cornelian cherry, surinam cherry | pitanga, rose hip | rosehip
+
+## A moon in our solar system
+1: the moon | moon | luna
+2: titan, europa, io, ganymede
+3: callisto, phobos, deimos, triton, enceladus
+4: charon, miranda, oberon, titania, mimas, iapetus, rhea, dione
+5: hyperion, nereid, umbriel, ariel, amalthea, tethys, proteus, pan, himalia, phoebe
+
+## A board game
+1: monopoly, chess, scrabble, checkers | draughts
+2: clue | cluedo, risk, battleship, connect four | connect 4, backgammon, sorry
+3: catan | settlers of catan, ticket to ride, trivial pursuit, pictionary, candy land | candyland, mouse trap, operation, guess who
+4: go, carcassonne, pandemic, chutes and ladders | snakes and ladders, othello | reversi, mancala, parcheesi | ludo, stratego, the game of life | life, chinese checkers
+5: agricola, twilight imperium, gloomhaven, terraforming mars, wingspan, puerto rico, azul, power grid, shogi, hnefatafl, senet, xiangqi
+
+## Something people eat for breakfast
+1: eggs | egg, cereal, toast, pancakes | pancake, bacon
+2: waffles | waffle, oatmeal | porridge, bagel, yogurt | yoghurt, french toast, sausage, muffin
+3: granola, hash browns | hash brown, croissant, omelette | omelet, grits, smoothie, breakfast burrito, avocado toast
+4: shakshuka, congee, eggs benedict, huevos rancheros, kippers, black pudding, chilaquiles, muesli, biscuits and gravy
+5: idli, dosa, natto, menemen, full english, poha, kedgeree, khachapuri, ful medames, arepa, upma
+
+## A breed of dog
+1: labrador | labrador retriever | lab, golden retriever, german shepherd, poodle, bulldog
+2: beagle, chihuahua, pug, dachshund, husky | siberian husky, rottweiler, boxer, corgi
+3: border collie, great dane, shih tzu, pomeranian, doberman, yorkshire terrier | yorkie, dalmatian, french bulldog | frenchie, greyhound
+4: bichon frise, weimaraner, basenji, akita, shiba inu, vizsla, whippet, samoyed, newfoundland, saint bernard | st bernard, bernese mountain dog
+5: xoloitzcuintli | xolo, komondor, puli, lagotto romagnolo, otterhound, azawakh, mudi, catahoula, bergamasco, kooikerhondje, lundehund
+
+## A musical instrument
+1: guitar, piano, drums | drum, violin
+2: flute, trumpet, saxophone | sax, cello, bass | bass guitar, clarinet, ukulele
+3: harp, trombone, harmonica, banjo, tuba, oboe, accordion, xylophone, keyboard
+4: bassoon, french horn, viola, mandolin, bagpipes, sitar, tambourine, marimba, harpsichord, piccolo, triangle
+5: theremin, hurdy gurdy, didgeridoo, erhu, kalimba, oud, shamisen, glockenspiel, sousaphone, balalaika, tabla, bouzouki, koto
+# ---------- Food and drink ----------
+
+## A vegetable
+1: carrot, broccoli, potato, lettuce, tomato
+2: cucumber, onion, spinach, corn, pea, celery, pepper | bell pepper, cabbage, cauliflower
+3: zucchini | courgette, asparagus, eggplant | aubergine, kale, radish, beet | beetroot, sweet potato, green bean
+4: artichoke, brussels sprout, leek, parsnip, turnip, okra, bok choy, squash, pumpkin, arugula | rocket
+5: kohlrabi, celeriac, salsify, jicama, rutabaga | swede, fennel, chard | swiss chard, daikon, romanesco, sunchoke | jerusalem artichoke, taro, cassava, fiddlehead, endive, watercress, collard greens | collards, mustard greens
+
+## A pizza topping
+1: pepperoni, cheese | mozzarella, mushroom, sausage
+2: ham, pineapple, olive, onion, bacon, green pepper | pepper, tomato
+3: spinach, chicken, jalapeno, anchovy, ground beef | beef, basil, garlic, salami
+4: artichoke, prosciutto, feta, arugula | rocket, sun dried tomato, ricotta, meatball, pesto
+5: egg, potato, clam, corn, truffle, fig, honey, goat cheese, capers, gorgonzola, nduja, soppressata, kimchi, pickles, broccoli rabe, shrimp, tuna
+
+## A type of cheese
+1: cheddar, mozzarella, swiss, parmesan
+2: brie, feta, gouda, provolone, american, cream cheese
+3: blue cheese, ricotta, camembert, monterey jack | jack, colby, gruyere, goat cheese | chevre, havarti
+4: manchego, halloumi, mascarpone, pecorino, roquefort, gorgonzola, stilton, muenster | munster, emmental, paneer, edam, cottage cheese, burrata, queso fresco
+5: taleggio, epoisses, comte, raclette, limburger, wensleydale, asiago, fontina, jarlsberg, oaxaca, cotija, stracchino, reblochon, leerdammer, red leicester, double gloucester, caerphilly, port salut
+
+## A type of pasta
+1: spaghetti, macaroni, penne, lasagna | lasagne
+2: fettuccine, linguine, ravioli, rigatoni, tortellini, fusilli | rotini
+3: farfalle | bow tie, orzo, angel hair | capellini, ziti, gnocchi, shells | conchiglie, cannelloni
+4: tagliatelle, pappardelle, orecchiette, bucatini, manicotti, vermicelli, ditalini, cavatappi, rotelle | wagon wheel
+5: strozzapreti, trofie, radiatori, gemelli, casarecce, paccheri, campanelle, mafaldine, agnolotti, cappelletti, garganelli, stelline, anelli, lumache, bigoli, pici, sedanini
+
+## A spice or herb
+1: salt, pepper, cinnamon, garlic, basil, oregano
+2: paprika, cumin, ginger, parsley, rosemary, thyme, chili powder, nutmeg, mint
+3: turmeric, cilantro | coriander, dill, sage, cayenne, bay leaf, clove, curry powder, chive
+4: cardamom, saffron, tarragon, allspice, fennel seed, marjoram, star anise, mustard seed, lemongrass
+5: sumac, fenugreek, asafoetida, mace, nigella, annatto, galangal, juniper, ajwain, grains of paradise, long pepper, epazote, lovage, savory, chervil, sorrel, za'atar | zaatar, mahlab, amchur
+
+## A type of soup
+1: chicken noodle, tomato, vegetable
+2: minestrone, clam chowder | chowder, french onion | onion, split pea | pea, broccoli cheddar, potato
+3: gazpacho, miso, pho, butternut squash, lentil, chili, ramen, beef stew
+4: borscht, gumbo, wonton, egg drop, hot and sour, tortilla, matzo ball, bisque, mulligatawny, cream of mushroom
+5: vichyssoise, bouillabaisse, cock a leekie, avgolemono, tom yum, tom kha, caldo verde, menudo, pozole, harira, cullen skink, sinigang, laksa, ribollita, solyanka, okroshka, callaloo, pepperpot
+
+## A dessert
+1: cake, ice cream, pie, cookie, brownie
+2: cheesecake, pudding, cupcake, donut | doughnut, apple pie, chocolate cake
+3: tiramisu, creme brulee, mousse, sundae, cobbler, fudge, jello | jelly, milkshake
+4: baklava, cannoli, eclair, macaron, panna cotta, souffle, trifle, flan, churros, gelato, sorbet, parfait
+5: pavlova, kulfi, mochi, gulab jamun, tres leches, baked alaska, clafoutis, profiterole, sticky toffee pudding, banoffee pie, eton mess, semifreddo, knafeh, halva, mille feuille, kheer, rasmalai, bread pudding, key lime pie
+
+## A cocktail
+1: margarita, martini, mojito
+2: pina colada, cosmopolitan, bloody mary, old fashioned, daiquiri, long island iced tea
+3: manhattan, mai tai, mimosa, whiskey sour, gin and tonic, moscow mule, negroni, screwdriver
+4: tom collins, sidecar, mint julep, white russian, aperol spritz, caipirinha, paloma, sangria
+5: sazerac, aviation, last word, gimlet, boulevardier, dark and stormy, hurricane, zombie, bellini, french 75, sea breeze, grasshopper, rusty nail, kir royale, bramble, corpse reviver, vesper, pisco sour, singapore sling, irish coffee
+
+## A fast food chain
+1: mcdonalds | mcdonald's, burger king, wendys | wendy's, kfc | kentucky fried chicken, subway
+2: taco bell, pizza hut, chick fil a | chickfila, dominos | domino's, popeyes, dunkin | dunkin donuts, starbucks, arbys | arby's
+3: sonic, jack in the box, five guys, in n out | in-n-out, chipotle, panda express, dairy queen, papa johns | papa john's
+4: whataburger, carls jr | carl's jr, hardees | hardee's, white castle, culvers | culver's, shake shack, little caesars, wingstop, jimmy johns | jimmy john's, del taco, qdoba, panera
+5: checkers, rallys, krystal, bojangles, el pollo loco, zaxbys | zaxby's, raising canes | raising cane's, church's chicken | churchs, long john silver's | long john silvers, a&w, steak n shake, jollibee, nandos | nando's, greggs, tim hortons, wienerschnitzel, firehouse subs, cook out | cookout
+
+## A type of bread
+1: white, wheat, sourdough, rye, baguette
+2: bagel, croissant, pita, multigrain, cornbread, french bread, garlic bread
+3: ciabatta, brioche, naan, tortilla, focaccia, english muffin, pumpernickel, flatbread
+4: challah, matzo | matzah, soda bread, roti, biscuit, babka, chapati, zwieback, potato bread
+5: injera, lavash, bannock, paratha, puri, pandesal, pão de queijo | pao de queijo, stollen, panettone, fougasse, bialy, crumpet, pretzel, arepa, pain de mie, bammy, roggenbrot, kulcha, bhatura
+
+## Something you put on a hot dog
+1: ketchup, mustard, relish, onion
+2: chili, cheese, sauerkraut, mayo | mayonnaise
+3: jalapeno, pickle, bacon, coleslaw | slaw, tomato
+4: celery salt, sport pepper, barbecue sauce | bbq sauce, sriracha, hot sauce, cream cheese, avocado
+5: kimchi, pineapple, mashed potato, crushed chips, fried egg, peanut butter, teriyaki, wasabi, salsa, banana pepper, guacamole, ranch, curry ketchup
+
+## A type of nut
+1: peanut, almond, cashew, walnut
+2: pecan, pistachio, hazelnut | filbert, macadamia
+3: brazil nut, pine nut, chestnut, coconut
+4: acorn, hickory, beechnut, kola nut | cola nut, betel nut | areca
+5: candlenut, pili nut, tiger nut, baru, marcona, sacha inchi, mongongo, kukui, ginkgo nut, butternut, chinquapin, heartnut, monkey puzzle, bunya nut, peach kernel
+
+## A citrus fruit
+1: orange, lemon, lime, grapefruit
+2: tangerine, clementine, mandarin
+3: blood orange, kumquat, pomelo | pummelo, key lime
+4: yuzu, satsuma, tangelo, citron, bergamot, meyer lemon
+5: ugli fruit | ugli, calamansi | calamondin, sudachi, finger lime, buddhas hand | buddha's hand, kaffir lime | makrut lime, dekopon | sumo, minneola, rangpur, kabosu, chinotto, sweet lime, mikan, ponkan, cara cara
+
+## A breakfast cereal
+1: cheerios, frosted flakes, corn flakes, lucky charms, froot loops
+2: rice krispies, cinnamon toast crunch, special k, raisin bran, cap'n crunch | capn crunch, cocoa puffs, honey nut cheerios
+3: fruity pebbles, apple jacks, trix, frosted mini wheats | mini wheats, honey bunches of oats, kix, cocoa krispies, golden grahams
+4: count chocula, cookie crisp, corn pops, reese's puffs | reeses puffs, grape nuts, life, chex, wheaties, honey smacks | smacks, crispix, shreddies
+5: franken berry, boo berry, cracklin oat bran, kashi, mueslix, quisp, oreo o's, cinnamon life, total, product 19, alpha bits, weetabix, crunch berries, krave, cocoa pebbles, waffle crisp, oatmeal squares
+
+## A type of potato dish
+1: french fries | fries, mashed potatoes, baked potato, chips
+2: hash browns, potato salad, tater tots, potato skins, roast potatoes, home fries
+3: au gratin, scalloped potatoes, wedges, curly fries, latkes, twice baked potato
+4: gnocchi, poutine, rosti, shepherds pie | shepherd's pie, duchess potatoes, potato pancakes, croquettes, colcannon
+5: hasselback, boxty, aligot, patatas bravas, aloo gobi, pommes anna, tartiflette, champ, rumbledethumps, papas arrugadas, bubble and squeak, lyonnaise, dauphinoise, tortilla espanola, vada pav, pierogi
+
+## A sandwich
+1: ham, turkey, grilled cheese, blt | bacon lettuce and tomato, peanut butter and jelly | pbj
+2: club, tuna, philly cheesesteak | cheesesteak, reuben, sub, egg salad, chicken salad
+3: cuban, french dip, meatball, monte cristo, sloppy joe, panini, hoagie, gyro
+4: muffuletta, banh mi, po boy | po' boy, croque monsieur, cubano, patty melt, hero, torta, falafel
+5: chacarero, francesinha, smorrebrod, bocadillo, chip butty, katsu sando, tramezzino, chivito, horseshoe, beef on weck, spiedie, pambazo, choripan, mitraillette, bauru, primanti, zapiekanka, tuna melt
+
+## A drink at a coffee shop
+1: coffee, latte, cappuccino, espresso
+2: mocha, americano, macchiato, frappuccino | frappe, hot chocolate, iced coffee, tea
+3: chai latte | chai, cold brew, flat white, cortado, chai tea, matcha latte | matcha, cafe au lait
+4: affogato, red eye, breve, london fog, nitro cold brew, lungo, ristretto, doppio, dirty chai
+5: cafe de olla, cafe bombon, galao, vienna coffee, irish coffee, piccolo, gibraltar, turkish coffee, dalgona, golden milk, yerba mate, egg coffee, café cubano | cafe cubano, long black, mazagran
+
+## A candy bar
+1: snickers, kit kat, hershey's | hersheys, twix, milky way
+2: reese's | reeses, three musketeers | 3 musketeers, butterfinger, mounds, almond joy, baby ruth
+3: crunch | nestle crunch, payday, heath, kinder bueno, toblerone, mr goodbar, 100 grand
+4: oh henry, zero, skor, take 5, whatchamacallit, mars, aero, cadbury dairy milk | dairy milk, rolo, caramello, symphony
+5: clark, charleston chew, abba zaba, big hunk, chick o stick, idaho spud, mallo cup, sky bar, goo goo cluster, wunderbar, crunchie, flake, wispa, double decker, boost, lion, picnic, star bar, cherry mash, marathon, chunky
+
+## A thing you can grill
+1: burger | hamburger, steak, hot dog, chicken
+2: corn, ribs, sausage, salmon | fish, bratwurst | brat
+3: shrimp, kebab | kabob, vegetables, pork chop, portobello | mushroom, pineapple
+4: zucchini, eggplant, asparagus, halloumi, tofu, peach, lobster, pizza, flatbread, onion
+5: watermelon, romaine, avocado, oysters, octopus, banana, cabbage, sweet potato, bread, cheese, quail, scallops, figs, lamb, artichoke, okra, plantain
+
+## A sushi item
+1: california roll, salmon, tuna, spicy tuna roll
+2: shrimp tempura roll | tempura roll, eel | unagi, philadelphia roll | philly roll, nigiri, sashimi
+3: yellowtail | hamachi, dragon roll, rainbow roll, cucumber roll | kappa maki, avocado roll
+4: tamago, uni | sea urchin, ikura | salmon roe, octopus | tako, spider roll, caterpillar roll, toro, inari
+5: saba | mackerel, hotate | scallop, ebi, amaebi | sweet shrimp, tobiko, kanpachi, hokkigai, ika | squid, aji, natto roll, futomaki, temaki, chirashi, gunkan, kohada, anago, masago, oshizushi
+
+## Something you can put in a salad
+1: lettuce, tomato, cucumber, carrot, cheese
+2: croutons, onion, olive, spinach, egg, chicken, bacon, ranch | dressing
+3: avocado, walnut, pepper, corn, radish, feta, cranberry | dried cranberry, apple, beans
+4: quinoa, chickpea, sunflower seeds, pomegranate, beet, artichoke, goat cheese, pecan, strawberry, mandarin orange
+5: jicama, farro, nasturtium, pickled onion, anchovy, seaweed, edamame, heart of palm, kohlrabi, watermelon radish, pepitas, crispy shallot, tahini, fennel, persimmon, grapes, tofu
+
+## A kind of pie
+1: apple, pumpkin, cherry, pecan
+2: blueberry, key lime, lemon meringue, sweet potato, peach, banana cream
+3: chocolate cream, coconut cream, strawberry rhubarb, chicken pot pie | pot pie, shepherd's pie | shepherds pie, mince
+4: boston cream, mississippi mud, banoffee, shoofly, rhubarb, blackberry, chess, pork pie, cottage pie
+5: grasshopper, buttermilk, sugar cream, vinegar, steak and kidney, tamale pie, frito pie, cheese and onion, tourtiere, bakewell, mud pie, black bottom, hand pie, galette, ice box, gooseberry, saskatoon berry, huckleberry
+
+## A kind of sauce
+1: ketchup, barbecue | bbq, soy, hot sauce
+2: mayo | mayonnaise, ranch, alfredo, marinara, pesto, gravy, salsa
+3: teriyaki, sriracha, hollandaise, tartar, sweet and sour, buffalo, honey mustard, worcestershire
+4: chimichurri, aioli, tzatziki, hoisin, bechamel, romesco, remoulade, mole, tahini, enchilada
+5: bearnaise, beurre blanc, gochujang, ponzu, nuoc cham, harissa, zhug, mojo, salsa verde, ajvar, piri piri | peri peri, chermoula, sauce gribiche, ravigote, espagnole, velouté | veloute, ssamjang, xo sauce
+
+## A juice
+1: orange, apple, grape, cranberry
+2: grapefruit, tomato, lemonade, pineapple, carrot
+3: pomegranate, mango, prune, vegetable | v8, lime, watermelon, peach
+4: guava, passion fruit, beet, celery, papaya, coconut water, cherry, pear
+5: noni, acai, sea buckthorn, sugarcane, tamarind, soursop, lychee, wheatgrass, aloe vera, elderberry, black currant, kale, ginger, calamansi, cantaloupe, jamun, kokum, amla
+# ---------- Animals and nature ----------
+
+## An animal that lives in the ocean
+1: shark, whale, dolphin, fish, octopus
+2: jellyfish, seal, crab, starfish | sea star, turtle | sea turtle, squid, lobster
+3: stingray | ray, sea lion, walrus, eel, clownfish, seahorse, orca | killer whale, shrimp
+4: manatee, narwhal, sea urchin, manta ray, swordfish, barracuda, otter | sea otter, coral, anemone | sea anemone, pufferfish, tuna
+5: nudibranch, dugong, sea cucumber, cuttlefish, anglerfish, oarfish, beluga, vaquita, frogfish, sunfish | mola, hagfish, sea pen, siphonophore, blobfish, krill, nautilus, sea butterfly, wobbegong, leafy seadragon, giant isopod, coelacanth
+
+## A bird
+1: eagle, robin, pigeon, crow, owl, parrot
+2: hawk, duck, penguin, flamingo, sparrow, blue jay, cardinal, chicken, turkey, swan, seagull | gull
+3: hummingbird, woodpecker, pelican, ostrich, peacock, falcon, goose, crane, vulture, raven, canary
+4: toucan, heron, stork, emu, albatross, condor, kingfisher, puffin, magpie, finch, oriole, kiwi, mockingbird
+5: hoopoe, shoebill, cassowary, kakapo, lyrebird, quetzal, secretary bird, bowerbird, frigatebird, booby | blue footed booby, roadrunner, potoo, oystercatcher, avocet, nightjar, whippoorwill, hoatzin, tui, wren, nuthatch
+
+## A pet
+1: dog, cat, fish, hamster, bird
+2: rabbit | bunny, guinea pig, parrot, turtle, goldfish, snake
+3: lizard, gerbil, ferret, mouse, rat, horse, parakeet | budgie, hermit crab
+4: chinchilla, hedgehog, tortoise, iguana, gecko, bearded dragon, frog, cockatiel, pig, axolotl, chicken
+5: tarantula, sugar glider, scorpion, stick insect, sea monkey, degu, millipede, hissing cockroach, goat, alpaca, skunk, capybara, tree frog, chameleon, ant farm, snail, duck, fennec fox
+
+## An animal you might see at a farm
+1: cow, pig, chicken, horse, sheep
+2: goat, duck, turkey, donkey, rooster, lamb
+3: llama, goose, rabbit, alpaca, mule, pony, cat, dog
+4: ox, bull, calf, piglet, emu, ostrich, guinea fowl, peacock, bison | buffalo
+5: yak, water buffalo, quail, pheasant, mink, bees, worm, mouse, barn owl, swallow, zebu, camel, deer, rhea, ferret, chinchilla, silkworm, pigeon
+
+## An insect or bug
+1: ant, bee, fly, spider, mosquito, butterfly
+2: ladybug | ladybird, beetle, grasshopper, cockroach | roach, moth, wasp, dragonfly
+3: cricket, termite, firefly, caterpillar, flea, tick, centipede, praying mantis | mantis, hornet
+4: stink bug, cicada, earwig, aphid, weevil, silverfish, millipede, bed bug, louse | lice, gnat, katydid
+5: walking stick | stick insect, mayfly, damselfly, lacewing, water strider, dung beetle, scarab, assassin bug, hercules beetle, thrips, springtail, cockchafer, antlion, botfly, kissing bug, leafhopper, mealybug, sawfly, stonefly, caddisfly
+
+## An animal found in Africa
+1: lion, elephant, giraffe, zebra
+2: hippo | hippopotamus, rhino | rhinoceros, cheetah, gorilla, leopard, hyena, crocodile
+3: chimpanzee, meerkat, warthog, baboon, wildebeest | gnu, gazelle, ostrich, flamingo
+4: antelope, impala, jackal, mongoose, lemur, okapi, kudu, buffalo | cape buffalo, vulture, wild dog | african wild dog
+5: aardvark, pangolin, bonobo, serval, caracal, dik dik, springbok, bushbaby | galago, oryx, gerenuk, shoebill, secretary bird, fossa, mandrill, eland, hartebeest, klipspringer, aardwolf, honey badger, tsetse fly
+
+## A type of tree
+1: oak, pine, maple, palm
+2: birch, willow, elm, apple, cherry, christmas tree, fir, redwood
+3: cedar, spruce, sequoia, ash, cypress, poplar, aspen, magnolia, dogwood
+4: sycamore, beech, hickory, walnut, eucalyptus, chestnut, olive, juniper, hemlock, larch, baobab
+5: ginkgo, sassafras, linden | basswood, hornbeam, rowan | mountain ash, yew, alder, catalpa, jacaranda, banyan, mangrove, tamarack, cottonwood, buckeye, mahogany, teak, kapok, joshua tree, monkey puzzle, bristlecone
+
+## A type of flower
+1: rose, daisy, tulip, sunflower, lily
+2: orchid, daffodil, carnation, dandelion, lilac, lavender, violet
+3: marigold, hydrangea, peony, iris, chrysanthemum | mum, poppy, jasmine, petunia, lotus
+4: magnolia, gardenia, hibiscus, geranium, dahlia, zinnia, begonia, azalea, camellia, snapdragon, pansy
+5: hellebore, ranunculus, anemone, protea, foxglove, delphinium, larkspur, columbine, freesia, gerbera, amaryllis, edelweiss, bird of paradise, bleeding heart, cosmos, aster, calendula, plumeria, wisteria, crocus
+
+## An animal with stripes
+1: zebra, tiger, skunk
+2: bee, raccoon | racoon, chipmunk, clownfish
+3: okapi, badger, lemur | ring tailed lemur, tabby cat | tabby, wasp, snake, bongo
+4: hyena | striped hyena, tapir | baby tapir, coral snake, garter snake, numbat, kudu, lionfish, zebra fish | zebrafish
+5: thylacine | tasmanian tiger, quagga, sergeant major, zebra shark, banded mongoose, striped polecat, mandrill, angelfish, convict cichlid, sea krait, bumblebee, zebra finch, cinnabar caterpillar, hoopoe, ring tailed cat
+
+## Something you find at the beach
+1: sand, water, shells | seashell, waves, umbrella
+2: towel, sunscreen, seaweed, crab, lifeguard, sandcastle, surfboard, seagull
+3: rocks, driftwood, starfish, beach ball, bucket, shovel | spade, boardwalk, pier
+4: tide pool, jellyfish, sea glass, dunes, kite, flip flops, cooler, sunglasses, volleyball
+5: sand dollar, barnacle, sea urchin, kelp, sandpiper, hermit crab, metal detector, cabana, groyne, jetty, conch, lighthouse, ice cream truck, lifebuoy, sand flea, whelk, mussel, pelican
+
+## A weather event
+1: rain, snow, storm, thunder, lightning
+2: hurricane, tornado, wind, hail, fog, sleet, drought
+3: blizzard, flood, heat wave, monsoon, typhoon, cyclone, thunderstorm, frost
+4: sandstorm | dust storm, ice storm, hailstorm, drizzle, mist, rainbow, gale, cold snap, flash flood
+5: derecho, haboob, waterspout, microburst, polar vortex, chinook, nor'easter | noreaster, sirocco, mistral, firenado, freezing rain, graupel, squall, whiteout, ball lightning, aurora, el nino, dust devil
+
+## A gemstone
+1: diamond, ruby, emerald, sapphire
+2: pearl, amethyst, opal, topaz, jade
+3: garnet, turquoise, aquamarine, onyx, quartz, peridot
+4: citrine, moonstone, tanzanite, tourmaline, lapis lazuli | lapis, amber, jasper, obsidian
+5: alexandrite, tiger's eye | tigers eye, spinel, morganite, kunzite, chrysoberyl, zircon, beryl, iolite, sunstone, labradorite, malachite, rhodochrosite, bloodstone, carnelian, agate, sodalite, moissanite, benitoite, painite, jet
+
+## A dinosaur or prehistoric creature
+1: t rex | tyrannosaurus | tyrannosaurus rex, triceratops, stegosaurus, velociraptor | raptor
+2: brontosaurus, pterodactyl, brachiosaurus, mammoth | woolly mammoth, saber tooth tiger | sabertooth
+3: spinosaurus, ankylosaurus, diplodocus, allosaurus, parasaurolophus, iguanodon, megalodon
+4: pachycephalosaurus, dilophosaurus, archaeopteryx, pteranodon, mosasaurus, plesiosaurus, apatosaurus, carnotaurus, gallimimus
+5: deinonychus, compsognathus, therizinosaurus, giganotosaurus, argentinosaurus, microraptor, oviraptor, troodon, utahraptor, dimetrodon, quetzalcoatlus, ichthyosaur, baryonyx, suchomimus, maiasaura, edmontosaurus, amargasaurus, kentrosaurus
+
+## An animal that hibernates
+1: bear, groundhog, bat
+2: chipmunk, squirrel, hedgehog, frog, turtle, snake
+3: skunk, raccoon, prairie dog, toad, ladybug, snail, woodchuck
+4: dormouse, marmot, bumblebee, salamander, lizard, garter snake, box turtle
+5: echidna, lemur | fat tailed dwarf lemur, poorwill, wood frog, ground squirrel, jumping mouse, tenrec, hamster, alligator, honeypossum, arctic ground squirrel, badger, polar bear, pygmy possum, mourning cloak
+
+## A sound an animal makes
+1: bark, meow, moo, oink, quack, roar
+2: woof, hiss, chirp, tweet, neigh, baa, growl, purr, buzz
+3: howl, cluck, honk, hoot, squeak, ribbit, croak, gobble, cock a doodle doo, whinny
+4: bleat, bray, caw, coo, trumpet, snort, yelp, squawk, cackle, chatter, bellow, grunt
+5: whicker, bugle, stridulate, chuff, gibber, low, warble, trill, gaggle, nicker, yip, yowl, caterwaul, screech, ululate, drum, keen, mewl, chitter, whinge
+
+## A reptile or amphibian
+1: snake, lizard, turtle, frog, alligator, crocodile
+2: toad, iguana, gecko, chameleon, salamander, tortoise
+3: komodo dragon, rattlesnake, python, cobra, newt, axolotl, boa
+4: anaconda, gila monster, bearded dragon, monitor lizard, viper, mamba, tree frog, caiman, skink
+5: tuatara, caecilian, hellbender, gharial, mudpuppy, olm, basilisk lizard, thorny devil, frilled lizard, horned toad | horned lizard, glass lizard, leatherback, matamata, siren, poison dart frog, slow worm, tegu, uromastyx
+
+## A type of fish people eat
+1: salmon, tuna, cod, tilapia
+2: catfish, trout, halibut, haddock, mahi mahi, sardine, anchovy
+3: bass, swordfish, snapper, mackerel, flounder, sole, perch, herring
+4: grouper, pollock, walleye, monkfish, sea bream, branzino | sea bass, carp, pike, eel
+5: barramundi, hake, turbot, john dory, plaice, skate, shad, smelt, whiting, wahoo, cobia, pompano, dorade, arctic char, sablefish | black cod, butterfish, milkfish, bonito, kingfish, lingcod, orange roughy, opah
+
+## A planet, star or object in space
+1: sun, moon, earth, mars, jupiter
+2: saturn, venus, mercury, pluto, neptune, uranus, comet, asteroid
+3: black hole, meteor, galaxy, milky way, north star | polaris, nebula, supernova
+4: sirius, betelgeuse, andromeda, quasar, pulsar, halley's comet | halleys comet, ceres, alpha centauri, red giant
+5: proxima centauri, eris, makemake, haumea, sedna, vega, rigel, aldebaran, arcturus, oort cloud, kuiper belt, magnetar, white dwarf, brown dwarf, sagittarius a, crab nebula, pleiades, antares, canopus, deneb, fomalhaut, oumuamua
+# ---------- Entertainment ----------
+
+## A Disney animated movie
+1: frozen, the lion king | lion king, aladdin, moana
+2: cinderella, beauty and the beast, the little mermaid | little mermaid, toy story, snow white, tangled, finding nemo
+3: encanto, zootopia, mulan, pocahontas, peter pan, bambi, dumbo, pinocchio, cars, up, coco
+4: lilo and stitch, the jungle book | jungle book, hercules, tarzan, sleeping beauty, ratatouille, wall e | walle, monsters inc, the incredibles | incredibles, inside out, big hero 6, wreck it ralph
+5: the black cauldron, treasure planet, atlantis, the emperors new groove | emperor's new groove, brother bear, home on the range, chicken little, bolt, meet the robinsons, oliver and company, the rescuers, robin hood, fantasia, the aristocats, the sword in the stone, raya and the last dragon, strange world, wish, the great mouse detective, the fox and the hound, dinosaur, luca, elemental, turning red, onward, soul
+
+## A superhero
+1: superman, batman, spider man | spiderman, wonder woman, iron man
+2: captain america, hulk, thor, black panther, wolverine, flash, aquaman
+3: black widow, green lantern, deadpool, doctor strange, ant man, captain marvel, robin, hawkeye
+4: cyclops, storm, daredevil, green arrow, shazam, cyborg, supergirl, vision, scarlet witch, falcon, groot, star lord
+5: moon knight, blue beetle, martian manhunter, nightcrawler, gambit, rogue, beast, booster gold, she hulk, squirrel girl, ms marvel, hawkgirl, zatanna, the atom, swamp thing, jean grey, silver surfer, nova, iron fist, luke cage, jessica jones, beta ray bill, captain britain
+
+## A video game franchise
+1: mario | super mario, minecraft, fortnite, call of duty, pokemon
+2: zelda | the legend of zelda, grand theft auto | gta, halo, sonic, tetris, fifa | ea sports fc, madden
+3: pac man | pacman, street fighter, mortal kombat, the sims | sims, final fantasy, assassin's creed | assassins creed, donkey kong, kirby
+4: metroid, resident evil, god of war, animal crossing, overwatch, league of legends, world of warcraft, elder scrolls | skyrim, fallout, uncharted
+5: katamari, earthbound, okami, ratchet and clank, sly cooper, banjo kazooie, castlevania, mega man, bioshock, portal, half life, dark souls, kingdom hearts, metal gear, star fox, fire emblem, persona, xenoblade, spyro, crash bandicoot, rayman, f zero, pikmin, splatoon
+
+## A board or card game played with a standard deck of cards
+1: poker, go fish, solitaire, blackjack | 21
+2: war, crazy eights, rummy | gin rummy, old maid, spades, hearts, slapjack
+3: bridge, uno, euchre, snap, spit, speed, cribbage, egyptian ratscrew
+4: canasta, pinochle, president | presidents, baccarat, texas holdem, cheat, kings in the corner, garbage
+5: whist, bezique, piquet, cassino, skat, sheepshead, oh hell, durak, briscola, scopa, tichu, spoons, nertz, pitch, spite and malice, hand and foot, golf, rook, mau mau, klondike, freecell
+
+## A famous band
+1: the beatles | beatles, queen, the rolling stones | rolling stones, coldplay, abba
+2: nirvana, led zeppelin, pink floyd, ac dc | acdc, metallica, maroon 5, u2, aerosmith
+3: the who, imagine dragons, one direction, guns n roses | guns n' roses, red hot chili peppers, foo fighters, bon jovi, linkin park, green day
+4: fleetwood mac, the eagles | eagles, the doors, radiohead, the police, journey, oasis, blink 182, the killers, arctic monkeys, black sabbath, def leppard, the clash
+5: talking heads, the smiths, joy division, the velvet underground, pixies, sonic youth, the kinks, the byrds, the zombies, steely dan, rush, yes, genesis, the cure, depeche mode, new order, the strokes, interpol, pavement, wilco, neutral milk hotel, the replacements, husker du
+
+## A Harry Potter character
+1: harry potter | harry, hermione granger | hermione, ron weasley | ron, dumbledore, voldemort, snape
+2: hagrid, draco malfoy | draco, sirius black, dobby, ginny weasley | ginny, neville longbottom | neville, mcgonagall
+3: luna lovegood | luna, bellatrix lestrange | bellatrix, lupin, fred weasley | fred, george weasley | george, cedric diggory | cedric, dudley, hedwig
+4: lucius malfoy, mad eye moody | moody, umbrage, cho chang, kreacher, peter pettigrew | wormtail, tonks, arthur weasley, molly weasley, percy weasley, petunia dursley, vernon dursley, quirrell, filch
+5: gilderoy lockhart | lockhart, sybill trelawney | trelawney, xenophilius lovegood, aberforth, griphook, ollivander, slughorn, firenze, buckbeak, fawkes, crookshanks, nagini, scabbers, dean thomas, seamus finnigan, lavender brown, colin creevey, viktor krum, fleur delacour, oliver wood, madam pomfrey, grindelwald, kingsley shacklebolt, moaning myrtle, nearly headless nick, peeves, aragog
+
+## A sitcom
+1: friends, the office, seinfeld, the simpsons
+2: how i met your mother, the big bang theory | big bang theory, modern family, parks and recreation | parks and rec, brooklyn nine nine, cheers, full house
+3: frasier, family guy, arrested development, scrubs, two and a half men, new girl, community, the fresh prince of bel air | fresh prince
+4: 30 rock, its always sunny in philadelphia | always sunny, curb your enthusiasm, everybody loves raymond, the golden girls | golden girls, happy days, mash, malcolm in the middle, schitts creek | schitt's creek, abbott elementary, that 70s show
+5: taxi, the good place, veep, fawlty towers, the it crowd, father ted, spaced, peep show, blackadder, the young ones, newsradio, news radio, wkrp in cincinnati, barney miller, three's company, mork and mindy, alf, perfect strangers, the nanny, home improvement, bobs burgers, ted lasso, what we do in the shadows, superstore, black ish
+
+## A Shakespeare play
+1: romeo and juliet, hamlet, macbeth, othello
+2: a midsummer night's dream | a midsummer nights dream, king lear, the tempest | tempest, julius caesar, much ado about nothing
+3: the merchant of venice | merchant of venice, twelfth night, the taming of the shrew | taming of the shrew, as you like it, richard iii
+4: antony and cleopatra, the winter's tale | the winters tale, henry v, richard ii, coriolanus, measure for measure, the comedy of errors | comedy of errors
+5: titus andronicus, timon of athens, pericles, cymbeline, troilus and cressida, alls well that ends well | all's well that ends well, loves labours lost | love's labour's lost, the two gentlemen of verona, the merry wives of windsor, henry iv, henry vi, henry viii, king john, the two noble kinsmen
+
+## A musical (on stage)
+1: hamilton, the lion king, wicked, les miserables | les mis, the phantom of the opera | phantom of the opera
+2: cats, chicago, grease, mamma mia, rent, the sound of music | sound of music, annie
+3: dear evan hansen, hairspray, west side story, the book of mormon | book of mormon, mary poppins, frozen, aladdin, beauty and the beast, oklahoma
+4: cabaret, into the woods, sweeney todd, fiddler on the roof, a chorus line, evita, jersey boys, kinky boots, hadestown, six, waitress, matilda, mean girls
+5: come from away, spring awakening, next to normal, avenue q, the producers, little shop of horrors, assassins, company, sunday in the park with george, pippin, godspell, hedwig and the angry inch, fun home, the color purple, in the heights, once, urinetown, bat out of hell, the band's visit, natasha pierre and the great comet, falsettos, she loves me
+
+## A famous painter
+1: picasso, van gogh, leonardo da vinci | da vinci, michelangelo, monet
+2: rembrandt, salvador dali | dali, andy warhol | warhol, frida kahlo | kahlo, raphael
+3: matisse, renoir, cezanne, jackson pollock | pollock, georgia o'keeffe | okeeffe, degas, botticelli, vermeer
+4: edward hopper | hopper, klimt, magritte, goya, munch, caravaggio, rothko, basquiat, kandinsky, manet, seurat, titian
+5: bosch, bruegel, el greco, velazquez, turner, constable, caspar david friedrich, delacroix, gauguin, toulouse lautrec, modigliani, chagall, miro, mondrian, schiele, hokusai, artemisia gentileschi, hilma af klint, francis bacon, lucian freud, hockney, gerhard richter, joan mitchell
+
+## A Pixar movie
+1: toy story, finding nemo, cars, up, the incredibles | incredibles
+2: monsters inc | monsters, inc., ratatouille, wall e | walle, inside out, coco, brave
+3: a bugs life | a bug's life, finding dory, toy story 2, toy story 3, monsters university, soul, luca
+4: onward, turning red, the good dinosaur, elemental, incredibles 2, cars 2, cars 3, toy story 4, inside out 2, lightyear
+5: elio, red's dream, luxo jr, tin toy, knick knack, geris game | geri's game, for the birds, la luna, piper, bao, kitbull, lava, purl, day and night, partly cloudy, presto, sanjay's super team, the blue umbrella
+
+## A cartoon character
+1: mickey mouse, bugs bunny, spongebob | spongebob squarepants, homer simpson, scooby doo
+2: daffy duck, donald duck, tom and jerry | tom | jerry, bart simpson, popeye, garfield, snoopy, charlie brown
+3: fred flintstone, tweety, road runner, wile e coyote, patrick star, goofy, pikachu, pink panther
+4: yogi bear, woody woodpecker, porky pig, elmer fudd, scrooge mcduck, rocky and bullwinkle | bullwinkle, dexter, peter griffin, stewie, eric cartman | cartman
+5: courage the cowardly dog, johnny bravo, ren and stimpy, invader zim, aeon flux, beavis, daria, hong kong phooey, top cat, huckleberry hound, quick draw mcgraw, felix the cat, betty boop, mighty mouse, heckle and jeckle, droopy, foghorn leghorn, pepe le pew, marvin the martian, yosemite sam, gumby, underdog, speed racer
+
+## A famous magician or magic trick
+1: houdini | harry houdini, david copperfield, card trick, sawing a woman in half
+2: rabbit out of a hat, disappearing act, criss angel, david blaine, penn and teller, levitation
+3: pick a card, coin trick, escape act, mind reading, cups and balls, linking rings
+4: three card monte, zig zag lady, metamorphosis, straitjacket escape, siegfried and roy, the vanishing elephant
+5: misdirection, chinese water torture cell, bullet catch, ambitious card, three shell game, indian rope trick, dynamo, derren brown, ricky jay, lance burton, mac king, shin lim, dai vernon, harry blackstone, chung ling soo, robert houdin, the floating ball, sponge balls, needle swallowing
+
+## A dance style
+1: ballet, hip hop, salsa, tap, tango
+2: jazz, ballroom, waltz, breakdancing | breaking, swing, square dance, line dancing
+3: cha cha, foxtrot, flamenco, belly dance, contemporary, irish dance, disco
+4: samba, rumba, mambo, bachata, merengue, polka, lindy hop, quickstep, charleston, moonwalk, krump, popping
+5: kathak, bharatanatyam, capoeira, haka, hula, voguing, paso doble, jive, zumba, bolero, kizomba, morris dance, clogging, krumping, tutting, cumbia, bhangra, lezginka, krakowiak, sirtaki, tarantella, butoh
+
+## A TV game show
+1: jeopardy, wheel of fortune, the price is right | price is right, family feud
+2: who wants to be a millionaire | millionaire, deal or no deal, survivor, the voice, american idol
+3: the weakest link, match game, are you smarter than a 5th grader, password, the newlywed game, lets make a deal | let's make a deal
+4: hollywood squares, press your luck, the dating game, double dare, supermarket sweep, minute to win it, wipeout, the chase, pyramid | $100,000 pyramid
+5: the joker's wild, card sharks, concentration, blockbusters, legends of the hidden temple, nickelodeon guts | guts, fear factor, the gong show, tic tac dough, remote control, win ben stein's money, chain reaction, catchphrase, countdown, university challenge, taskmaster, only connect, the crystal maze, the floor, lingo
+
+## A movie villain
+1: darth vader, the joker | joker, voldemort, thanos
+2: hannibal lecter, freddy krueger, michael myers, jaws | the shark, scar, the wicked witch of the west | wicked witch
+3: jason voorhees, pennywise, ursula, maleficent, cruella de vil | cruella, loki, the terminator | terminator, norman bates
+4: hans gruber, agent smith, nurse ratched, annie wilkes, emperor palpatine | palpatine, jafar, gollum, sauron, keyser soze, chucky, the predator
+5: anton chigurh, amon goeth, hal 9000 | hal, frank booth, gordon gekko, colonel landa | hans landa, bill the butcher, roy batty, judge doom, khan, the t 1000 | t1000, auric goldfinger, blofeld, ernst stavro blofeld, gaston, frollo, mother gothel, syndrome, lotso, kylo ren, bane, harry lime, the alien
+
+## A Beatles song
+1: hey jude, let it be, yesterday, yellow submarine
+2: here comes the sun, come together, help, all you need is love, twist and shout, i want to hold your hand
+3: penny lane, strawberry fields forever, eleanor rigby, a hard day's night | a hard days night, love me do, blackbird, something
+4: lucy in the sky with diamonds, ob la di ob la da, while my guitar gently weeps, get back, revolution, in my life, norwegian wood, ticket to ride
+5: i am the walrus, a day in the life, tomorrow never knows, dear prudence, rocky raccoon, happiness is a warm gun, julia, martha my dear, octopus's garden | octopuses garden, mean mr mustard, polythene pam, golden slumbers, carry that weight, the end, her majesty, taxman, rain, paperback writer, nowhere man, drive my car, helter skelter, glass onion, savoy truffle
