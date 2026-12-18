@@ -549,3 +549,101 @@ dialog.sheet::backdrop { background: rgb(30 20 10 / 0.35); backdrop-filter: blur
   }
   .confetti { display: none; }
 }
+
+/* ---- ladder mode ---- */
+.ladder-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 0 0 18px; }
+.ladder-par {
+  font-family: var(--font-mono), monospace; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px;
+  color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+}
+.ladder-board { display: flex; flex-direction: column; align-items: center; gap: 6px; position: relative; padding: 4px 0; }
+.ladder-rung {
+  display: grid; grid-template-columns: 3.2em auto 3.2em; align-items: center; gap: 10px; position: relative;
+}
+.ladder-rung[data-new="true"] .ladder-tiles { animation: word-in 0.45s var(--ease-spring) both; }
+.ladder-label {
+  font-family: var(--font-mono), monospace; font-size: 0.72rem; color: var(--muted); text-align: right;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+.ladder-tiles { display: flex; gap: 6px; position: relative; }
+.ladder-tile {
+  width: clamp(40px, 11vw, 52px); height: clamp(44px, 12vw, 56px); display: grid; place-items: center;
+  font-family: var(--font-display), Georgia, serif; font-size: clamp(1.35rem, 5vw, 1.75rem); font-weight: 600; line-height: 1;
+  border-radius: 10px; background: var(--card); border: 1px solid var(--rule-strong); color: var(--ink);
+  box-shadow: var(--shadow-sm); position: relative;
+  transition: background 0.25s, border-color 0.25s, color 0.25s, transform 0.25s var(--ease-spring);
+}
+.ladder-tile[data-goal="true"]::after {
+  content: ""; position: absolute; bottom: 5px; left: 50%; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%;
+  background: color-mix(in srgb, var(--accent) 70%, transparent);
+}
+.ladder-tile[data-changed="true"] {
+  background: color-mix(in srgb, var(--accent) 14%, var(--card)); border-color: var(--accent); color: var(--accent);
+}
+.ladder-tiles[data-kind="start"] .ladder-tile { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.ladder-tiles[data-kind="start"] .ladder-tile[data-goal="true"]::after { background: color-mix(in srgb, var(--card) 80%, transparent); }
+.ladder-tiles[data-kind="done"] .ladder-tile {
+  background: var(--accent); border-color: var(--accent); color: var(--card); animation: pop-in 0.45s var(--ease-spring) both;
+}
+.ladder-tiles[data-kind="done"] .ladder-tile:nth-child(2) { animation-delay: 0.05s; }
+.ladder-tiles[data-kind="done"] .ladder-tile:nth-child(3) { animation-delay: 0.1s; }
+.ladder-tiles[data-kind="done"] .ladder-tile:nth-child(4) { animation-delay: 0.15s; }
+.ladder-tiles[data-kind="done"] .ladder-tile:nth-child(5) { animation-delay: 0.2s; }
+.ladder-tiles[data-kind="done"] .ladder-tile::after { display: none; }
+.ladder-tiles[data-kind="end"] .ladder-tile {
+  background: var(--paper-deep); border: 1.5px dashed color-mix(in srgb, var(--accent) 45%, var(--rule-strong)); color: var(--muted); box-shadow: none;
+}
+.ladder-tiles[data-kind="end"] .ladder-tile[data-goal="true"] { color: var(--accent); border-style: solid; background: color-mix(in srgb, var(--accent) 8%, var(--card)); }
+.ladder-tiles[data-kind="end"] .ladder-tile::after { display: none; }
+.ladder-tiles[data-kind="entry"] .ladder-tile { background: var(--card); border-width: 1.5px; }
+.ladder-tiles[data-kind="entry"] .ladder-tile[data-empty="true"] { background: var(--paper-deep); border-color: var(--rule); box-shadow: none; }
+.ladder-entry:focus-within .ladder-tile[data-cursor="true"] {
+  border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.ladder-input-wrap { position: relative; cursor: text; }
+/* The real input sits over the tiles, invisible, so phones open their keyboard and pasting works. */
+.ladder-input-wrap input.ladder-input {
+  position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; padding: 0; border: 0; font-size: 16px;
+  caret-color: transparent; color: transparent; background: transparent; cursor: text;
+}
+.ladder-shake { animation: shake 0.4s var(--ease-out); }
+.ladder-go { padding: 9px 12px; font-size: 0.85rem; justify-self: start; }
+.ladder-error { text-align: center; margin-top: 12px; }
+.ladder-actions {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rule);
+}
+.ladder-buttons { display: flex; align-items: center; gap: 16px; }
+.ladder-stop { font-size: 0.85rem; }
+.ladder-count { font-family: var(--font-mono), monospace; }
+.ladder-locked { margin-top: 18px; }
+.ladder-locked .locked-answer { font-size: 1.35rem; }
+@media (max-width: 420px) {
+  .ladder-rung { grid-template-columns: 2.2em auto 2.6em; gap: 6px; }
+  .ladder-tiles { gap: 4px; }
+  .ladder-go { padding: 8px 9px; }
+}
+
+.ladder-recap { margin: 0 0 18px; }
+.ladder-recap-words {
+  font-family: var(--font-display), Georgia, serif; font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.15; margin-top: 6px;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; letter-spacing: 0.04em;
+}
+.ladder-recap-to { font-family: var(--font-body); font-size: 0.95rem; color: var(--muted); letter-spacing: 0; }
+.ladder-mini { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 4px; }
+.ladder-mini-step { display: inline-flex; align-items: center; gap: 4px; }
+.ladder-mini-arrow { color: var(--rule-strong); font-size: 0.9rem; }
+.ladder-mini-word {
+  font-family: var(--font-mono), monospace; font-size: 0.86rem; letter-spacing: 0.04em; padding: 1px 5px; border-radius: 5px;
+  background: var(--paper-deep); border: 1px solid var(--rule);
+}
+.ladder-mini-word [data-changed="true"] { color: var(--accent); font-weight: 700; }
+.ladder-mini-word[data-end="true"] { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.ladder-mini-word[data-end="true"] [data-changed="true"] { color: var(--card); text-decoration: underline; text-underline-offset: 2px; }
+.ladder-best { display: flex; flex-direction: column; gap: 8px; }
+@media (max-width: 520px) {
+  .ladder-mini { gap: 3px; }
+  .ladder-mini-step { gap: 3px; }
+  .ladder-mini-word { font-size: 0.76rem; padding: 0 4px; }
+}
