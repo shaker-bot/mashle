@@ -11,19 +11,41 @@ import { DEFAULT_ROUNDS, type Mode } from "@/lib/game";
 export default function Home() {
   const [tab, setTab] = useState<"join" | "host">("join");
   return (
-    <>
-      <h1>Word games for the people you invite.</h1>
-      <p className="lede">Join a room with its code and password, or host one and choose the game.</p>
-      <div className="tabs" role="tablist">
-        <button className="tab" role="tab" aria-selected={tab === "join"} onClick={() => setTab("join")}>
-          Join a room
-        </button>
-        <button className="tab" role="tab" aria-selected={tab === "host"} onClick={() => setTab("host")}>
-          Host a room
-        </button>
+    <div className="home-hero">
+      <div>
+        <h1 className="enter">Word games for the people you invite.</h1>
+        <p className="lede enter enter-1">Grab a room code and the password from your host, or start a room of your own and pick the game.</p>
+        <div className="tabs enter enter-2" role="tablist" data-active={tab}>
+          <button className="tab" role="tab" aria-selected={tab === "join"} onClick={() => setTab("join")}>
+            Join a room
+          </button>
+          <button className="tab" role="tab" aria-selected={tab === "host"} onClick={() => setTab("host")}>
+            Host a room
+          </button>
+        </div>
+        <section className="panel enter enter-3" style={{ maxWidth: 520 }}>
+          <div key={tab} className="enter">{tab === "join" ? <JoinForm /> : <HostForm />}</div>
+        </section>
       </div>
-      <div style={{ maxWidth: 480 }}>{tab === "join" ? <JoinForm /> : <HostForm />}</div>
-    </>
+      <aside className="previews" aria-label="The games">
+        <div className="preview mode-krillion enter enter-2">
+          <div className="mode-name">Krillion</div>
+          <p className="hint">Name something that fits. The rarer, the better.</p>
+          <div className="preview-sample">
+            <span className="preview-clue">Things in a fridge</span>
+            <span className="chip" style={{ "--i": 0 } as React.CSSProperties}>pickles · Deep Cut</span>
+          </div>
+        </div>
+        <div className="preview mode-chainle enter enter-3">
+          <div className="mode-name">Chainle</div>
+          <p className="hint">Find the one word that links them all.</p>
+          <div className="preview-sample">
+            <span className="preview-clue">pepper + spicy</span>
+            <span className="chip" style={{ "--i": 2 } as React.CSSProperties}>sauce · 1000</span>
+          </div>
+        </div>
+      </aside>
+    </div>
   );
 }
 
@@ -90,8 +112,9 @@ function HostForm() {
         </div>
       )}
       {error && <p className="error" role="alert">{error}</p>}
-      <button className="btn btn-accent" disabled={busy}>
-        {busy ? "Creating room…" : "Create room"}
+      <button className="btn btn-accent btn-big" disabled={busy}>
+        {busy && <span className="spinner" aria-hidden />}
+        {busy ? "Opening your room…" : "Create room"}
       </button>
     </form>
   );

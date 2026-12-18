@@ -27,8 +27,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <div className="shell">
           <header className="masthead">
-            <a href="/" className="wordmark">Mashle</a>
-            <span className="masthead-note">Private word games</span>
+            <a href="/" className="wordmark">
+              <span className="wordmark-mark" aria-hidden>M</span>
+              Mashle
+            </a>
+            <span className="masthead-note">Word games with friends</span>
           </header>
           <main>{children}</main>
         </div>

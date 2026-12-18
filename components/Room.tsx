@@ -6,6 +6,7 @@ import { JoinForm } from "./JoinForm";
 import { Lobby } from "./Lobby";
 import { Game } from "./Game";
 import { useRoom } from "./useRoom";
+import { RoomCode } from "./RoomCode";
 import { clearSession, loadSession } from "@/lib/client";
 
 export function Room({ code }: { code: string }) {
@@ -33,24 +34,32 @@ export function Room({ code }: { code: string }) {
 
   if (!token) {
     return (
-      <div className="center-block">
-        <p className="eyebrow">Room</p>
-        <div className="room-code" style={{ margin: "6px 0 20px" }}>{code}</div>
+      <div className="center-block enter">
+        <p className="eyebrow">You're invited to room</p>
+        <RoomCode code={code} />
         {error?.status === 404 && <p className="notice" style={{ marginBottom: 16 }}>That room has closed.</p>}
         {error?.status === 401 && <p className="notice" style={{ marginBottom: 16 }}>{error.message}</p>}
-        <JoinForm fixedCode={code} onJoined={reload} />
+        <section className="panel">
+          <JoinForm fixedCode={code} onJoined={reload} />
+        </section>
       </div>
     );
   }
 
   if (!state) {
-    return <p className="hint">{error ? error.message : "Loading room…"}</p>;
+    return error ? (
+      <p className="hint">{error.message}</p>
+    ) : (
+      <p className="loading">
+        <span className="spinner" aria-hidden /> Finding your seat…
+      </p>
+    );
   }
 
   const offline =
     error && error.status !== 401 && error.status !== 404 ? (
       <p className="offline" role="status">
-        Connection lost. Reconnecting…
+        <span className="spinner" aria-hidden /> Connection lost. Reconnecting…
       </p>
     ) : null;
 
