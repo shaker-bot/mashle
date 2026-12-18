@@ -64,8 +64,11 @@ functions. All tables have row-level security on with no policies, which keeps t
 `a | b` lists alternate spellings of one answer. `npm test` checks each clue has 15+ answers, tiers 1 to 3 filled, and no
 answer listed twice.
 
-**Chainle** puzzles are listed in `data/chainle-puzzles.json` (`{"id": "...", "clues": ["word", "word"]}`, 1 to 3 clue
-words). Scores are precomputed into `data/chainle.json`:
+**Chainle** puzzles are listed in `data/chainle-puzzles.json` (`{"id": "...", "clues": ["word", "word"], "links": [...]}`,
+1 to 3 clue words). Word vectors alone sometimes crown an odd "best" link (salt + sugar + sand gave "flour"), so each
+puzzle lists hand-picked `links`: the first is the best answer shown after the round and scores 1000, the rest score at
+least 900, and words only the vectors found are capped at 800. An optional `"not": [...]` list stops words from scoring
+at all. Scores are precomputed into `data/chainle.json`:
 
 ```bash
 curl -L -o glove300.gz https://github.com/RaRe-Technologies/gensim-data/releases/download/glove-wiki-gigaword-300/glove-wiki-gigaword-300.gz
