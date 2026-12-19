@@ -549,3 +549,65 @@ dialog.sheet::backdrop { background: rgb(30 20 10 / 0.35); backdrop-filter: blur
   }
   .confetti { display: none; }
 }
+
+/* ---- hotcold mode ---- */
+/* Each guess sets --heat (0 cold to 100 found); colours run from a calm slate blue to a warm terracotta. */
+.mode-hotcold { --hc-cold: #6f8aa6; --hc-hot: #c4532f; }
+@media (prefers-color-scheme: dark) { .mode-hotcold { --hc-cold: #8ea7c2; --hc-hot: #ec8a63; } }
+.hotcold-play, .hotcold-top, .hotcold-history li, .hotcold-rank, .hotcold-top li, .hotcold-meter {
+  --hc: color-mix(in oklab, var(--hc-hot) calc(var(--heat, 0) * 1%), var(--hc-cold));
+}
+.hotcold-prompt .clue { margin-bottom: 22px; }
+.hotcold-prompt .hotcold-target { color: var(--accent); }
+
+.hotcold-left { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.hotcold-pips { display: inline-flex; gap: 4px; }
+.hotcold-pips span { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--rule-strong); transition: background 0.3s, border-color 0.3s; }
+.hotcold-pips span[data-used="true"] { background: var(--rule-strong); }
+
+.hotcold-meter { margin-top: 18px; padding: 14px 16px; border-radius: var(--radius); background: var(--paper-deep); border: 1px solid var(--rule); }
+.hotcold-meter-track {
+  height: 10px; border-radius: 999px; position: relative; overflow: hidden;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--hc-cold) 22%, var(--card)), color-mix(in srgb, var(--hc-hot) 22%, var(--card)));
+}
+.hotcold-meter-fill {
+  position: absolute; inset: 0 auto 0 0; width: calc(var(--heat, 0) * 1%); min-width: 10px; border-radius: 999px;
+  background: linear-gradient(90deg, var(--hc-cold), var(--hc)); transition: width 0.7s var(--ease-out), background 0.7s;
+}
+.hotcold-meter[data-empty="true"] .hotcold-meter-fill { opacity: 0; }
+.hotcold-meter > .hint { margin-top: 10px; }
+.hotcold-meter-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 10px; animation: rise 0.45s var(--ease-out) both; }
+.hotcold-meter-word { font-family: var(--font-display), serif; font-size: 1.5rem; line-height: 1.1; }
+.hotcold-meter-rank { font-family: var(--font-mono), monospace; font-variant-numeric: tabular-nums; color: var(--hc); font-weight: 600; }
+.hotcold-meter-label { margin-left: auto; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--hc); }
+
+.hotcold-history { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 6px; }
+.hotcold-history li {
+  display: grid; grid-template-columns: minmax(0, 9em) 1fr 4.5em; align-items: center; gap: 12px;
+  padding: 7px 12px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--hc) 7%, var(--card));
+  border: 1px solid color-mix(in srgb, var(--hc) 18%, var(--rule)); animation: rise 0.4s var(--ease-out) both;
+}
+.hotcold-history li[data-latest="true"] { border-color: color-mix(in srgb, var(--hc) 55%, var(--rule)); }
+.hotcold-history li[data-hit="true"] { background: color-mix(in srgb, var(--hc) 14%, var(--card)); }
+.hotcold-word { font-size: 1.02rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hotcold-bar { height: 6px; border-radius: 999px; background: color-mix(in srgb, var(--rule) 70%, transparent); overflow: hidden; }
+.hotcold-bar span { display: block; height: 100%; width: calc(var(--heat, 0) * 1%); min-width: 4px; border-radius: 999px; background: var(--hc); transform-origin: left; animation: grow 0.7s var(--ease-out) both; }
+.hotcold-rank { font-family: var(--font-mono), monospace; font-variant-numeric: tabular-nums; font-size: 0.9rem; color: var(--hc); text-align: right; font-weight: 600; }
+.results .hotcold-rank { font-size: 0.85rem; }
+.locked-answer .hotcold-rank { font-size: 1rem; margin-left: 6px; }
+
+.hotcold-top { margin-top: 20px; animation: rise 0.6s var(--ease-out) 0.5s both; }
+.hotcold-top ol { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.hotcold-top li {
+  display: inline-flex; align-items: baseline; gap: 7px; padding: 5px 12px 5px 6px; border-radius: 999px; font-size: 0.95rem;
+  background: color-mix(in srgb, var(--hc) 9%, var(--card)); border: 1px solid color-mix(in srgb, var(--hc) 25%, var(--rule));
+  animation: pop-in 0.4s var(--ease-spring) both; animation-delay: calc(var(--i, 0) * 50ms + 600ms);
+}
+.hotcold-top-n {
+  font-family: var(--font-mono), monospace; font-size: 0.72rem; min-width: 1.7em; height: 1.7em; border-radius: 999px;
+  display: inline-grid; place-items: center; background: var(--hc); color: var(--card);
+}
+@media (max-width: 520px) {
+  .hotcold-history li { grid-template-columns: minmax(0, 1fr) 30% 4.2em; gap: 10px; }
+  .hotcold-meter-word { font-size: 1.3rem; }
+}
