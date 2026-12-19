@@ -2,7 +2,7 @@ import { randomInt, randomUUID } from "node:crypto";
 import { db } from "./db";
 import { hashPassword, issueToken, verifyPassword, type Session } from "./auth";
 import { AppError } from "./errors";
-import { advanceIfDue, backToLobby, beginGame, roundViews, skipReveal, submitAnswer, type RevealView, type RoundView } from "./play";
+import { advanceIfDue, backToLobby, beginGame, makeMove, roundViews, skipReveal, submitAnswer, type RevealView, type RoundView } from "./play";
 import { MAX_PLAYERS, MAX_ROUNDS, MIN_ROUNDS, MODES, type Mode, type Phase } from "./game";
 
 // No 0/O, 1/I/L, so codes are easy to read out loud.
@@ -58,7 +58,7 @@ function cleanPassword(raw: unknown): string {
 }
 
 function cleanMode(raw: unknown): Mode {
-  if (!MODES.includes(raw as Mode)) throw new AppError(400, "Choose Krillion or Chainle.");
+  if (!MODES.includes(raw as Mode)) throw new AppError(400, "Choose a game mode.");
   return raw as Mode;
 }
 
@@ -163,6 +163,7 @@ interface RoomRow {
   host_id: string;
   version: number;
   plan: string[] | null;
+  stage: number;
 }
 
 async function requireMember(session: Session | null, rawCode: string) {
@@ -170,7 +171,7 @@ async function requireMember(session: Session | null, rawCode: string) {
   if (!session || session.room !== code) throw new AppError(401, "Join this room first.");
   const sql = db();
   const [room] = await sql<RoomRow[]>`
-    select code, mode, total_rounds, phase, current_round, phase_ends_at, host_id, version, plan
+    select code, mode, total_rounds, phase, current_round, phase_ends_at, host_id, version, plan, stage
     from rooms where code = ${code}`;
   if (!room) throw new AppError(404, "This room has closed.");
   const [me] = await sql<{ id: string }[]>`
@@ -188,7 +189,7 @@ export async function getRoomState(session: Session | null, rawCode: string): Pr
     from players where room_code = ${room.code}
     order by joined_at`;
   const [{ now }] = await sql<{ now: Date }[]>`select now()`;
-  const views = await roundViews(room.code, room.mode, room.phase, room.current_round, room.plan, playerId);
+  const views = await roundViews(room.code, room.mode, room.phase, room.current_round, room.plan, playerId, room.stage);
   return {
     code: room.code,
     mode: room.mode,
@@ -228,7 +229,12 @@ export async function startGame(session: Session | null, rawCode: string) {
 
 export async function answer(session: Session | null, rawCode: string, input: { round?: unknown; answer?: unknown }) {
   const { room, playerId } = await requireMember(session, rawCode);
-  await submitAnswer(room.code, playerId, input.round, input.answer);
+  await submitAnswer(room.code, room.mode, playerId, input.round, input.answer);
+}
+
+export async function move(session: Session | null, rawCode: string, input: { round?: unknown; stage?: unknown; input?: unknown }) {
+  const { room, playerId } = await requireMember(session, rawCode);
+  return makeMove(room.code, room.mode, playerId, input.round, input.stage, input.input);
 }
 
 export async function nextRound(session: Session | null, rawCode: string) {

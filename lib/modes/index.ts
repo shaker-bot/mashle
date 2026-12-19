@@ -1,57 +1,16 @@
-import { randomInt } from "node:crypto";
 import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainleKind, type ChainlePuzzle } from "./chainle";
 import { db } from "../db";
 import { AppError } from "../errors";
 import type { Mode } from "../game";
 import { answerKey } from "../text";
 import { rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
+import { engine as fakedef } from "./fakedef";
+import { engine as herd } from "./herd";
+import { engine as hotcold } from "./hotcold";
+import { engine as ladder } from "./ladder";
+import { cached, NO_CLUES, shuffledSample, type ModeEngine } from "./shared";
 
-export interface Submission {
-  playerId: string;
-  raw: string | null;
-}
-
-export interface Scored {
-  playerId: string;
-  points: number;
-  detail: Record<string, unknown>;
-}
-
-/** What the server needs from each game mode. Prompts and reveals go to the browser as-is. */
-export interface ModeEngine {
-  pick(n: number): Promise<string[]>;
-  prompt(itemId: string): Promise<Record<string, unknown>>;
-  score(itemId: string, subs: Submission[]): Promise<Scored[]>;
-  revealExtra(itemId: string, scored: Scored[]): Promise<Record<string, unknown>>;
-}
-
-function shuffledSample<T>(items: T[], n: number): T[] {
-  const a = [...items];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = randomInt(i + 1);
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  const out: T[] = [];
-  while (out.length < n && a.length) out.push(a[out.length % a.length]);
-  return out;
-}
-
-/** Clues and puzzles live in the database (see lib/packs.ts); each server instance caches the ones it has used. */
-const CACHE_MS = 10 * 60 * 1000;
-const cache = new Map<string, { at: number; item: Promise<unknown> }>();
-
-function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
-  const hit = cache.get(key);
-  if (hit && Date.now() - hit.at < CACHE_MS) return hit.item as Promise<T>;
-  const item = load().catch((e) => {
-    cache.delete(key);
-    throw e;
-  });
-  cache.set(key, { at: Date.now(), item });
-  return item;
-}
-
-const NO_CLUES = "No clues are loaded yet. Run npm run db:seed against this database.";
+export type { ModeEngine, Move, MoveContext, MoveOutcome, Scored, Submission, ViewContext } from "./shared";
 
 async function activeIds(table: "krillion_clues" | "chainle_puzzles"): Promise<{ id: string; kind?: ChainleKind }[]> {
   const rows =
@@ -128,7 +87,7 @@ const chainle: ModeEngine = {
   },
 };
 
-export const ENGINES: Partial<Record<Mode, ModeEngine>> = { krillion, chainle };
+export const ENGINES: Partial<Record<Mode, ModeEngine>> = { krillion, chainle, hotcold, herd, ladder, fakedef };
 
 export function engineFor(mode: Mode): ModeEngine | null {
   return ENGINES[mode] ?? null;

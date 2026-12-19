@@ -68,6 +68,44 @@ create table if not exists chainle_puzzles (
   updated_at  timestamptz not null default now()
 );
 
+-- Step 5: more modes, rounds with more than one stage (a vote), and moves made during a round.
+-- Only rewrites the mode check when it's out of date, so a cold start doesn't lock the rooms table.
+do $$ begin
+  if coalesce((select pg_get_constraintdef(oid) from pg_constraint where conname = 'rooms_mode_check'), '') not like '%fakedef%' then
+    alter table rooms drop constraint if exists rooms_mode_check;
+    alter table rooms add constraint rooms_mode_check
+      check (mode in ('krillion', 'chainle', 'hotcold', 'herd', 'ladder', 'fakedef'));
+  end if;
+end $$;
+alter table rooms add column if not exists stage int not null default 0;
+alter table rooms add column if not exists round_started_at timestamptz;
+
+-- Guesses, checks and votes made during a round, for modes that allow more than one (Hot & Cold guesses,
+-- Ladder Race step checks, Fake Definitions votes). The answers table still holds each player's final answer.
+create table if not exists moves (
+  room_code   text not null references rooms(code) on delete cascade,
+  round       int  not null,
+  player_id   uuid not null references players(id) on delete cascade,
+  stage       int  not null,
+  seq         int  not null,
+  raw         text not null,
+  result      jsonb not null default '{}',
+  final       boolean not null default false,
+  at          timestamptz not null default now(),
+  primary key (room_code, round, player_id, stage, seq)
+);
+
+-- Content for the newer modes, one row per puzzle, prompt or word, copied in from data/packs/<mode>.json.
+-- Rows whose id starts with "_" hold shared data for a mode (such as a word list) and are never dealt as rounds.
+create table if not exists pack_items (
+  mode        text not null,
+  id          text not null,
+  data        jsonb not null,
+  active      boolean not null default true,
+  updated_at  timestamptz not null default now(),
+  primary key (mode, id)
+);
+
 -- Supabase serves the public schema through its web API to anyone holding the project's anon key.
 -- With row-level security on and no policies, that API sees nothing; the app connects as the table
 -- owner, which isn't affected.
@@ -77,3 +115,5 @@ alter table join_attempts enable row level security;
 alter table answers enable row level security;
 alter table krillion_clues enable row level security;
 alter table chainle_puzzles enable row level security;
+alter table moves enable row level security;
+alter table pack_items enable row level security;
