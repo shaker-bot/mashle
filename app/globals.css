@@ -123,22 +123,51 @@ p { margin: 0; }
 
 /* Home: the sentence, then the task beside its context, then the six games as a list. */
 .home-open {
-  display: grid; gap: 28px 40px; grid-template-columns: 1fr;
+  position: relative; display: grid; gap: 24px 48px; grid-template-columns: minmax(0, 1fr);
   padding-bottom: 48px; border-bottom: 1px solid var(--rule);
 }
 .home-title {
   font-size: clamp(2.7rem, 7.4vw, 5.4rem); line-height: 1.02; font-weight: 540; letter-spacing: -0.015em;
   max-width: 22ch; text-wrap: balance;
 }
-.home-title .home-title-word { color: var(--signal); }
 .home-side { display: flex; flex-direction: column; gap: 20px; }
+.home-task { max-width: 520px; width: 100%; }
 @media (min-width: 860px) {
-  .home-open { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); align-items: start; }
-  .home-title { grid-column: 1 / -1; }
-  .home-side { padding-top: 6px; }
+  .home-open { grid-template-columns: minmax(0, 520px) minmax(0, 1fr); grid-template-areas: "title title" "side field" "task field"; }
+  .home-title { grid-area: title; }
+  .home-side { grid-area: side; }
+  .home-task { grid-area: task; }
 }
-.home-task { max-width: 540px; width: 100%; }
-@media (min-width: 860px) { .home-task { justify-self: end; } }
+
+/* The opening's picture: crossword tiles made of game answers. */
+/* Only guards against a desktop scrollbar making 100vw a few pixels wider than the page. */
+body { overflow-x: hidden; }
+.tile-field { --tile: 34px; position: relative; height: 150px; margin-inline: -20px; overflow: hidden; pointer-events: none; }
+.tile-grid {
+  position: absolute; left: 20px; top: 8px; display: grid; gap: 4px;
+  grid-template-columns: repeat(var(--cols), var(--tile)); grid-template-rows: repeat(var(--rows), var(--tile));
+}
+.tile {
+  display: grid; place-items: center; border-radius: 5px;
+  font-family: var(--font-title); font-stretch: 75%; font-weight: 650; font-size: calc(var(--tile) * 0.58); line-height: 1;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, var(--card));
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--rule));
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 35%, var(--rule)), 0 3px 5px -2px rgb(20 20 20 / 0.16);
+  animation: tile-drop 0.5s var(--ease-out) both; animation-delay: calc(var(--o) * 28ms + 150ms);
+}
+@keyframes tile-drop { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@media (prefers-color-scheme: dark) {
+  .tile { background: color-mix(in srgb, var(--accent) 16%, var(--card)); box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 40%, var(--rule)); }
+}
+@media (min-width: 860px) {
+  .tile-field {
+    --tile: clamp(52px, 5.4vw, 74px); grid-area: field; height: auto; margin: 0;
+    /* Fills its grid area, then runs to the window's right edge (past the shell's 32px padding and side
+       margin) and down to the opening's rule. The tiles past that edge are cut by this box. */
+    position: absolute; inset: 0 calc(-32px - max(0px, (100vw - 1040px) / 2)) -48px 0; overflow: hidden;
+  }
+  .tile-grid { left: 0; top: 6px; gap: 6px; }
+}
 
 .switch { display: flex; gap: 22px; font-size: 1.125rem; }
 .switch button {

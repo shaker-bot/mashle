@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { ModePicker } from "@/components/ModePicker";
 import { RoundsStepper } from "@/components/RoundsStepper";
 import { JoinForm } from "@/components/JoinForm";
+import { TileField } from "@/components/TileField";
 import { api, rememberName, rememberedName, saveSession } from "@/lib/client";
 import { DEFAULT_ROUNDS, MODE_NAMES, type Mode } from "@/lib/game";
 
@@ -14,6 +15,7 @@ export default function Home() {
     <>
       <section className="home-open">
         <h1 className="home-title enter">Six word games for one room of friends.</h1>
+        <TileField />
         <div className="home-side enter enter-1">
           <p className="lede">
             {tab === "join"
