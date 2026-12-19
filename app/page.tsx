@@ -5,51 +5,60 @@ import { useRouter } from "next/navigation";
 import { ModePicker } from "@/components/ModePicker";
 import { RoundsStepper } from "@/components/RoundsStepper";
 import { JoinForm } from "@/components/JoinForm";
+import { TileField } from "@/components/TileField";
 import { api, rememberName, rememberedName, saveSession } from "@/lib/client";
 import { DEFAULT_ROUNDS, MODE_NAMES, type Mode } from "@/lib/game";
 
 export default function Home() {
   const [tab, setTab] = useState<"join" | "host">("join");
   return (
-    <div className="home-hero">
-      <div>
-        <h1 className="enter">Word games for the people you invite.</h1>
-        <p className="lede enter enter-1">Grab a room code and the password from your host, or start a room of your own and pick the game.</p>
-        <div className="tabs enter enter-2" role="tablist" data-active={tab}>
-          <button className="tab" role="tab" aria-selected={tab === "join"} onClick={() => setTab("join")}>
-            Join a room
-          </button>
-          <button className="tab" role="tab" aria-selected={tab === "host"} onClick={() => setTab("host")}>
-            Host a room
-          </button>
-        </div>
-        <section className="panel enter enter-3" style={{ maxWidth: 520 }}>
-          <div key={tab} className="enter">{tab === "join" ? <JoinForm /> : <HostForm />}</div>
-        </section>
-      </div>
-      <aside className="previews" aria-label="The games">
-        {PREVIEWS.map((p, i) => (
-          <div key={p.mode} className={`preview mode-${p.mode} enter enter-${Math.min(i + 2, 7)}`}>
-            <div className="mode-name">{MODE_NAMES[p.mode]}</div>
-            <p className="hint">{p.line}</p>
-            <div className="preview-sample">
-              <span className="preview-clue">{p.sample}</span>
-              <span className="chip" style={{ "--i": i } as React.CSSProperties}>{p.chip}</span>
-            </div>
+    <>
+      <section className="home-open">
+        <h1 className="home-title enter">Six word games for one room of friends.</h1>
+        <TileField />
+        <div className="home-side enter enter-1">
+          <p className="lede">
+            {tab === "join"
+              ? "Ask your host for the room code and password, then join here."
+              : "Pick a game, set a password and send your friends the code."}
+          </p>
+          <div className="switch" role="tablist" aria-label="Join or host">
+            <button role="tab" aria-selected={tab === "join"} aria-controls="home-task" onClick={() => setTab("join")}>
+              Join a room
+            </button>
+            <button role="tab" aria-selected={tab === "host"} aria-controls="home-task" onClick={() => setTab("host")}>
+              Host a room
+            </button>
           </div>
-        ))}
-      </aside>
-    </div>
+        </div>
+        <div id="home-task" role="tabpanel" className="panel home-task enter enter-2">
+          <div key={tab} className="enter">{tab === "join" ? <JoinForm /> : <HostForm />}</div>
+        </div>
+      </section>
+      <section className="games enter enter-3" aria-labelledby="games-title">
+        <h2 id="games-title">The games</h2>
+        <p className="hint">The host picks one game per room. Every game runs 6 to 10 rounds.</p>
+        <ul className="game-list">
+          {GAMES.map((g) => (
+            <li key={g.mode} className={`game-row mode-${g.mode}`}>
+              <span className="mode-name">{MODE_NAMES[g.mode]}</span>
+              <span className="game-how">{g.how}</span>
+              <span className="game-example">{g.example}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
   );
 }
 
-const PREVIEWS: { mode: Mode; line: string; sample: string; chip: string }[] = [
-  { mode: "krillion", line: "Name something that fits. The rarer, the better.", sample: "Things in a fridge", chip: "pickles · Deep Cut" },
-  { mode: "chainle", line: "Find the one word that links them all.", sample: "pepper + spicy", chip: "sauce · 1000" },
-  { mode: "hotcold", line: "Find the secret word. Each guess says how close you are.", sample: "An animal", chip: "puppy · #3 hot" },
-  { mode: "herd", line: "Say what everyone else will say.", sample: "A red fruit", chip: "apple · 6 of 8" },
-  { mode: "ladder", line: "Change one letter at a time to reach the end word.", sample: "COLD → WARM", chip: "par 4" },
-  { mode: "fakedef", line: "Fake a definition, then spot the real one.", sample: "gongoozler", chip: "fooled 3" },
+const GAMES: { mode: Mode; how: string; example: React.ReactNode }[] = [
+  { mode: "krillion", how: "Name something that fits the clue. Rarer answers score more.", example: <>A mammal: <b>platypus</b> is a Deep cut, worth 85.</> },
+  { mode: "chainle", how: "Find one word that links all the clue words.", example: <>Salt and pepper: <b>seasoning</b> scores 1,000.</> },
+  { mode: "hotcold", how: "Guess the secret word. Each guess shows how close you are.", example: <>An animal: <b>dog</b> ranks #1 when the secret word is cat.</> },
+  { mode: "herd", how: "Give the answer most of the room will give.", example: <>Name a red fruit: <b>apple</b> is the likely crowd pick.</> },
+  { mode: "ladder", how: "Change one letter at a time to reach the end word.", example: <><b>Cold</b> to <b>warm</b> in four steps.</> },
+  { mode: "fakedef", how: "Write a fake meaning for a rare word, then spot the real one.", example: <><b>Gongoozler</b>: a person who enjoys watching canal boats.</> },
 ];
 
 function HostForm() {
