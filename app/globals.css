@@ -611,3 +611,76 @@ dialog.sheet::backdrop { background: rgb(30 20 10 / 0.35); backdrop-filter: blur
   .hotcold-history li { grid-template-columns: minmax(0, 1fr) 30% 4.2em; gap: 10px; }
   .hotcold-meter-word { font-size: 1.3rem; }
 }
+
+/* ---- herd mode ---- */
+.herd-play-hint { margin-top: 12px; }
+.herd-reveal { display: grid; gap: 14px; }
+.herd-groups { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.herd-group {
+  padding: 14px 16px 12px; border-radius: var(--radius); border: 1px solid var(--rule); background: var(--card);
+  animation: rise 0.5s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 110ms + 120ms);
+}
+.herd-group[data-herd="true"] {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--rule));
+  background: color-mix(in srgb, var(--accent) 6%, var(--card));
+}
+.herd-group[data-me="true"] { box-shadow: inset 3px 0 0 var(--accent); }
+.herd-group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.herd-answer {
+  font-family: var(--font-display), Georgia, serif; font-size: clamp(1.3rem, 4.6vw, 1.65rem); line-height: 1.15;
+  overflow-wrap: anywhere; min-width: 0;
+}
+.herd-count { font-family: var(--font-mono), monospace; font-size: 1.15rem; color: var(--accent); font-variant-numeric: tabular-nums; }
+.herd-count::before { content: "\00d7"; margin-right: 2px; color: var(--muted); font-size: 0.9rem; }
+.herd-share { height: 4px; border-radius: 999px; background: var(--paper-deep); margin: 10px 0 10px; overflow: hidden; }
+.herd-share span {
+  display: block; height: 100%; border-radius: inherit; background: color-mix(in srgb, var(--accent) 70%, var(--rule));
+  transform-origin: left; animation: grow 0.8s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 110ms + 300ms);
+}
+.herd-group[data-herd="true"] .herd-share span { background: var(--accent); }
+.herd-group-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.herd-members { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.88rem; color: var(--muted); }
+.herd-members li {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 3px; border-radius: 999px;
+  background: var(--paper-deep); border: 1px solid var(--rule);
+}
+.herd-members li.me { color: var(--ink); font-weight: 600; }
+.herd-tags { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.herd-tag {
+  font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight: 600; padding: 2px 9px;
+  border-radius: 999px; border: 1px solid currentColor; color: var(--accent); white-space: nowrap;
+}
+.herd-tag-herd { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.herd-none { color: var(--muted); font-style: italic; }
+.herd-sub {
+  font-family: var(--font-body); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted);
+  font-weight: 600; margin: 0 0 6px;
+}
+.herd-alone { animation: rise 0.5s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 110ms + 120ms); }
+.herd-alone ul { list-style: none; padding: 0; margin: 0; }
+.herd-alone li {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 7px 0; border-bottom: 1px solid var(--rule);
+}
+.herd-alone li:last-child { border-bottom: 0; }
+.herd-alone-answer { font-size: 1.02rem; overflow-wrap: anywhere; }
+.herd-alone li.me .herd-alone-answer { font-weight: 600; }
+.herd-alone-who { margin-right: auto; }
+.herd-blank { margin-top: -4px; }
+.herd-points-head { margin-top: 6px; }
+.herd-points { list-style: none; padding: 0; margin: -6px 0 0; }
+.herd-points li {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "av who pts" "av how pts";
+  column-gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule);
+  animation: slide-in 0.45s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 60ms + 350ms);
+}
+.herd-points li:last-child { border-bottom: 0; }
+.herd-points .avatar { grid-area: av; }
+.herd-points-who { grid-area: who; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.herd-points-how { grid-area: how; font-size: 0.8rem; }
+.herd-points-pts { grid-area: pts; min-width: 4ch; text-align: right; font-family: var(--font-mono), monospace; font-variant-numeric: tabular-nums; font-size: 1.05rem; }
+.herd-points li.me .herd-points-who { font-weight: 600; }
+@media (min-width: 620px) {
+  .herd-points li { grid-template-columns: auto minmax(80px, 1fr) 2fr auto; grid-template-areas: "av who how pts"; }
+}
+.herd-likely { margin-top: 16px; animation: rise 0.6s var(--ease-out) 0.6s both; }
+.herd-likely strong { color: var(--ink); font-weight: 600; }
