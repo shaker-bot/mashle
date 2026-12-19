@@ -5,6 +5,7 @@ import { RulesButton } from "./Rules";
 import { useCountdown } from "./useCountdown";
 import { Avatar } from "./Avatar";
 import { Confetti, CountUp } from "./motion";
+import { useCalmBackdrop } from "./Backdrop";
 import { api } from "@/lib/client";
 import { MODE_META, MODE_NAMES } from "@/lib/game";
 import { MODE_UI } from "./modes";
@@ -19,6 +20,7 @@ interface Props {
 
 export function Game(props: Props) {
   const { state } = props;
+  useCalmBackdrop();
   return (
     <div className={`mode-${state.mode}`}>
       <div className="game-bar round">
