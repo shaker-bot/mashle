@@ -132,7 +132,7 @@ p { margin: 0; }
 .home-hero { display: grid; gap: 28px; grid-template-columns: 1fr; align-items: start; }
 @media (min-width: 860px) { .home-hero { grid-template-columns: 1fr 380px; gap: 48px; } }
 .home-hero .panel { margin-top: 24px; }
-.previews { display: grid; gap: 14px; }
+.previews { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; align-content: start; }
 @media (min-width: 860px) { .previews { margin-top: 8px; } }
 .preview {
   background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 20px;
@@ -143,17 +143,19 @@ p { margin: 0; }
   content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--accent);
 }
 .preview:hover { transform: translateY(-3px) rotate(-0.4deg); box-shadow: var(--shadow-lift); }
-.preview:nth-child(2):hover { transform: translateY(-3px) rotate(0.4deg); }
+.preview:nth-child(even):hover { transform: translateY(-3px) rotate(0.4deg); }
+.preview { padding: 14px 16px; }
+.preview .hint { font-size: 0.85rem; line-height: 1.4; margin-top: 2px; }
 .preview .mode-name { font-family: var(--font-display), serif; font-size: 1.25rem; color: var(--accent); }
-.preview-sample { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.95rem; }
+.preview-sample { margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.95rem; }
 .preview-clue { font-family: var(--font-display), serif; font-size: 1.15rem; }
 .chip {
   display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 10%, var(--card)); color: var(--accent); font-weight: 600; font-size: 0.85rem;
 }
 .preview .chip { animation: chip-cycle 6s var(--ease-out) infinite; animation-delay: calc(var(--i, 0) * 0.9s); }
-@media (max-width: 859px) { .previews { grid-template-columns: 1fr 1fr; } .preview-sample { font-size: 0.85rem; } }
-@media (max-width: 520px) { .previews { grid-template-columns: 1fr; } }
+@media (max-width: 859px) { .preview-sample { font-size: 0.85rem; } }
+@media (max-width: 520px) { .previews { gap: 10px; } .preview { padding: 12px 14px; } .preview .hint { display: none; } .preview-clue { font-size: 1rem; } }
 
 /* Segmented tabs with a sliding indicator */
 .tabs {
@@ -334,6 +336,9 @@ dialog.sheet::backdrop { background: rgb(30 20 10 / 0.35); backdrop-filter: blur
 .enter-2 { animation-delay: 0.12s; }
 .enter-3 { animation-delay: 0.18s; }
 .enter-4 { animation-delay: 0.24s; }
+.enter-5 { animation-delay: 0.3s; }
+.enter-6 { animation-delay: 0.36s; }
+.enter-7 { animation-delay: 0.42s; }
 
 /* Game screens */
 .game-bar {

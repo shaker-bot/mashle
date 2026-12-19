@@ -6,7 +6,7 @@ import { ModePicker } from "@/components/ModePicker";
 import { RoundsStepper } from "@/components/RoundsStepper";
 import { JoinForm } from "@/components/JoinForm";
 import { api, rememberName, rememberedName, saveSession } from "@/lib/client";
-import { DEFAULT_ROUNDS, type Mode } from "@/lib/game";
+import { DEFAULT_ROUNDS, MODE_NAMES, type Mode } from "@/lib/game";
 
 export default function Home() {
   const [tab, setTab] = useState<"join" | "host">("join");
@@ -28,26 +28,29 @@ export default function Home() {
         </section>
       </div>
       <aside className="previews" aria-label="The games">
-        <div className="preview mode-krillion enter enter-2">
-          <div className="mode-name">Krillion</div>
-          <p className="hint">Name something that fits. The rarer, the better.</p>
-          <div className="preview-sample">
-            <span className="preview-clue">Things in a fridge</span>
-            <span className="chip" style={{ "--i": 0 } as React.CSSProperties}>pickles · Deep Cut</span>
+        {PREVIEWS.map((p, i) => (
+          <div key={p.mode} className={`preview mode-${p.mode} enter enter-${Math.min(i + 2, 7)}`}>
+            <div className="mode-name">{MODE_NAMES[p.mode]}</div>
+            <p className="hint">{p.line}</p>
+            <div className="preview-sample">
+              <span className="preview-clue">{p.sample}</span>
+              <span className="chip" style={{ "--i": i } as React.CSSProperties}>{p.chip}</span>
+            </div>
           </div>
-        </div>
-        <div className="preview mode-chainle enter enter-3">
-          <div className="mode-name">Chainle</div>
-          <p className="hint">Find the one word that links them all.</p>
-          <div className="preview-sample">
-            <span className="preview-clue">pepper + spicy</span>
-            <span className="chip" style={{ "--i": 2 } as React.CSSProperties}>sauce · 1000</span>
-          </div>
-        </div>
+        ))}
       </aside>
     </div>
   );
 }
+
+const PREVIEWS: { mode: Mode; line: string; sample: string; chip: string }[] = [
+  { mode: "krillion", line: "Name something that fits. The rarer, the better.", sample: "Things in a fridge", chip: "pickles · Deep Cut" },
+  { mode: "chainle", line: "Find the one word that links them all.", sample: "pepper + spicy", chip: "sauce · 1000" },
+  { mode: "hotcold", line: "Find the secret word. Each guess says how close you are.", sample: "An animal", chip: "puppy · #3 hot" },
+  { mode: "herd", line: "Say what everyone else will say.", sample: "A red fruit", chip: "apple · 6 of 8" },
+  { mode: "ladder", line: "Change one letter at a time to reach the end word.", sample: "COLD → WARM", chip: "par 4" },
+  { mode: "fakedef", line: "Fake a definition, then spot the real one.", sample: "gongoozler", chip: "fooled 3" },
+];
 
 function HostForm() {
   const router = useRouter();

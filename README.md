@@ -30,7 +30,7 @@ Every production build starts by copying the clue packs into the database (`npm 
 editing a pack and merging it to `main` is all it takes to update the live clues. Preview builds skip this, so a branch
 can't change the live clues. If `DATABASE_URL` isn't set at build time the step is skipped.
 
-After deploying, open `/api/health` on your site. It says `connected` with how many clues each mode has loaded, or names the setup problem (wrong password,
+After deploying, open `/api/health` on your site. It says `connected` and lists every mode with how many clues, puzzles, prompts or words it has loaded (`modes.<mode>.available`), or names the setup problem (wrong password,
 unreachable host, missing variable) without showing any settings.
 
 Any Postgres works (Neon from the Vercel marketplace is fine too).
