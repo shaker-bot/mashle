@@ -1,0 +1,281 @@
+/*
+ * Soft minimal: calm pastel fields, white cards with soft shadows instead of rules, pill controls,
+ * Figtree throughout and slower, gentler motion. Loaded after globals.css; it only restyles.
+ * Each game keeps a pastel field (--field) for its surfaces and a deeper ink (--accent) for text and actions.
+ */
+:root {
+  --paper: #f4f4f0;
+  --paper-deep: #ebebe6;
+  --card: #ffffff;
+  --ink: #1d2125;
+  --muted: #5c636a;
+  --rule: #e6e6e1;
+  --rule-strong: #c9cbc6;
+  --signal: #1f6a63;
+  --krillion: #24597d;
+  --chainle: #9a4527;
+  --hotcold: #9a3f5a;
+  --herd: #46662c;
+  --ladder: #1f6a63;
+  --fakedef: #7a5a22;
+  --sun: #9a6a16;
+  --krillion-field: #d4e4ef;
+  --chainle-field: #f8dccf;
+  --hotcold-field: #f2dbe1;
+  --herd-field: #dde8d3;
+  --ladder-field: #d2e9e5;
+  --fakedef-field: #eee4d3;
+  --field: var(--paper-deep);
+  --radius: 22px;
+  --radius-sm: 14px;
+  --shadow-sm: 0 1px 2px rgb(29 33 37 / 0.04);
+  --shadow: 0 1px 2px rgb(29 33 37 / 0.04), 0 10px 30px -14px rgb(29 33 37 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(29 33 37 / 0.04), 0 22px 44px -18px rgb(29 33 37 / 0.22);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.3, 0.64, 1);
+  --font-title: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #16181b;
+    --paper-deep: #1e2125;
+    --card: #202327;
+    --ink: #ecedeb;
+    --muted: #a1a6ab;
+    --rule: #2c3035;
+    --rule-strong: #43484e;
+    --signal: #7fcfc4;
+    --krillion: #9cc6e4;
+    --chainle: #f0a98a;
+    --hotcold: #eaa3b7;
+    --herd: #b3d197;
+    --ladder: #8fd4ca;
+    --fakedef: #e2c58f;
+    --sun: #e2b660;
+    --krillion-field: #213140;
+    --chainle-field: #3a2820;
+    --hotcold-field: #3a2329;
+    --herd-field: #26311f;
+    --ladder-field: #1c3330;
+    --fakedef-field: #352d1f;
+    --shadow-sm: none;
+    --shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 12px 30px -16px rgb(0 0 0 / 0.6);
+    --shadow-lift: 0 24px 48px -18px rgb(0 0 0 / 0.75);
+  }
+}
+
+.mode-krillion { --field: var(--krillion-field); }
+.mode-chainle { --field: var(--chainle-field); }
+.mode-hotcold { --field: var(--hotcold-field); }
+.mode-herd { --field: var(--herd-field); }
+.mode-ladder { --field: var(--ladder-field); }
+.mode-fakedef { --field: var(--fakedef-field); }
+
+::selection { background: color-mix(in srgb, var(--signal) 20%, transparent); }
+
+/* Type: one family, no narrow display cut. */
+h1, h2, h3 { font-family: var(--font-title); font-stretch: normal; font-weight: 650; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; letter-spacing: -0.01em; }
+.wordmark, .room-code, .game-row .mode-name, .mode-option .mode-name, .clue, .chain-word, .locked-answer,
+.best-link strong, .big-number, .tile { font-stretch: normal; }
+
+.shell { max-width: 1120px; padding-bottom: 96px; }
+@media (min-width: 760px) { .shell { padding-inline: 40px; } }
+.masthead { border-bottom: 0; padding: 26px 0 10px; margin-bottom: 40px; align-items: center; }
+.wordmark { font-size: 1.45rem; font-weight: 700; letter-spacing: -0.03em; }
+.masthead-note { font-size: 0.95rem; }
+
+.lede { font-size: 1.15rem; line-height: 1.55; }
+.eyebrow { font-size: 0.92rem; }
+
+/* Cards: white, rounded, lifted by a soft shadow rather than ruled. */
+.panel { border: 0; border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; }
+@media (min-width: 760px) { .panel { padding: 30px 32px; } }
+.panel + .panel { margin-top: 20px; }
+.panel-head { margin-bottom: 18px; }
+.panel-accent { border-top: 0; background: var(--field); box-shadow: none; }
+
+/* Home: words and the form on the left, the tile picture on a pastel field to the right. */
+.home-open { gap: 28px 40px; padding-bottom: 8px; border-bottom: 0; }
+.home-intro { display: flex; flex-direction: column; gap: 16px; }
+.home-title { font-size: clamp(2.5rem, 6.2vw, 4.4rem); line-height: 1.04; font-weight: 700; letter-spacing: -0.035em; max-width: 16ch; }
+.home-task { max-width: none; }
+@media (min-width: 900px) {
+  .home-open {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    grid-template-areas: "intro field" "task field";
+    align-items: start;
+  }
+  .home-intro { grid-area: intro; padding-top: 12px; }
+  .home-task { grid-area: task; }
+}
+
+.tile-field {
+  --tile: 25px; height: 250px; margin: 0; border-radius: var(--radius); overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 85% 10%, color-mix(in srgb, var(--hotcold-field) 90%, transparent), transparent 60%),
+    radial-gradient(110% 100% at 10% 100%, color-mix(in srgb, var(--ladder-field) 95%, transparent), transparent 65%),
+    var(--krillion-field);
+}
+.tile-grid { left: 50%; top: 50%; transform: translate(-50%, -50%); gap: 5px; }
+.tile {
+  border: 0; border-radius: 10px; font-weight: 700; color: var(--accent);
+  background: color-mix(in srgb, var(--card) 88%, var(--field));
+  box-shadow: 0 1px 2px rgb(29 33 37 / 0.06), 0 6px 14px -8px rgb(29 33 37 / 0.22);
+  animation: tile-float 0.8s var(--ease-out) both; animation-delay: calc(var(--o) * 32ms + 200ms);
+}
+@keyframes tile-float { from { opacity: 0; transform: translateY(8px) scale(0.96); } to { opacity: 1; transform: none; } }
+@media (prefers-color-scheme: dark) {
+  .tile { background: color-mix(in srgb, var(--card) 80%, var(--field)); box-shadow: 0 8px 18px -10px rgb(0 0 0 / 0.7); }
+}
+@media (min-width: 900px) {
+  .tile-field {
+    --tile: clamp(34px, 3.3vw, 48px); grid-area: field; position: relative; inset: auto;
+    height: 100%; min-height: 560px;
+  }
+  .tile-grid { gap: 6px; }
+}
+
+/* Join / host: a soft segmented control at the top of the card. */
+.switch {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin-bottom: 24px;
+  background: var(--paper-deep); border-radius: 999px; font-size: 1rem;
+}
+.switch button {
+  padding: 10px 14px; border-radius: 999px; background-image: none; font-weight: 600; color: var(--muted);
+  transition: background 0.3s var(--ease-out), color 0.2s, box-shadow 0.3s var(--ease-out);
+}
+.switch button[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgb(29 33 37 / 0.08), 0 4px 10px -6px rgb(29 33 37 / 0.2); }
+
+/* The six games as pastel cards. */
+.games { margin-top: 72px; }
+.games h2 { font-size: clamp(1.6rem, 3vw, 2rem); }
+.games > .hint { font-size: 1.02rem; margin-bottom: 24px; }
+.game-list { border-top: 0; display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .game-list { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 980px) { .game-list { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+.game-row, .game-row:nth-child(n) {
+  display: flex; flex-direction: column; gap: 8px; padding: 24px 24px 26px; border: 0; border-radius: var(--radius);
+  background: var(--field); transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
+  animation: rise 0.6s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 60ms + 200ms);
+}
+.game-row:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.game-row .mode-name { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 2px; }
+.game-row .game-how { font-size: 1.02rem; line-height: 1.45; }
+.game-row .game-example { color: color-mix(in srgb, var(--ink) 72%, var(--field)); font-size: 0.95rem; margin-top: auto; padding-top: 10px; }
+
+/* Form controls: roomy, rounded, soft focus halo. */
+.field { gap: 8px; }
+.field label, .label { font-weight: 600; }
+input[type="text"], input[type="password"] {
+  border: 1px solid transparent; background: var(--paper); border-radius: var(--radius-sm); padding: 14px 16px;
+}
+input[type="text"]:hover, input[type="password"]:hover { border-color: var(--rule-strong); }
+input[type="text"]:focus, input[type="password"]:focus {
+  background: var(--card); border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 14%, transparent);
+}
+form.mode-krillion input:focus, form.stack:not([class*="mode-"]) input:focus { --accent: var(--signal); }
+input.code-input { font-weight: 650; }
+
+.btn { border-radius: 999px; padding: 13px 24px; font-weight: 650; box-shadow: 0 1px 2px rgb(29 33 37 / 0.1); }
+.btn:not(:disabled):hover { transform: translateY(-1px); }
+.btn:not(:disabled):active { transform: translateY(0) scale(0.98); }
+.btn-big { padding: 16px 26px; }
+.btn-ghost { background: var(--card); border-color: var(--rule); box-shadow: var(--shadow-sm); }
+.btn-ghost:not(:disabled):hover { background: var(--card); border-color: var(--rule-strong); }
+.btn-small { padding: 8px 16px; }
+
+/* Game picker: soft pastel rows that fill in when chosen. */
+.mode-options { border-top: 0; gap: 8px; }
+.mode-option {
+  border: 1px solid var(--rule); border-radius: var(--radius-sm); padding: 14px 14px 14px 18px; background: var(--card);
+  transition: background 0.3s var(--ease-out), border-color 0.3s;
+}
+.mode-option:not(:disabled):hover { background: color-mix(in srgb, var(--field) 45%, var(--card)); }
+.mode-option[aria-checked="true"] { background: var(--field); border-color: transparent; box-shadow: none; }
+.mode-option .mode-name { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; }
+.mode-option .mode-desc { font-size: 0.95rem; }
+.mode-check { border-color: var(--rule-strong); background: var(--card); }
+
+.stepper { border: 0; border-radius: 999px; background: var(--paper-deep); padding: 3px; }
+.stepper button { border-radius: 999px; width: 40px; height: 38px; }
+.stepper button:not(:disabled):hover { background: var(--card); }
+
+.notice { border-radius: var(--radius-sm); background: var(--paper); padding: 14px 16px; }
+
+/* Lobby */
+.room-code { gap: 8px; font-weight: 700; font-size: clamp(2.4rem, 9vw, 3.6rem); }
+.room-code span {
+  border-bottom: 0; border-radius: 16px; min-width: 1.2em; padding: 0.14em 0.1em 0.12em;
+  background: var(--card); box-shadow: var(--shadow); color: var(--accent);
+}
+.room-head { margin-top: 12px; }
+.lobby-grid { gap: 20px; }
+@media (min-width: 760px) { .lobby-grid { gap: 24px; } }
+.players li { border-bottom: 0; padding: 8px 0; }
+.players .empty-seat .avatar { border-color: var(--rule-strong); }
+.tag { background: var(--field); color: var(--accent); border-radius: 999px; padding: 2px 10px; font-size: 0.82rem; }
+.avatar { background: color-mix(in srgb, var(--h) 16%, var(--card)); }
+.avatar-md { width: 38px; height: 38px; }
+.rules li::marker { color: color-mix(in srgb, var(--accent) 70%, var(--field)); }
+
+dialog.sheet { border: 0; border-radius: var(--radius); }
+
+/* Round: a white stage card on a pastel field band. */
+.game-bar.round { margin-bottom: 20px; }
+.round { max-width: 720px; }
+.round-pips { gap: 5px; }
+.round-pips span { height: 6px; width: 16px; border-radius: 999px; background: var(--paper-deep); }
+.round-pips span[data-state="done"] { background: color-mix(in srgb, var(--accent) 35%, var(--field)); }
+.round-pips span[data-state="now"] { width: 32px; }
+.stage {
+  border: 0; border-radius: 28px; box-shadow: var(--shadow); padding: 28px 22px 26px;
+  background: linear-gradient(var(--field), var(--field)) top / 100% 10px no-repeat, var(--card);
+}
+.stage::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 180px; pointer-events: none;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--field) 70%, transparent), transparent);
+}
+@media (min-width: 760px) { .stage { padding: 40px 44px 40px; } }
+.clue { font-weight: 700; letter-spacing: -0.035em; line-height: 1.04; }
+.timer-track { height: 10px; border-radius: 999px; background: var(--paper-deep); }
+.timer-fill { border-radius: 999px; background: color-mix(in srgb, var(--accent) 75%, var(--field)); }
+.timer-num { font-weight: 700; }
+.answer-form input { background: var(--paper); font-size: 1.2rem; padding: 16px 18px; }
+.locked { border: 0; border-radius: 18px; background: var(--field); padding: 16px 18px; }
+.locked-answer { font-weight: 700; letter-spacing: -0.02em; }
+.answered li { border: 0; border-radius: 999px; background: var(--card); box-shadow: var(--shadow-sm), 0 0 0 1px var(--rule); padding: 4px 14px 4px 4px; }
+.answered li[data-done="true"] { background: var(--field); box-shadow: none; }
+
+/* Reveal */
+.results li { border-bottom: 0; padding: 12px 12px; border-radius: 16px; margin: 0 -12px; }
+.results li + li { margin-top: 2px; }
+.results li.me { background: color-mix(in srgb, var(--field) 70%, transparent); box-shadow: none; padding-left: 12px; }
+.results .meter { left: 12px; bottom: 4px; height: 4px; border-radius: 999px; opacity: 0.5; }
+.tier { border-radius: 999px; padding: 2px 10px; background: var(--paper); }
+.tier.t3 { background: var(--field); }
+.tier.t4 { text-decoration: none; background: var(--field); color: var(--accent); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--accent) 40%, transparent); }
+.tier.t5 { text-decoration: none; background: var(--accent); color: var(--card); }
+.bonus { color: var(--accent); }
+.best-link { border: 0; border-radius: 18px; background: var(--field); padding: 16px 18px; }
+.best-link strong { font-weight: 700; }
+.standings { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px 12px; }
+.standings h3 { font-size: 0.95rem; }
+.standings li { border-bottom: 0; padding: 8px 10px; border-radius: 14px; margin: 0 -10px; }
+.standings li.me { background: var(--paper); }
+.standings li[data-place="1"] .place { color: var(--accent); }
+.trophy { background: var(--field); color: var(--accent); }
+.confetti .c0 { background: var(--krillion-field); }
+.confetti .c1 { background: var(--chainle-field); }
+.confetti .c2 { background: var(--herd-field); }
+.confetti .c3 { background: var(--hotcold-field); }
+.next-ring .bg { stroke: var(--paper-deep); }
+
+.chain-word { font-weight: 700; letter-spacing: -0.03em; background-size: 100% 4px; }
+.offline { border-radius: 999px; }
+
+/* Gentler, slower entrances. */
+.enter { animation-duration: 0.7s; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }

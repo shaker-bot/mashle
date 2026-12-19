@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Anybody, Instrument_Sans } from "next/font/google";
+import { Figtree } from "next/font/google";
 import "./globals.css";
+import "./soft.css";
 
-// Anybody (set at 75% width) for titles and words in play; Instrument Sans for the rest. Both are OFL.
-const display = Anybody({ subsets: ["latin"], variable: "--font-display", axes: ["wdth"] });
-const sans = Instrument_Sans({ subsets: ["latin"], variable: "--font-sans", axes: ["wdth"] });
+// Figtree (OFL) for everything: a friendly, open sans that stays calm at both display and reading sizes.
+const sans = Figtree({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
   title: "Mashle",
@@ -16,14 +16,14 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f2f1ed" },
-    { media: "(prefers-color-scheme: dark)", color: "#121314" },
+    { media: "(prefers-color-scheme: light)", color: "#f4f4f0" },
+    { media: "(prefers-color-scheme: dark)", color: "#16181b" },
   ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable}`}>
+    <html lang="en" className={sans.variable}>
       <body>
         <div className="shell">
           <header className="masthead">
