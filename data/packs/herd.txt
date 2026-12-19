@@ -1,0 +1,547 @@
+# Herd prompts. Build with: python3 scripts/build_herd.py
+# prompt | likely answers (1-3, most likely first) | alias groups ("/" between spellings, ";" between groups) | strip words
+# Every prompt needs a clear crowd favourite but some spread. Family-friendly, no single-country knowledge, no brand-only answers.
+
+# Spellings that mean the same thing whatever the prompt.
+@common | tv / television / telly / tv set ; phone / telephone / mobile phone / cell phone / cellphone / smartphone / mobile ; mom / mum / mother / mommy / momma / mama ; dad / father / daddy / papa ; grey / gray ; doughnut / donut ; yogurt / yoghurt / yoghourt ; pajamas / pyjamas / pjs ; jewelry / jewellery ; aeroplane / airplane / plane ; bicycle / bike / push bike ; fridge / refrigerator ; sneakers / trainers / running shoes / tennis shoes ; sweater / jumper / pullover ; candy / sweets ; cookie / biscuit ; ketchup / tomato ketchup / catsup ; theater / theatre ; color / colour ; favorite / favourite ; flashlight / torch ; grandma / granny / grandmother / nana / nan / gran ; grandpa / grandad / granddad / grandfather / gramps ; rabbit / bunny / bunny rabbit ; puppy / pup ; kitten / kitty ; t-shirt / tshirt / tee shirt / tee ; sunglasses / shades / sunnies ; mayonnaise / mayo ; hamburger / burger ; popsicle / ice lolly / ice pop ; vacation / holiday ; motorbike / motorcycle ; spaghetti / spagetti / spaghetti noodles ; broccoli / brocoli / brocolli ; police officer / policeman / policewoman / cop / police ; firefighter / fireman / firewoman / fire fighter ; mail carrier / postman / postwoman / mailman / postal worker ; flip flops / flip-flops / thongs ; trash can / garbage can / bin / rubbish bin / trash bin / wastebasket ; diaper / nappy ; sofa / couch / settee ; faucet / tap ; garbage / trash / rubbish ; movie / film
+
+# ---- Food and drink ----
+Name a red fruit | apple, strawberry, cherry | apple / red apple ; raspberry / rasberry
+Name a yellow fruit | banana, lemon, pineapple | banana / bananna / banan
+Name a green vegetable | broccoli, peas, lettuce | peas / green peas / garden peas ; green beans / string beans / runner beans / beans ; spinach / spinich
+Name a pizza topping | pepperoni, cheese, mushroom | cheese / extra cheese / mozzarella / mozarella ; ham / ham and pineapple ; olive / black olive / green olive
+Name a flavor of ice cream | chocolate, vanilla, strawberry | mint chocolate chip / mint choc chip / mint chip / mint ; cookies and cream / cookies n cream ; vanilla / vanila | ice cream, flavor, flavour
+Something you spread on toast | butter, jam, peanut butter | jam / jelly / preserves / strawberry jam ; avocado / smashed avocado / avo ; chocolate spread / nutella / hazelnut spread ; honey / runny honey
+Something you put in a sandwich | cheese, ham, lettuce | chicken / chicken breast ; tomato / tomato slices
+Name a breakfast food | eggs, cereal, toast | eggs / egg / scrambled eggs / fried eggs / boiled eggs / poached eggs ; cereal / breakfast cereal / cornflakes ; pancakes / pancake / hotcakes ; bacon / bacon and eggs
+Something you drink in the morning | coffee, tea, orange juice | coffee / cup of coffee / latte / cappuccino / espresso / black coffee ; orange juice / oj / juice / fruit juice ; tea / cup of tea / cuppa / black tea / english breakfast
+Something fizzy to drink | soda, lemonade, cola | soda / pop / soft drink / fizzy drink / soda pop ; cola / coke / coca cola / pepsi ; lemonade / lemon soda / sprite / lemon lime soda ; sparkling water / fizzy water / soda water / seltzer / club soda / mineral water ; champagne / bubbly / prosecco
+Name a type of nut | peanut, almond, cashew | walnut / walnuts ; hazelnut / hazel nut / filbert ; macadamia / macadamia nut ; pistachio / pistacio
+Name a citrus fruit | orange, lemon, lime | orange / navel orange / blood orange ; mandarin / tangerine / clementine / satsuma ; grapefruit / grape fruit
+Something you put on a burger | cheese, ketchup, lettuce | pickle / pickles / gherkin / dill pickle ; onion / onions / fried onions / red onion ; mustard / yellow mustard ; tomato / tomato slice ; bacon / bacon strips
+Something you put on french fries | ketchup, salt, vinegar | vinegar / malt vinegar ; cheese / melted cheese / cheese sauce ; gravy / brown gravy
+A food you eat with chopsticks | rice, noodles, sushi | noodles / ramen / noodle soup / lo mein / chow mein ; rice / fried rice / sticky rice ; dumplings / dumpling / gyoza / potstickers
+A food that's often spicy | curry, chili, salsa | chili / chilli / chilli pepper / chili pepper / chillies / hot pepper / jalapeno / chili con carne ; curry / hot curry / indian curry ; hot wings / buffalo wings / chicken wings / spicy wings ; hot sauce / sriracha / tabasco
+Something sweet at a birthday party | cake, ice cream, candy | cake / birthday cake / chocolate cake ; candy / lollies / lollipop ; cupcakes / cupcake / fairy cakes
+Name a dessert | ice cream, cake, pie | cake / chocolate cake / sponge cake ; pie / apple pie / fruit pie ; brownie / brownies / chocolate brownie
+A food that comes in a can | beans, soup, tuna | beans / baked beans ; soup / tomato soup / canned soup ; tuna / tuna fish ; corn / sweetcorn / sweet corn ; fruit / peaches / fruit cocktail
+Something you eat with a spoon | soup, cereal, ice cream | yogurt / yoghurt / greek yogurt ; pudding / custard
+A food you eat with your hands | pizza, sandwich, burger | burger / hamburger / cheeseburger ; french fries / fries / chips / hot chips ; chicken wings / wings / chicken nuggets / nuggets / fried chicken
+Something on a cheese board | cheese, crackers, grapes | crackers / cracker / water crackers / cheese crackers ; grapes / grape
+A vegetable that grows underground | carrot, potato, onion | potato / potatoes / spud / spuds ; beetroot / beet / beets ; radish / radishes ; sweet potato / yam
+Name a type of berry | strawberry, blueberry, raspberry | blackberry / brambles ; cranberry / cranberries
+A fruit with a stone or pit in the middle | peach, cherry, avocado | plum / plums ; mango / mangoes ; olive / olives ; apricot / apricots
+A fruit you peel before eating | banana, orange, mango | orange / tangerine / mandarin / clementine / satsuma
+Something you put in a fruit salad | apple, banana, grapes | melon / watermelon / cantaloupe / honeydew ; strawberry / strawberries
+Something people add to tea | milk, sugar, lemon | sugar / sugar cube / sugar cubes / sweetener ; honey / manuka honey
+Something people add to coffee | milk, sugar, cream | cream / creamer / half and half / coffee creamer ; sugar / sweetener / sugar cubes ; syrup / vanilla syrup / caramel syrup / caramel
+A topping for pancakes | syrup, lemon and sugar, chocolate | syrup / maple syrup / golden syrup / pancake syrup ; lemon and sugar / lemon / lemon juice ; chocolate / chocolate sauce / chocolate spread / chocolate chips / nutella ; fruit / berries / fresh fruit / strawberries / blueberries ; whipped cream / cream / squirty cream
+Something people dip in chocolate | strawberry, marshmallow, banana | pretzel / pretzels ; cookie / cookies / biscuits ; fruit / fruits
+Something you eat at the movies | popcorn, candy, nachos | candy / pick and mix / chocolate ; hot dog / hotdog
+Something you cook on a barbecue | burgers, sausages, steak | burgers / burger / hamburger / patty / beef burger ; sausages / sausage / hot dogs / hot dog / frankfurter / bratwurst ; chicken / chicken wings / chicken legs / drumsticks / chicken breast ; corn / corn on the cob / sweetcorn ; kebab / kebabs / skewers / shish kebab
+Name a type of soup | tomato, chicken noodle, vegetable | chicken noodle / chicken / chicken soup ; vegetable / veggie / veg ; mushroom / cream of mushroom ; pumpkin / butternut squash / butternut ; onion / french onion | soup
+Name a type of pasta | spaghetti, penne, macaroni | macaroni / macaroni cheese / mac and cheese / mac n cheese ; lasagna / lasagne ; fusilli / spirals / twists ; ravioli / raviolli ; tagliatelle / fettuccine / fettucine
+Something you put on spaghetti | sauce, cheese, meatballs | sauce / tomato sauce / pasta sauce / marinara / red sauce ; cheese / parmesan / parmesan cheese / grated cheese / parmigiano ; bolognese / meat sauce / ragu / mince ; meatballs / meatball
+Peanut butter and ___ | jelly, banana | jelly / jam / jelly sandwich
+Salt and ___ | pepper, vinegar | pepper / black pepper
+Fish and ___ | chips | chips / fries / french fries / hot chips
+Bread and ___ | butter, jam | jam / jelly
+Milk and ___ | cookies, honey, cereal | cookies / cookie
+Bacon and ___ | eggs, cheese | eggs / egg
+Strawberries and ___ | cream, chocolate | cream / whipped cream / fresh cream ; chocolate / melted chocolate / chocolate sauce ; champagne / bubbly
+Cookies and ___ | milk, cream | cream / ice cream
+Macaroni and ___ | cheese | cheese / cheeze
+Spaghetti and ___ | meatballs, sauce | meatballs / meatball ; sauce / tomato sauce / bolognese
+A burger and ___ | fries, a drink, a shake | fries / chips / french fries ; shake / milkshake / milk shake ; drink / soda / cola / coke
+Tea and ___ | biscuits, cake, sympathy | biscuits / biscuit / cookies / cookie ; cake / cake slice
+Name a type of cheese | cheddar, mozzarella, brie | mozzarella / mozarella / mozzerella ; parmesan / parmigiano / parmigiano reggiano ; swiss / emmental / emmentaler ; blue / blue cheese / stilton / gorgonzola | cheese
+Name a kind of sandwich | ham, cheese, BLT | blt / bacon lettuce and tomato / bacon lettuce tomato ; grilled cheese / cheese toastie / toasted cheese ; ham and cheese / ham cheese ; peanut butter and jelly / pb and j / pbj / peanut butter and jam / peanut butter jelly ; tuna / tuna mayo / tuna salad / tuna melt ; club / club sandwich | sandwich
+Something you eat on a hot day | ice cream, watermelon, popsicle | ice cream / ice cream cone / gelato / soft serve ; popsicle / lolly / freezer pop ; salad / green salad
+A way to cook potatoes | mashed, fried, baked | mashed / mash / mashed potatoes / mashed potato ; fried / fries / chips / french fries / deep fried ; baked / baked potato / jacket potato / oven baked ; roasted / roast / roast potatoes / roasties ; boiled / boil / boiled potatoes
+Something you put in a salad | lettuce, tomato, cucumber | tomato / cherry tomatoes / tomatoes ; dressing / salad dressing / vinaigrette ; onion / red onion / spring onion
+A food that's white | rice, bread, cheese | rice / white rice ; bread / white bread ; marshmallow / marshmallows ; cauliflower / cauli
+A food that's orange | carrot, orange, pumpkin | sweet potato / yam ; cheese / cheddar
+A snack that's crunchy | chips, apple, carrot | chips / crisps / potato chips ; carrot / carrot sticks / carrots ; popcorn / pop corn ; pretzel / pretzels ; nuts / peanuts / almonds
+Something that tastes sour | lemon, lime, sour candy | lemon / lemons / lemon juice ; sour candy / sour sweets / sour gummies / sour worms ; vinegar / white vinegar ; pickle / pickles / gherkin ; grapefruit / grape fruit
+Something you find in a lunchbox | sandwich, apple, chips | chips / crisps / potato chips ; juice / juice box / drink / juice carton / water bottle ; fruit / banana / orange
+Name a type of cake | chocolate, carrot, cheesecake | cheesecake / cheese cake ; sponge / victoria sponge / vanilla sponge ; red velvet / red velvet cake ; lemon / lemon drizzle ; fruit / fruitcake / fruit cake ; birthday / birthday cake | cake
+A kind of pie | apple, pumpkin, cherry | meat / steak / steak and kidney / meat pie / mince ; chicken / chicken pot pie / chicken and mushroom ; lemon / lemon meringue ; pecan / pecan nut | pie
+Something you put on popcorn | butter, salt, caramel | caramel / toffee / caramel sauce ; sugar / sweet / sweet and salty ; cheese / cheese powder
+Something you eat at breakfast in a bowl | cereal, oatmeal, yogurt | oatmeal / porridge / oats ; fruit / fruit salad / berries ; cereal / cornflakes / granola / muesli
+Name a sweet treat that's sticky | honey, caramel, toffee | caramel / caramels ; cotton candy / candy floss / fairy floss ; toffee / toffee apple / candy apple / caramel apple ; syrup / maple syrup
+A food people often burn | toast, popcorn, bacon | toast / bread ; rice / burnt rice ; pancakes / pancake
+Something you'd drink at a party | punch, soda, juice | soda / pop / soft drink / fizzy drink / cola / coke / lemonade ; juice / fruit juice / orange juice ; water / sparkling water ; punch / fruit punch
+Something you can make with eggs | omelette, cake, scrambled eggs | omelette / omelet / omlette ; scrambled eggs / scrambled ; cake / cakes / sponge ; pancakes / pancake ; french toast / eggy bread
+A food that's usually round | pizza, orange, cookie | orange / oranges ; meatball / meatballs ; bagel / bagels ; pancake / pancakes ; burger / patty
+Something you put on a hot dog | ketchup, mustard, onions | onions / onion / fried onions / chopped onions ; relish / pickle relish ; cheese / chili cheese / melted cheese ; sauerkraut / kraut
+Name a food that's purple | grapes, eggplant, plum | eggplant / aubergine ; grapes / grape / purple grapes ; beetroot / beet / beets ; plum / plums ; blueberry / blueberries
+A sweet you'd find in a candy jar | lollipop, jelly beans, gummy bears | lollipop / lolly / lollipops / sucker ; jelly beans / jellybeans / jelly bean ; gummy bears / gummies / gummy bear / jelly babies / gummi bears ; chocolate / chocolates / chocolate buttons ; mints / mint / peppermints
+A drink you have when you're sick | water, tea, orange juice | tea / herbal tea / honey and lemon / hot lemon / lemon tea ; soup / chicken soup / broth ; orange juice / oj / juice
+Something you need to make a sandwich | bread, butter, cheese | bread / slice of bread / sliced bread / loaf ; butter / spread / margarine ; knife / butter knife
+Name a kind of bread | white, sourdough, brown | brown / wholemeal / whole wheat / wholegrain / wholewheat ; baguette / french bread / french stick ; pita / pitta / flatbread / naan ; rye / rye bread ; garlic / garlic bread | bread, loaf
+A food you'd find in a bakery | bread, cake, croissant | croissant / croissants / crossiant ; muffin / muffins ; doughnut / doughnuts ; pastry / pastries / danish
+Something you put on a pizza base before the toppings | sauce, cheese, oil | sauce / tomato sauce / pizza sauce / tomato paste / passata / marinara ; cheese / mozzarella ; oil / olive oil ; garlic / garlic butter
+A breakfast drink besides coffee or tea | orange juice, milk, smoothie | orange juice / oj / juice / apple juice ; smoothie / fruit smoothie / shake ; hot chocolate / hot cocoa / cocoa / chocolate milk
+A food you eat at a fair or carnival | cotton candy, hot dog, popcorn | cotton candy / candy floss / fairy floss ; hot dog / hotdog / corn dog ; candy apple / toffee apple / caramel apple ; funnel cake / churros / doughnuts / donuts
+Something you might find in a sushi roll | rice, fish, seaweed | fish / raw fish / salmon / tuna ; seaweed / nori ; avocado / avo ; cucumber / cucumbers
+
+# ---- Animals ----
+Name a farm animal | cow, pig, sheep | cow / cows / cattle / bull / calf ; chicken / chickens / hen / rooster / chook ; horse / pony
+Name a pet | dog, cat, fish | dog / puppy / doggo ; cat / kitten / kitty ; fish / goldfish ; hamster / hampster
+An animal with stripes | zebra, tiger, bee | bee / bumblebee / honeybee ; skunk / skunks ; raccoon / racoon
+An animal with spots | leopard, cheetah, dalmatian | leopard / snow leopard ; dalmatian / dalmation / dalmatian dog ; ladybug / ladybird / lady bug ; giraffe / giraffes
+An animal that lives in the ocean | fish, shark, whale | whale / blue whale / killer whale / orca ; dolphin / dolphins ; octopus / octopi ; jellyfish / jelly fish
+Name a bird | eagle, robin, parrot | eagle / bald eagle / golden eagle ; owl / barn owl ; pigeon / dove
+An animal that can fly | bird, bat, butterfly | bird / birds / eagle ; bee / bumblebee ; fly / housefly
+An animal you'd see at the zoo | lion, elephant, monkey | monkey / monkeys / ape / chimp / chimpanzee / gorilla ; giraffe / giraffes ; penguin / penguins
+An animal that's very slow | sloth, snail, tortoise | tortoise / turtle ; snail / snails / slug
+An animal that's very fast | cheetah, horse, rabbit | cheetah / cheeta / cheetahs ; falcon / peregrine falcon
+Something a dog likes to chew | bone, shoe, stick | bone / bones / dog bone ; shoe / shoes / slipper / slippers ; toy / chew toy / squeaky toy ; stick / sticks
+An animal with a long neck | giraffe, swan, ostrich | giraffe / giraffes / girafe ; swan / swans ; camel / llama / alpaca
+An animal with a shell | turtle, snail, crab | turtle / tortoise / sea turtle ; crab / hermit crab / crabs ; armadillo / armadillos ; lobster / lobsters
+An animal that hops | kangaroo, rabbit, frog | rabbit / hare / bunny ; frog / toad / tree frog ; grasshopper / cricket / locust
+A baby animal | puppy, kitten, lamb | puppy / pup ; kitten / kitty ; lamb / baby sheep ; calf / baby cow ; chick / baby chicken / duckling / baby bird
+Name an insect | ant, bee, butterfly | bee / bumblebee / honey bee ; ladybug / ladybird / lady bug ; beetle / beetles ; fly / housefly ; mosquito / mozzie / mosquitoes
+An animal that lives in the jungle | monkey, tiger, snake | monkey / monkeys / ape / gorilla / chimpanzee / orangutan ; snake / python / boa / anaconda ; parrot / toucan / macaw
+An animal that lives in the desert | camel, snake, scorpion | snake / rattlesnake / rattle snake ; lizard / lizards / gecko ; scorpion / scorpions
+An animal that lives on a farm and gives us food | cow, chicken, pig | cow / cows / dairy cow / cattle ; chicken / hen / chickens ; bee / bees / honey bee
+A big cat | lion, tiger, cheetah | leopard / jaguar / panther / black panther ; lion / lioness
+An animal that's black and white | zebra, panda, penguin | panda / giant panda / panda bear ; cow / dairy cow / holstein ; skunk / skunks ; killer whale / orca
+An animal that's pink | flamingo, pig, shrimp | pig / piglet / pigs ; flamingo / flamingos / flamingoes ; shrimp / prawn / prawns ; axolotl / axolotls
+An animal that lives in a cold place | penguin, polar bear, seal | polar bear / polar bears / ice bear ; penguin / emperor penguin ; seal / seals / walrus / sea lion ; arctic fox / snow fox
+An animal that lives in a river or pond | fish, frog, duck | duck / ducks / duckling ; frog / frogs / toad ; crocodile / alligator / croc ; hippo / hippopotamus ; otter / otters ; beaver / beavers
+An animal that makes a lot of noise | dog, lion, monkey | dog / dogs / barking dog ; rooster / cockerel ; donkey / donkeys ; parrot / parrots
+An animal people are scared of | snake, spider, shark | spider / spiders / tarantula ; snake / snakes ; shark / great white / great white shark ; bear / grizzly / grizzly bear
+Name a dog breed | labrador, poodle, golden retriever | labrador / lab / labrador retriever ; german shepherd / alsatian ; golden retriever / goldie ; dachshund / sausage dog / wiener dog / daschund ; chihuahua / chiuaua / chiwawa ; bulldog / french bulldog / frenchie
+Name a sea creature with lots of legs or arms | octopus, starfish, crab | octopus / octopi / octopuses ; starfish / sea star ; squid / squids
+An animal that sleeps in winter | bear, hedgehog, squirrel | bear / brown bear / grizzly / black bear ; hedgehog / hedgehogs ; dormouse / mouse
+An animal with a long tail | monkey, cat, kangaroo | monkey / monkeys / spider monkey ; mouse / rat ; lizard / iguana / gecko
+An animal that's green | frog, lizard, snake | frog / tree frog / toad ; lizard / gecko / iguana / chameleon ; caterpillar / caterpillars ; parrot / budgie
+An animal with horns or antlers | deer, goat, rhino | deer / reindeer / stag / moose / elk ; rhino / rhinoceros ; bull / cow / ox ; goat / goats / ram
+A sound a farm animal makes | moo, oink, baa | moo / mooo ; oink / oink oink ; baa / baaa / bleat ; neigh / neighh ; cluck / bawk / buck buck ; quack / quack quack ; woof / bark
+Something a cat does all day | sleep, eat, purr | sleep / sleeping / nap / napping ; eat / eating ; purr / purring ; play / playing ; meow / meowing ; clean / cleaning / groom / grooming / lick / licking
+An animal that's good at climbing | monkey, cat, squirrel | monkey / monkeys / ape ; squirrel / squirrels ; koala / koalas ; mountain goat / goat
+Something you'd find in a fish tank | fish, water, plants | fish / goldfish ; plants / plant / seaweed / weed ; rocks / gravel / stones / pebbles ; castle / treasure chest / ornament / ornaments
+An animal that lives in a tree | monkey, squirrel, bird | bird / birds ; owl / owls ; squirrel / squirrels ; koala / koalas ; sloth / sloths ; monkey / monkeys
+Something a bird builds a nest with | twigs, grass, mud | twigs / twig / sticks / stick / branches ; grass / straw / hay ; leaves / leaf ; mud / dirt ; feathers / feather
+A pet that lives in a cage | hamster, bird, rabbit | hamster / hampster / hamsters ; bird / budgie / parakeet / canary / parrot ; guinea pig / guinea pigs / cavy ; mouse / mice / rat / rats ; rabbit / bunny
+
+# ---- At home ----
+Something you find in a kitchen | fridge, oven, sink | oven / stove / cooker ; sink / kitchen sink ; table / kitchen table ; knife / knives
+Something you find in a bathroom | toilet, bath, sink | bath / bathtub / tub ; toilet / loo ; sink / basin / washbasin ; toothbrush / toothbrushes ; towel / towels ; soap / bar of soap
+Something you find in a bedroom | bed, wardrobe, pillow | wardrobe / closet / cupboard ; pillow / pillows ; lamp / bedside lamp
+Something you find in a living room | sofa, tv, coffee table | coffee table / table ; rug / carpet
+Something you find in a garage | car, tools, bike | tools / toolbox / tool box / tool ; car / cars ; boxes / box / storage boxes ; lawnmower / lawn mower / mower
+Something you find in a garden | flowers, grass, trees | flowers / flower / roses ; trees / tree ; grass / lawn ; shed / garden shed
+Something you find in a fridge | milk, eggs, cheese | butter / margarine ; vegetables / veggies / veg / salad
+Something you find in a toolbox | hammer, screwdriver, nails | hammer / hammers ; screwdriver / screw driver ; nails / nail ; wrench / spanner ; tape measure / measuring tape ; screws / screw
+Something you find in a purse or handbag | wallet, keys, phone | wallet / purse ; keys / key / car keys ; lipstick / makeup / make up ; money / cash ; tissues / tissue
+Something you find in a pencil case | pencil, pen, eraser | eraser / rubber ; ruler / rulers ; sharpener / pencil sharpener ; pens / pen / biro ; crayons / crayon / colored pencils / colouring pencils
+Something you find in a first aid kit | bandage, plasters, scissors | plasters / band aid / band aids / bandaid / adhesive bandage / sticking plaster ; bandage / bandages / gauze ; scissors / scissor ; antiseptic / antiseptic cream / antiseptic wipes / disinfectant ; gloves / glove
+Something you find in a desk drawer | pens, paper, stapler | pens / pen / pencils / pencil ; paper / notepad / notebook ; stapler / staples ; paper clips / paperclips / paper clip
+Something you find under a bed | dust, shoes, monster | dust / dust bunnies / dirt ; shoes / shoe / slippers ; boxes / box / storage boxes ; toys / toy ; socks / sock ; monster / monsters
+Something you find in a junk drawer | batteries, rubber bands, keys | batteries / battery ; rubber bands / rubber band / elastic bands ; keys / key / spare keys ; pens / pen ; tape / sticky tape ; takeout menus / menus / takeaway menus
+Something you find in a medicine cabinet | medicine, pills, plasters | medicine / medication / meds ; pills / tablets / painkillers / aspirin / paracetamol / ibuprofen ; plasters / band aids / bandaids ; toothpaste / toothbrush
+Something with buttons | shirt, phone, remote | remote / remote control / tv remote / clicker ; shirt / shirts / blouse ; keyboard / computer keyboard ; coat / jacket ; elevator / lift ; calculator / calculators
+Something with a screen | phone, tv, computer | computer / laptop / pc / desktop / monitor ; tablet / ipad
+Something you plug into the wall | phone charger, lamp, tv | phone charger / charger / phone ; kettle / electric kettle ; toaster / toasters ; hair dryer / hairdryer / blow dryer
+Something that has keys | piano, keyboard, computer | piano / keyboard piano ; keyboard / computer keyboard / laptop ; door / lock / house
+Something in your house that makes noise | tv, dog, washing machine | dog / dogs ; washing machine / washer / dishwasher ; alarm clock / alarm / clock
+Something you turn on and off | light, tv, tap | light / lights / light switch / lamp ; tap / faucet ; computer / laptop ; oven / stove / cooker
+Something that has a lid | box, jar, pot | jar / jars / jam jar ; pot / saucepan / pan / cooking pot ; bin / trash can / garbage can ; box / boxes ; toilet / toilet seat ; bottle / water bottle
+Something you keep in a wallet | money, cards, photos | money / cash / notes / bills / coins ; cards / credit card / bank card / debit card / card ; id / driver license / drivers licence / license / licence / id card ; photos / photo / pictures ; receipts / receipt
+Something you hang on a wall | picture, clock, mirror | picture / pictures / photo / photos / painting / art / artwork ; clock / wall clock ; mirror / mirrors ; calendar / calender
+Something people lose all the time | keys, phone, socks | keys / key / car keys / house keys ; remote / remote control / tv remote ; glasses / reading glasses ; socks / sock ; wallet / purse ; pens / pen
+Something you'd find on a desk | computer, pen, lamp | computer / laptop / pc / monitor ; pen / pens / pencil / pencils ; lamp / desk lamp ; paper / papers / notebook
+A household chore | washing up, vacuuming, laundry | washing up / dishes / doing the dishes / washing dishes / do the dishes / dish washing ; vacuuming / vacuum / hoovering / hoover ; laundry / washing / doing laundry / do laundry / washing clothes ; dusting / dust ; sweeping / sweep / mopping / mop ; ironing / iron ; cleaning / clean / tidying / tidy up / cleaning the bathroom
+Something that's in every hotel room | bed, towels, tv | bed / beds ; towels / towel ; tv / television ; bible / book
+A room in a house | kitchen, bedroom, bathroom | living room / lounge / sitting room / family room ; bathroom / toilet / restroom ; dining room / dining
+Something you see in a laundry room | washing machine, dryer, detergent | washing machine / washer ; dryer / tumble dryer / drier ; detergent / laundry detergent / washing powder / soap / laundry soap ; basket / laundry basket / hamper ; iron / ironing board
+Something that needs batteries | remote, toy, clock | remote / remote control / tv remote ; toy / toys ; clock / alarm clock / watch ; flashlight / torch
+Something you keep in a cupboard | plates, cups, food | plates / plate / dishes ; cups / cup / mugs / mug / glasses ; food / tins / cans / cereal ; pots / pans / pots and pans
+Something that's often made of glass | window, cup, bottle | window / windows ; cup / glass / drinking glass / glasses ; bottle / bottles ; mirror / mirrors ; vase / vases
+Something you'd find on a bookshelf | books, photos, plants | books / book / novels ; photos / photo / pictures / picture frames ; plants / plant ; ornaments / ornament / trinkets / knick knacks
+Something that's soft | pillow, cotton wool, blanket | pillow / pillows / cushion / cushions ; blanket / blankets ; cotton wool / cotton / cotton balls ; teddy bear / teddy / stuffed animal / plush / soft toy ; kitten / cat / puppy ; feather / feathers ; cloud / clouds
+Something that's sticky | glue, honey, tape | tape / sticky tape / sellotape / scotch tape ; glue / glue stick ; gum / chewing gum ; syrup / maple syrup
+Something that's sharp | knife, scissors, needle | knife / knives / blade ; scissors / scissor ; needle / needles / pin ; sword / swords ; pencil / pencils ; teeth / tooth
+Something that's hot | sun, fire, oven | sun / the sun ; fire / flames / flame ; oven / stove / cooker ; coffee ; tea ; soup ; lava / volcano
+Something that's cold | ice, snow, ice cream | ice / ice cube / ice cubes ; snow / snowman ; fridge / freezer ; winter
+Something that's heavy | elephant, rock, car | rock / rocks / boulder / stone ; car / truck / bus ; weights / weight / dumbbell / dumbbells
+Something that's tiny | ant, mouse, baby | ant / ants ; mouse / mice ; atom / atoms ; baby / babies ; bug / insect / bugs ; seed / seeds
+Something that's very tall | giraffe, skyscraper, tree | skyscraper / skyscrapers / tower / building / tall building ; tree / trees / redwood ; mountain / mountains
+Something that's round | ball, circle, sun | ball / balls / football / soccer ball ; sun / the sun ; moon / the moon ; wheel / wheels / tyre / tire
+Something that's square | box, window, dice | box / boxes / cardboard box ; dice / die ; window / windows ; tile / tiles ; tv / screen
+Something that's yellow | sun, banana, lemon | sun / the sun / sunshine ; banana / bananas ; school bus / bus ; duck / rubber duck / duckling
+Something that's red | apple, fire truck, rose | fire truck / fire engine / firetruck ; rose / roses ; apple / red apple ; tomato / tomatoes ; blood ; heart ; stop sign ; strawberry / strawberries
+Something that's blue | sky, sea, water | sky / the sky / blue sky ; sea / ocean / the sea ; blueberry / blueberries ; jeans / denim
+Something that's green | grass, tree, frog | grass / lawn ; tree / trees / leaves / leaf ; frog / frogs ; broccoli ; peas ; lettuce ; money / dollar
+Something that's white | snow, milk, paper | snow / snowflake ; milk / cream ; paper / printer paper ; cloud / clouds ; teeth / tooth
+Something that's black | night, coal, crow | night / night sky / darkness / dark ; coal / charcoal ; crow / raven / blackbird ; cat / black cat ; tire / tyre / tyres
+Something that's orange | orange, carrot, pumpkin | orange / oranges / the fruit ; carrot / carrots ; pumpkin / pumpkins ; tiger ; goldfish ; fox ; traffic cone / cone / cones
+Something that's pink | flamingo, pig, bubblegum | pig / piglet ; bubblegum / bubble gum / gum ; candy floss / cotton candy / fairy floss ; flamingo / flamingos ; rose / roses / flowers
+Something that's purple | grapes, eggplant, plum | eggplant / aubergine ; grapes / grape ; lavender / violet / lilac ; plum / plums
+Something that's brown | chocolate, dirt, tree trunk | dirt / mud / soil / earth ; tree / tree trunk / wood / bark / trunk ; bear / brown bear ; coffee / coffee beans
+Something that's striped | zebra, candy cane, tiger | candy cane / candy canes ; flag / flags ; barber pole / pole ; shirt / t-shirt / jumper ; socks / sock
+
+# ---- Out and about ----
+Something you take to the beach | towel, sunscreen, umbrella | towel / beach towel / towels ; sunscreen / sun cream / suncream / sunblock / sun lotion / suntan lotion ; umbrella / beach umbrella / parasol ; bucket and spade / bucket / spade / shovel / bucket and shovel ; swimsuit / bathing suit / swimming costume / swimmers / cossie / bikini / trunks / swim trunks / swimwear
+Something you pack for a camping trip | tent, sleeping bag, flashlight | tent / tents ; sleeping bag / sleeping bags ; marshmallows / marshmallow / smores ; food / snacks
+Something you take on a long plane trip | book, headphones, pillow | book / books / novel ; headphones / earphones / earbuds / ear buds ; pillow / neck pillow / travel pillow ; snacks / food ; passport / ticket / boarding pass ; tablet / ipad / laptop
+Something you find at the beach | sand, shells, sea | sand / sandcastle / sand castle ; sea / ocean / water / waves ; shells / seashells / sea shells / shell ; seagull / seagulls / gulls / birds
+Something you'd see at a playground | swings, slide, seesaw | swings / swing ; slide / slides / slippery dip ; seesaw / see saw / teeter totter ; sandpit / sandbox / sand pit ; climbing frame / jungle gym / monkey bars ; kids / children
+Something you see at a circus | clown, elephant, acrobats | clown / clowns ; acrobats / acrobat / trapeze / trapeze artist ; elephant / elephants ; lion / lions / lion tamer ; tent / big top
+Something you find at a park | trees, bench, swings | trees / tree ; bench / benches / park bench ; swings / swing / playground ; ducks / duck / pond ; dogs / dog ; grass / lawn
+Something you see at the airport | planes, suitcases, security | planes / plane / airplane / jet ; suitcases / suitcase / luggage / bags ; security / security check / scanners ; pilots / pilot ; passport / passports
+Something you'd find at a hospital | doctors, nurses, beds | doctors / doctor ; nurses / nurse ; beds / bed / hospital bed ; patients / patient / sick people ; ambulance / ambulances
+Something you see on a farm | cows, tractor, barn | tractor / tractors ; barn / barns ; cows / cow / cattle ; hay / haystack / hay bales ; chickens / hens / chicken
+Something you find in a classroom | desks, chairs, whiteboard | desks / desk ; chairs / chair ; whiteboard / blackboard / board / chalkboard / smartboard ; teacher / teachers ; books / book / textbooks ; pencils / pencil / pens
+Something you find in a library | books, shelves, librarian | books / book ; shelves / shelf / bookshelves / bookcases ; librarian / librarians ; computers / computer ; tables / desks
+Something you find at a supermarket | food, trolleys, checkout | trolleys / trolley / shopping cart / cart / carts / baskets ; checkout / tills / till / cashier / registers ; food / groceries ; fruit / vegetables / produce / fruit and veg
+Something you'd find in a hotel lobby | reception, chairs, elevator | reception / front desk / receptionist / check in ; elevator / lift ; sofas / sofa / chairs / couches ; plants / plant / flowers
+Something you see at a wedding | bride, cake, flowers | bride / groom / bride and groom / couple ; cake / wedding cake ; flowers / bouquet / flower ; dress / wedding dress / white dress ; rings / ring
+Something you see at a birthday party | cake, balloons, presents | cake / birthday cake ; balloons / balloon ; presents / present / gifts / gift ; candles / candle ; party hats / hats
+Something you see in the night sky | stars, moon, planes | stars / star ; moon / the moon / full moon ; planes / plane / airplane ; satellite / satellites ; shooting star / meteor / comet
+Something you see on a rainy day | umbrella, puddles, clouds | umbrella / umbrellas / brolly ; puddles / puddle ; clouds / cloud / grey clouds ; rainbow / rainbows ; raincoat / rain coat / rain jacket ; wellies / rain boots / gumboots / wellington boots
+Something you need when it snows | coat, gloves, boots | coat / jacket / winter coat ; gloves / mittens / glove ; boots / snow boots / wellies ; scarf / scarves ; hat / beanie / woolly hat / winter hat ; shovel / snow shovel
+Something you see at the dentist | dentist, chair, drill | chair / dentist chair / dentists chair ; drill / drills ; mirror / little mirror ; toothbrush / toothbrushes ; dentist / dental nurse / hygienist
+Something you see at a gym | weights, treadmill, people | weights / dumbbells / dumbbell / barbell / free weights ; treadmill / treadmills / running machine ; bikes / bike / exercise bike / spin bike ; mirrors / mirror
+Something you see at a train station | trains, tracks, tickets | trains / train ; tracks / track / rails ; tickets / ticket / ticket machine ; platform / platforms ; people / passengers / commuters ; clock / big clock
+Something you see in a city | buildings, cars, people | buildings / building / skyscrapers / skyscraper / tall buildings ; cars / car / traffic ; people / crowds ; shops / stores / shop
+Something you see at the seaside | sea, sand, seagulls | seagulls / seagull / gulls ; boats / boat ; lighthouse / lighthouses ; ice cream / ice cream van
+Something you see on a road | cars, lines, signs | cars / car / traffic ; lines / road markings / white lines ; signs / road signs / sign ; potholes / pothole ; traffic lights / traffic light / lights
+Something you see at a pool | water, swimmers, lifeguard | lifeguard / lifeguards ; swimmers / people swimming / people ; diving board / diving boards / springboard ; floats / pool noodle / pool noodles / inflatables / rubber ring
+Something people do at the beach | swim, sunbathe, build sandcastles | swim / swimming ; sunbathe / sunbathing / tan / tanning / lie in the sun ; build sandcastles / sandcastles / build a sandcastle / sand castles ; surf / surfing ; read / reading
+Something people do in the park | walk, play, picnic | walk / walking / go for a walk / walk the dog / walking the dog ; picnic / have a picnic / picnics ; run / running / jogging / jog ; play / playing / play football / play games
+Something you do at a sleepover | watch movies, talk, play games | watch movies / watch a movie / movies / movie / watch films / films ; talk / chat / gossip / chatting ; play games / games / board games ; eat snacks / snacks / eat / eat junk food ; stay up late / stay up / not sleep ; pillow fight / pillow fights
+Something you do on a rainy day | watch tv, read, play board games | watch tv / tv / watch television ; read / read a book / reading ; play board games / board games / games / play games ; watch movies / watch a movie / movie / movies ; sleep / nap ; bake / baking / cook ; video games / play video games
+Something you bring to a friend in the hospital | flowers, grapes, card | flowers / flower / bouquet ; grapes / grape / fruit ; card / get well card / get well soon card ; chocolates / chocolate / candy ; balloon / balloons
+Something you do before bed | brush your teeth, read, shower | brush your teeth / brush teeth / teeth / brushing teeth / clean teeth ; read / read a book / reading ; shower / bath / have a bath / take a shower ; pajamas / put on pajamas / pyjamas ; pray / prayers / say prayers
+Something you do when you wake up | brush teeth, shower, stretch | brush teeth / brush your teeth / teeth ; shower / take a shower / have a shower ; stretch / stretching ; check phone / look at phone / phone ; eat breakfast / breakfast / eat ; coffee / drink coffee / make coffee ; get dressed / dress ; yawn / yawning
+Something you take on a picnic | sandwiches, blanket, drinks | sandwiches / sandwich ; blanket / picnic blanket / rug ; drinks / drink / juice / water ; fruit / apples / grapes ; basket / picnic basket / hamper ; snacks / food
+Something you see at the vet | dogs, cats, vet | dogs / dog ; cats / cat ; vet / veterinarian / doctor ; animals / pets
+Something you'd find on a pirate ship | treasure, pirates, flag | treasure / treasure chest / gold ; pirates / pirate / captain ; flag / skull and crossbones / jolly roger / pirate flag ; parrot / parrots ; cannon / cannons ; sails / sail
+Something you find in space | stars, planets, moon | stars / star ; planets / planet ; moon / moons ; astronaut / astronauts ; rocket / spaceship / space ship / space station ; aliens / alien ; meteor / asteroid / comet / asteroids
+Something you'd see under the sea | fish, coral, seaweed | fish / fishes ; coral / coral reef / reef ; seaweed / kelp / sea grass ; shark / sharks ; sand / sea bed / seabed ; shells / shell
+Something you'd find in a castle | king, queen, throne | king / kings ; queen / queens ; throne / thrones ; knight / knights ; tower / towers / turret ; dungeon / dungeons ; dragon / dragons ; moat / drawbridge
+Something you'd find in a haunted house | ghost, cobwebs, spiders | ghost / ghosts / spirit ; cobwebs / cobweb / spiderwebs / spider web / webs ; spiders / spider ; bats / bat ; skeleton / skeletons ; creaky floor / creaky stairs / creaky door
+Something you'd find in a treasure chest | gold, coins, jewels | gold / gold coins / gold bars ; coins / coin / money ; jewels / jewel / gems / gem / jewelry / diamonds / rubies ; map / treasure map
+Something you see at a football match | players, ball, fans | ball / football / soccer ball ; players / player / footballers / team ; fans / crowd / supporters / spectators ; referee / ref / umpire ; goal / goals / goalposts / net
+Something you'd find at a fire station | fire truck, firefighters, hose | fire truck / fire engine / firetruck / fire engines ; hose / hoses / fire hose ; pole / fire pole ; ladder / ladders ; helmets / helmet
+Something you'd see at a museum | dinosaurs, paintings, statues | dinosaurs / dinosaur / dinosaur bones / fossils / skeleton ; paintings / painting / art / pictures / artwork ; statues / statue / sculptures / sculpture ; mummy / mummies ; artifacts / artefacts / history / old things
+Something you'd see at an aquarium | fish, sharks, penguins | fish / fishes ; sharks / shark ; penguins / penguin ; jellyfish / jelly fish ; octopus / octopi ; turtles / turtle / sea turtle ; dolphins / dolphin ; seals / seal / sea lions
+Something you'd see at a bakery window | cakes, bread, cupcakes | cakes / cake ; bread / loaves / loaf ; cupcakes / cupcake ; doughnuts / donuts ; pastries / pastry / croissants
+Something you buy at a gas station | gas, snacks, drinks | gas / petrol / fuel / diesel ; snacks / chips / candy / chocolate ; drinks / drink / water / soda / coffee ; car wash / windscreen wash
+
+# ---- People, jobs and school ----
+A job where you wear a uniform | police officer, nurse, firefighter | nurse / nurses ; soldier / army / military ; pilot / airline pilot ; chef / cook ; doctor / surgeon
+A job that helps people | doctor, nurse, teacher | doctor / doctors / gp ; nurse / nursing ; teacher / teaching
+A job that's done outside | gardener, builder, farmer | builder / construction worker / construction ; farmer / farming ; gardener / landscaper ; lifeguard / life guard
+A job where you work at night | nurse, police officer, security guard | nurse / nurses / night nurse ; security guard / security / night watchman ; baker / bakers ; doctor / doctors
+Something a teacher says a lot | be quiet, sit down, homework | be quiet / quiet / quiet please / silence / shh / settle down ; sit down / sit / take a seat ; homework / do your homework ; listen / listen up / pay attention ; good job / well done / good work
+Name a school subject | math, English, science | math / maths / mathematics ; english / english language / literature / reading ; science / biology / chemistry / physics ; pe / physical education / gym / sport / sports ; art / arts / drawing
+Something you need on the first day of school | backpack, pencils, lunch | backpack / bag / school bag / schoolbag / rucksack ; pencils / pencil / pens / pen / pencil case ; lunch / lunchbox / lunch box ; books / book / notebook / notebooks ; uniform / school uniform ; shoes / new shoes
+Something a doctor uses | stethoscope, thermometer, needle | stethoscope / stethescope / stethoscop ; thermometer / thermometers ; needle / needles / syringe / injection ; bandage / bandages / plasters
+Something a chef uses | knife, pan, spoon | knife / knives / chefs knife ; pan / frying pan / pans / pot / pots / saucepan ; spoon / wooden spoon / spoons ; oven / stove / cooker
+Something a firefighter uses | hose, water, ladder | hose / fire hose / hoses ; ladder / ladders ; axe / ax ; helmet / helmets ; fire truck / fire engine / firetruck
+Something a builder uses | hammer, bricks, drill | hammer / hammers ; bricks / brick ; drill / drills / power drill ; saw / saws ; tape measure / measuring tape ; cement / concrete
+Something a painter uses | brush, paint, canvas | brush / paintbrush / paint brush / brushes ; paint / paints ; canvas / canvases ; palette / pallet ; easel / easels ; roller / paint roller
+Something a gardener uses | spade, rake, hose | spade / shovel / trowel ; rake / rakes ; hose / hosepipe / hose pipe ; watering can / water can ; gloves / gardening gloves ; lawnmower / lawn mower / mower ; shears / secateurs / clippers / pruners
+Something a magician pulls out of a hat | rabbit, flowers, scarf | rabbit / bunny / white rabbit ; flowers / flower / bouquet ; scarf / scarves / handkerchief / hanky ; dove / doves / bird ; cards / card / playing cards ; coin / coins
+Something a superhero wears | cape, mask, boots | cape / capes / cloak ; mask / masks ; boots / boot ; suit / costume / outfit / spandex ; tights / leggings
+Something a pirate has | parrot, eye patch, hook | parrot / parrots ; eye patch / eyepatch / patch ; hook / hook hand ; ship / boat ; sword / cutlass / sword ; treasure / gold ; peg leg / wooden leg ; hat / pirate hat / tricorn
+Something a baby needs | diapers, milk, bottle | diapers / diaper / nappies / nappy ; milk / formula / breast milk ; bottle / bottles / baby bottle ; pacifier / dummy / soother / binky ; sleep / naps / nap ; love / cuddles / hugs
+Something you say when you answer the phone | hello, hi, yes | hello / hallo / hullo / hello there ; hi / hiya / hey ; yes / yeah ; yo
+Something people say when they're surprised | wow, oh my gosh, what | wow / woah / whoa / woow ; oh my gosh / omg / oh my goodness / oh my / goodness / my goodness / oh my days ; what / huh / what?! ; no way / youre kidding / you're kidding / are you serious / seriously
+Something people say when they get hurt | ouch, oops | ouch / ow / owww / oww / oucht / ouchie ; oops / whoops / oopsie
+Something you say to a friend who's sad | it'll be okay, I'm here for you, cheer up | it'll be okay / it'll be ok / it will be okay / it will be ok / it's okay / it's ok / it will be alright / it'll be alright / everything will be okay / everything will be ok / it will be fine / it'll be fine / you'll be okay / you'll be ok ; cheer up / chin up ; I'm here for you / i am here for you / here for you / im here ; what's wrong / what is wrong / what happened / are you okay / are you ok / you okay ; hug / do you want a hug / need a hug / hugs
+Something people do when they're nervous | bite nails, sweat, shake | bite nails / bite their nails / nail biting / biting nails ; sweat / sweating / sweaty / sweaty palms ; shake / shaking / tremble / shaky ; pace / pacing ; fidget / fidgeting ; laugh / giggle
+Something people do when they're bored | sleep, watch tv, play on their phone | play on their phone / phone / scroll / scrolling / on phone / use phone / play games on phone / check phone ; watch tv / tv / television ; sleep / nap / take a nap ; eat / snack / snacking ; sigh / yawn
+Something that makes people laugh | jokes, tickling, comedy | jokes / joke / a joke / funny jokes ; tickling / tickle / tickles ; comedy / comedian / comedians / comedy show ; funny videos / videos / cat videos ; clowns / clown
+Something that makes people cry | onions, sad movies, getting hurt | onions / onion / chopping onions / cutting onions ; sad movies / sad movie / sad films / movies / sad film ; getting hurt / pain / injury / falling over ; break up / heartbreak / breakup ; sad songs / sad song / music
+Something you do on your birthday | eat cake, open presents, party | eat cake / cake / blow out candles / candles ; open presents / presents / gifts / open gifts ; party / have a party / celebrate ; go out / dinner / go out for dinner / eat out
+Something people are afraid of | spiders, heights, the dark | spiders / spider ; heights / height / falling ; the dark / dark / darkness ; snakes / snake ; clowns / clown ; public speaking / speaking in public ; sharks / shark
+A reason to call in sick | flu, cold, fever | flu / the flu / influenza ; cold / a cold / common cold ; fever / temperature / high temperature ; headache / migraine ; stomach ache / tummy ache / upset stomach / stomach bug / sick
+Something you do at the gym | lift weights, run, exercise | lift weights / weights / weight lifting / weightlifting / lifting / lift ; run / running / treadmill / jog ; exercise / workout / work out / train ; yoga ; swim / swimming ; sweat
+Something parents always tell kids | eat your vegetables, be careful, clean your room | eat your vegetables / eat your veggies / eat your greens / finish your dinner / eat your food ; be careful / careful ; clean your room / tidy your room / tidy up ; go to bed / bedtime / time for bed / go to sleep ; do your homework / homework ; say please / say thank you / manners ; i love you / love you
+Something kids want to be when they grow up | doctor, astronaut, firefighter | doctor / doctors ; vet / veterinarian ; astronaut / spaceman ; footballer / football player / soccer player / sports star / athlete ; youtuber / influencer
+Something you'd give a teacher | apple, flowers, card | apple / apples ; flowers / flower / bouquet ; card / thank you card / thank you note ; chocolates / chocolate / candy ; mug / mug / coffee mug
+A reason to be late | traffic, overslept, missed the bus | traffic / traffic jam / stuck in traffic ; overslept / slept in / oversleep / alarm / alarm didn't go off / alarm did not go off ; missed the bus / bus / bus was late / missed the train / train / train delayed ; car broke down / flat tire / flat tyre / car trouble
+Something you learn to do as a kid | walk, read, ride a bike | walk / walking ; talk / talking / speak ; read / reading ; ride a bike / ride a bicycle / riding a bike / bike / cycling ; swim / swimming ; tie shoelaces / tie your shoes / tie shoes / shoelaces ; write / writing
+A famous fairy tale | Cinderella, Snow White, Little Red Riding Hood | cinderella / cindarella / cinderela ; snow white / snow white and the seven dwarfs ; little red riding hood / red riding hood ; goldilocks / goldilocks and the three bears / three bears ; hansel and gretel ; jack and the beanstalk / jack ; sleeping beauty ; rapunzel ; three little pigs / the three little pigs
+A fairy tale character | Cinderella, Snow White, wolf | wolf / big bad wolf / the big bad wolf ; prince charming / prince ; witch / wicked witch / evil witch ; fairy godmother / fairy ; goldilocks ; little red riding hood / red riding hood
+Something a princess has in a fairy tale | crown, castle, dress | crown / tiara ; castle / palace ; dress / gown / ball gown ; prince / prince charming ; glass slipper / slippers / glass slippers ; dragon / dragons
+A famous detective | Sherlock Holmes, Scooby Doo, Poirot | sherlock holmes / sherlock / holmes ; poirot / hercule poirot ; scooby doo / scooby / scooby-doo ; miss marple / marple ; inspector gadget / gadget
+A famous wizard | Harry Potter, Merlin, Gandalf | harry potter / harry / potter ; gandalf / gandalf the grey ; dumbledore / albus dumbledore ; merlin / merlyn ; wizard of oz / oz
+A famous scientist | Einstein, Newton, Marie Curie | einstein / albert einstein / einstien ; newton / isaac newton / sir isaac newton ; marie curie / curie / madame curie ; darwin / charles darwin ; galileo / galileo galilei ; stephen hawking / hawking ; tesla / nikola tesla ; edison / thomas edison
+A famous painter | Picasso, Van Gogh, Leonardo da Vinci | van gogh / vincent van gogh ; leonardo da vinci / da vinci / leonardo ; picasso / pablo picasso ; monet / claude monet ; michelangelo / michaelangelo ; rembrandt
+A famous painting | Mona Lisa, Starry Night, The Scream | mona lisa / the mona lisa / la gioconda ; starry night / the starry night ; the scream / scream ; sunflowers / the sunflowers ; girl with a pearl earring / pearl earring ; the last supper / last supper
+A famous building or landmark | Eiffel Tower, pyramids, Big Ben | eiffel tower / the eiffel tower / eifel tower / eiffel ; pyramids / the pyramids / pyramids of giza / great pyramid ; big ben / clock tower ; statue of liberty / the statue of liberty / lady liberty ; great wall of china / great wall / the great wall ; taj mahal / the taj mahal ; colosseum / coliseum ; leaning tower of pisa / tower of pisa / pisa
+A famous composer | Mozart, Beethoven, Bach | mozart / wolfgang amadeus mozart / amadeus ; beethoven / ludwig van beethoven / bethoven ; bach / js bach / johann sebastian bach ; tchaikovsky / tchaikovski ; chopin / frederic chopin ; vivaldi
+A famous ship | Titanic, Noah's Ark, Black Pearl | titanic / the titanic / rms titanic ; noahs ark / ark / the ark ; black pearl / the black pearl ; mayflower / the mayflower ; santa maria
+A famous monster | Dracula, Frankenstein, Bigfoot | dracula / count dracula / vampire ; frankenstein / frankensteins monster / frankenstein's monster ; bigfoot / big foot / sasquatch / yeti ; loch ness monster / nessie / loch ness ; godzilla / king kong / kong ; cookie monster
+A famous inventor | Edison, Einstein, Leonardo da Vinci | edison / thomas edison ; tesla / nikola tesla ; da vinci / leonardo da vinci / leonardo ; wright brothers / the wright brothers / orville wright ; alexander graham bell / graham bell / bell ; einstein / albert einstein ; benjamin franklin / ben franklin / franklin
+A famous explorer | Columbus, Marco Polo, Neil Armstrong | christopher columbus / columbus ; marco polo ; neil armstrong / armstrong ; captain cook / james cook / cook ; magellan / ferdinand magellan ; dora / dora the explorer
+A famous cartoon mouse | Mickey Mouse, Jerry, Speedy Gonzales | mickey mouse / mickey ; jerry / jerry mouse / tom and jerry ; minnie mouse / minnie ; speedy gonzales / speedy ; stuart little / stuart
+A famous bear from stories | Winnie the Pooh, Paddington, Baloo | winnie the pooh / pooh / pooh bear / winnie ; paddington / paddington bear ; baloo ; yogi bear / yogi ; teddy / teddy bear ; three bears / goldilocks
+A superhero | Superman, Batman, Spider-Man | spider man / spiderman / spider-man / spidey ; superman / super man ; batman / bat man ; wonder woman / wonderwoman ; iron man / ironman ; hulk / the hulk / incredible hulk ; captain america
+A villain from stories | Joker, Darth Vader, the wicked witch | joker / the joker ; darth vader / vader ; wicked witch / the wicked witch / wicked witch of the west / witch ; voldemort / lord voldemort ; big bad wolf / wolf / the big bad wolf ; captain hook / hook ; grinch / the grinch
+Something Santa Claus has | beard, sleigh, reindeer | beard / white beard / big beard ; sleigh / sled / sledge ; reindeer / reindeers / rudolph ; presents / gifts / present / toys ; elves / elf ; red suit / suit / red coat ; hat / red hat ; sack / bag / sack of toys ; belly / big belly / tummy
+A Christmas decoration | tree, tinsel, lights | tree / christmas tree ; lights / fairy lights / christmas lights ; star / star on top / tree topper ; tinsel / garland ; baubles / bauble / ornaments / ornament / christmas balls ; angel / angel on top ; wreath / wreaths
+Something you see at Halloween | pumpkins, costumes, ghosts | pumpkins / pumpkin / jack o lantern / jack-o-lantern / carved pumpkin ; costumes / costume / dress up / fancy dress ; ghosts / ghost ; witches / witch ; candy / sweets / treats / trick or treat / trick or treaters ; skeletons / skeleton ; bats / bat
+Something you see at Easter | eggs, bunny, chocolate | eggs / easter eggs / chocolate eggs / egg / egg hunt ; bunny / easter bunny / rabbit ; chocolate / chocolates ; chicks / chick ; flowers / daffodils / spring flowers
+Something you see at a New Year's party | fireworks, countdown, party hats | fireworks / firework ; countdown / count down / clock ; party hats / hats / party poppers / poppers ; balloons / balloon ; confetti / streamers ; champagne / bubbly / prosecco ; kissing / kiss / midnight kiss
+
+# ---- Things, clothes, sport and fun ----
+Name a musical instrument | guitar, piano, drums | guitar / electric guitar / acoustic guitar ; piano / keyboard / grand piano ; drums / drum / drum kit ; violin / fiddle ; flute / recorder
+An instrument you blow into | trumpet, flute, recorder | trumpet / trumpets ; flute / flutes ; recorder / recorders ; saxophone / sax ; clarinet ; harmonica / mouth organ ; trombone / tuba / horn / french horn
+Name a sport | soccer, basketball, tennis | soccer / football / association football ; basketball / basket ball ; tennis / lawn tennis ; swimming / swim ; baseball / base ball
+A sport played with a ball | soccer, basketball, tennis | soccer / football ; basketball / basket ball ; tennis ; table tennis / ping pong ; golf / mini golf ; volleyball / volley ball / beach volleyball
+A sport you do in water | swimming, surfing, water polo | swimming / swim ; surfing / surf ; water polo / waterpolo ; diving / scuba diving / scuba ; rowing / canoeing / kayaking / kayak / canoe ; sailing / sail
+A winter sport | skiing, ice skating, snowboarding | skiing / ski / downhill skiing / cross country skiing ; ice skating / skating / figure skating ; snowboarding / snowboard ; ice hockey / hockey ; sledding / sledging / tobogganing / sled
+Something you need to play tennis | racket, ball, net | racket / racquet / tennis racket / tennis racquet ; ball / tennis ball / balls ; net / tennis net ; court / tennis court
+Something you wear on your feet | shoes, socks, sneakers | shoes / shoe ; socks / sock ; boots / boot ; sandals / sandal ; slippers / slipper
+Something you wear on your head | hat, cap, helmet | hat / hats / beanie / woolly hat ; cap / baseball cap ; helmet / bike helmet ; crown / tiara ; headband / hairband / hair band
+Something you wear in winter | coat, scarf, gloves | coat / jacket / winter coat / parka / puffer jacket ; scarf / scarves ; gloves / mittens / glove ; hat / beanie / woolly hat ; boots / snow boots
+Something you wear in summer | shorts, sunglasses, t-shirt | shorts / short ; sandals / sandal ; hat / sun hat / cap ; swimsuit / bathing suit / swimming costume / bikini ; dress / sundress
+Something you wear to a wedding | suit, dress, tie | suit / tuxedo / tux ; dress / gown / wedding dress ; tie / bow tie ; hat / fascinator ; heels / high heels / shoes / nice shoes
+Something with a zip | jacket, bag, jeans | jacket / coat / hoodie ; bag / backpack / handbag / purse / suitcase ; jeans / trousers / pants ; pencil case / pencil cases ; boots / boot ; tent / sleeping bag
+Something with pockets | jeans, jacket, shorts | jeans / trousers / pants ; jacket / coat / hoodie ; shorts / short ; apron / aprons ; bag / backpack
+A piece of jewelry | ring, necklace, earrings | ring / rings / wedding ring / engagement ring ; necklace / necklaces / chain / pendant ; earrings / earring ; bracelet / bracelets / bangle ; watch / wristwatch
+Something you need to go swimming | swimsuit, towel, goggles | swimsuit / swimming costume / bathing suit / swimwear / swimmers / trunks / swim trunks / bikini / cossie ; goggles / swim goggles ; towel / towels ; swimming cap / swim cap / cap ; water / pool
+Name a board game | chess, Monopoly, Scrabble | chess / chess set ; checkers / draughts ; monopoly ; scrabble ; snakes and ladders / chutes and ladders ; cluedo / clue ; ludo
+A game kids play outside | tag, hide and seek, hopscotch | tag / tig / it / chasing / chase ; hide and seek / hide n seek / hide & seek ; hopscotch / hop scotch ; skipping / jump rope / skipping rope ; football / soccer / kick the ball
+Something you do at a carnival or fair | rides, games, eat cotton candy | rides / go on rides / ride / ferris wheel / roller coaster / rollercoaster ; games / play games / carnival games / win a prize / prizes ; cotton candy / candy floss / eat cotton candy / eat candy floss ; eat / food / eat junk food
+A fun ride at a theme park | roller coaster, Ferris wheel, bumper cars | roller coaster / rollercoaster / coaster / roller coasters ; ferris wheel / big wheel / observation wheel ; bumper cars / dodgems / bumper car / dodgem ; carousel / merry go round / merry-go-round ; log flume / water ride / water slide ; teacups / teacup ride / tea cups
+Something you'd find in a toy box | ball, teddy bear, doll | teddy bear / teddy / stuffed animal / soft toy / plush / plushie / cuddly toy ; doll / dolls / barbie ; ball / balls / bouncy ball ; blocks / building blocks / lego / legos / bricks ; cars / toy car / toy cars
+A toy that kids love | teddy bear, doll, blocks | blocks / building blocks / lego / legos / bricks ; doll / dolls / barbie / barbie doll ; teddy bear / teddy / stuffed animal / soft toy / plush / plushie ; ball / balls ; toy car / cars / car
+Something you do with a ball | throw, kick, catch | throw / throwing / throw it ; kick / kicking / kick it ; catch / catching ; bounce / bouncing / dribble ; play / play catch / play football
+A card game | Snap, Go Fish, poker | snap ; go fish ; poker / texas holdem / texas hold em ; solitaire / patience / klondike ; uno ; rummy / gin rummy ; old maid ; war / beggar my neighbour
+Something you do on a computer | email, browse the internet, games | email / send emails / emails / check email / check emails ; browse the internet / internet / surf the web / browse / google / search / surf the internet ; games / play games / gaming / video games ; work / working ; type / typing ; watch videos / youtube / watch youtube / videos
+Something you do on a phone | call, text, play games | call / calls / make calls / phone calls / talk / call people ; text / texting / message / messaging / send texts ; play games / games ; social media / instagram / scroll / scrolling ; take photos / photos / pictures / take pictures / selfies
+A kind of puzzle | jigsaw, crossword, sudoku | jigsaw / jigsaw puzzle / jig saw ; crossword / crossword puzzle / crosswords ; sudoku / soduku / suduko ; rubiks cube / rubik cube / rubix cube / cube ; word search / wordsearch | puzzle
+Something you collect | stamps, coins, cards | stamps / stamp ; coins / coin ; cards / trading cards / football cards / baseball cards / pokemon cards ; shells / seashells / sea shells ; rocks / stones / pebbles ; stickers / sticker
+A dance | waltz, salsa, tango | waltz / waltzing ; salsa ; tango ; ballet / ballet dancing ; hip hop / hiphop ; disco ; macarena / the macarena ; cha cha / cha cha cha
+Something you see at a concert | singer, band, lights | singer / singers / artist / performer ; band / bands / musicians ; lights / light show / lasers ; crowd / fans / people / audience ; stage / the stage ; guitar / guitars / drums
+A kind of music | pop, rock, classical | pop / pop music ; rock / rock and roll / rock n roll / rock music ; classical / classical music / orchestral ; jazz / jazz music ; rap / hip hop / hiphop / rap music ; country / country music | music
+Something a band needs | drums, guitar, singer | drums / drummer / drum kit ; guitar / guitarist / guitars / electric guitar ; singer / vocalist / lead singer / vocals ; bass / bass guitar / bassist ; microphone / mic / mike
+Something you need to bake a cake | flour, eggs, sugar | flour / plain flour / self raising flour ; eggs / egg ; sugar / caster sugar ; butter / margarine ; oven / cake tin / tin / baking tin ; milk
+Something you do at the hairdresser | haircut, wash, chat | haircut / hair cut / cut / cut hair / get a haircut / trim ; wash / hair wash / wash hair / shampoo ; chat / talk / gossip ; dye / color / colour / hair dye / highlights ; blow dry / dry / blow-dry
+Something you need to go fishing | rod, bait, hook | rod / fishing rod / pole / fishing pole ; bait / worms / worm ; hook / hooks / fishing hook ; boat / boats ; line / fishing line ; patience / time
+A way to travel | car, plane, train | car / driving / drive ; plane / flying / fly / airplane ; train / trains / rail ; bus / coach ; walk / walking / on foot / feet ; boat / ship / ferry ; bicycle / cycling / cycle
+A vehicle with two wheels | bicycle, motorcycle, scooter | bicycle / bike / cycle / push bike ; motorcycle / motorbike / motor bike ; scooter / kick scooter / vespa / moped ; segway
+A vehicle that goes on water | boat, ship, canoe | boat / boats / speedboat / rowboat ; ship / ships / cruise ship ; canoe / kayak ; jet ski / jetski ; yacht / sailboat / sailing boat
+Something that flies | plane, bird, kite | plane / airplane / aeroplane / jet ; bird / birds ; kite / kites ; helicopter / chopper ; rocket / spaceship ; butterfly / bee / fly / insects
+Something with wheels | car, bike, bus | car / cars ; bike / bicycle ; bus / buses ; skateboard / skate board ; train / trains ; wheelchair / wheel chair ; suitcase ; pram / stroller / pushchair / buggy ; shopping cart / trolley
+Something that has wings | bird, plane, butterfly | bird / birds ; plane / airplane / jet ; butterfly / butterflies / moth ; bee / insects / fly ; angel / angels ; dragon / dragons ; fairy / fairies
+Something with a lot of legs | spider, centipede, octopus | spider / spiders / tarantula ; centipede / millipede / centipedes / millipedes ; octopus / octopi ; table / chair ; caterpillar
+Something that has a tail | dog, cat, monkey | dog / dogs / puppy ; cat / cats / kitten ; monkey / monkeys ; kite / kites ; comet / comets ; mouse / rat
+Something that has teeth | shark, comb, saw | shark / sharks ; comb / combs ; saw / saws ; zipper / zip ; crocodile / alligator / croc ; people / humans / person / mouth ; dog / dogs
+Something that goes up and down | elevator, yo-yo, seesaw | elevator / lift ; yoyo / yo yo / yo-yo ; seesaw / see saw / teeter totter ; escalator / escalators ; roller coaster / rollercoaster ; ball / bouncing ball ; kite ; balloon
+Something that spins | wheel, top, washing machine | wheel / wheels / car wheel / ferris wheel ; top / spinning top / fidget spinner / spinner ; earth / the earth / world / planet / planets ; fan / ceiling fan / fans ; washing machine / washer / dryer ; merry go round / carousel
+Something that goes pop | balloon, popcorn, bubble | balloon / balloons ; popcorn / pop corn / popping corn ; bubble / bubbles / bubble gum / bubblegum ; cork / champagne / champagne cork ; party popper / party poppers / cracker ; weasel / pop goes the weasel
+Something that melts | ice, ice cream, chocolate | ice / ice cube / ice cubes / icicle ; ice cream ; chocolate / choc ; snow / snowman ; butter ; candle / wax / candles ; cheese
+Something that bounces | ball, trampoline, kangaroo | ball / balls / bouncy ball / basketball / tennis ball / rubber ball ; trampoline / trampolines / bouncy castle ; kangaroo / kangaroos ; spring / slinky ; rabbit / bunny
+Something that floats | boat, duck, balloon | boat / boats / ship ; duck / rubber duck / rubber ducky ; balloon / balloons / helium balloon ; wood / log / stick ; ice / iceberg ; bubble / bubbles ; leaf / leaves ; cork / corks
+Something that's sticky in summer | ice cream, popsicle, sunscreen | ice cream / melted ice cream ; popsicle / ice lolly / lolly ; sunscreen / sun cream / suntan lotion / sunblock ; sweat / sweaty skin / skin / hands ; tar / road
+Something that's full of holes | cheese, sponge, net | cheese / swiss cheese ; sponge / sponges ; net / nets / fishing net ; colander / sieve / strainer ; socks / old socks ; golf course / golf ; bread / crumpet / crumpets
+Something that's slippery | ice, soap, banana peel | ice / icy road / ice rink ; soap / bar of soap / wet soap ; banana peel / banana skin / banana ; fish / eel / eels ; floor / wet floor ; oil / butter
+Something that comes in pairs | shoes, socks, gloves | shoes / shoe ; socks / sock ; gloves / glove / mittens ; earrings / earring ; twins ; eyes / ears / hands / legs ; chopsticks
+Something that comes in a box | cereal, shoes, pizza | cereal / cereals ; shoes / trainers ; chocolates / chocolate / candy ; tissues / tissue ; toys / toy / presents / gifts ; crayons / crayon
+Something you open | door, window, present | door / doors ; window / windows ; present / presents / gift / gifts ; box / boxes ; book / books ; jar / bottle / can ; mouth / eyes
+Something you light | candle, fire, match | candle / candles ; fire / bonfire / campfire / fireplace ; match / matches ; firework / fireworks ; lamp / light ; barbecue / bbq / grill / stove
+Something people put in their pockets | phone, keys, wallet | phone / mobile ; keys / key / car keys ; wallet / purse ; money / cash / coins / change ; hands / hand ; tissue / tissues / hanky / handkerchief
+Something you'd find in a backpack | books, water bottle, lunch | books / book / textbooks / notebook ; water bottle / water / bottle / drink ; lunch / lunchbox / snacks / food ; pens / pencils / pencil case ; laptop / computer ; phone / phone charger
+Something you can never have too many of | friends, shoes, books | friends / friend ; shoes / shoe ; books / book ; socks / sock ; money / cash ; hugs / love ; plants / houseplants
+Something you can fold | paper, clothes, map | paper / sheet of paper / origami ; clothes / laundry / towels / shirts / t-shirts ; map / maps ; chair / deck chair ; napkin / napkins ; arms / your arms
+Something you sharpen | pencil, knife, axe | pencil / pencils / colored pencils / crayon ; knife / knives ; axe / ax ; scissors / blade / sword ; skills / mind / brain
+Something people paint | walls, pictures, nails | walls / wall / house / room / bedroom ; pictures / picture / canvas / painting / portraits / art ; nails / fingernails / nail / toenails ; fence / fences ; face / faces / face paint
+Something that rings | phone, bell, doorbell | phone / mobile ; bell / bells / church bell / school bell ; doorbell / door bell ; alarm / alarm clock / clock ; ears / your ears
+Something you blow | bubbles, nose, candles | bubbles / bubble / bubble gum ; nose / your nose ; candles / candle / birthday candles ; balloon / balloons ; kiss / kisses ; whistle / whistles / trumpet
+Something you hold when it rains | umbrella, hands, hood | umbrella / umbrellas / brolly ; hand / hands ; hood / hat ; coat / jacket ; newspaper ; bag
+Something you climb | tree, ladder, mountain | tree / trees ; ladder / ladders ; mountain / mountains / hill / hills ; stairs / steps / staircase ; wall / walls / climbing wall / rock wall / rocks
+Something you can fill with water | bottle, glass, bath | bottle / water bottle / bottles ; glass / cup / mug ; bath / bathtub / tub ; balloon / water balloon / water balloons ; pool / swimming pool / paddling pool ; bucket / buckets ; sink ; kettle
+Something you throw away | trash, wrappers, food | garbage / trash / rubbish / waste ; wrappers / wrapper / candy wrappers ; paper / tissues / tissue ; food / leftovers / scraps ; bottles / plastic / cans
+Something you need to wrap a present | paper, tape, scissors | paper / wrapping paper / gift wrap ; tape / sticky tape / scotch tape / sellotape ; scissors / scissor ; ribbon / bow / ribbons / bows ; card / tag / gift tag
+Something people do on a long car ride | sleep, sing, play games | sleep / nap / snooze ; sing / singing / sing songs / sing along ; play games / games / i spy / eye spy ; music / listen to music / radio ; read / read a book ; eat snacks / snacks / eat ; look out the window / look outside / stare out the window ; argue / fight / are we there yet
+Something people do in the shower | sing, wash hair, think | sing / singing ; wash / wash themselves / clean / get clean / wash body ; wash hair / shampoo / wash your hair ; think / thinking ; shave / shaving
+Something you can play | games, music, piano | games / game / video games / board games ; music / songs / song ; piano / guitar / instrument / drums ; football / soccer / sport / sports / tennis ; cards / card games
+Something with strings | guitar, violin, puppet | guitar / guitars ; violin / fiddle / cello / harp ; puppet / puppets / marionette ; kite / kites ; shoes / laces ; yo yo / yoyo / yo-yo ; balloon / balloons ; tennis racket / racket / racquet
+
+# ---- Nature and the world ----
+Something you see at night | moon, stars, owls | moon / the moon / full moon ; stars / star ; owls / owl ; bats / bat ; street lights / lights / city lights ; darkness / dark
+Name a planet | Mars, Earth, Jupiter | earth / the earth / planet earth ; mars / the red planet ; jupiter / juptier ; saturn / saturne ; venus ; mercury ; neptune ; uranus ; pluto
+Name a flower | rose, daisy, sunflower | rose / roses / red rose ; daisy / daisies ; sunflower / sun flower / sunflowers ; tulip / tulips ; lily / lilies ; daffodil / daffodils ; dandelion / dandelions ; orchid / orchids
+Name a tree | oak, pine, palm | oak / oak tree / oaks ; pine / pine tree / fir / fir tree / spruce / christmas tree / evergreen ; palm / palm tree ; apple / apple tree ; willow / weeping willow ; birch / silver birch ; maple / maple tree | tree
+Name a color of the rainbow | red, blue, green | red / scarlet ; blue / light blue / dark blue ; green ; yellow ; orange ; purple / violet ; indigo
+Something you see in the sky | clouds, sun, birds | clouds / cloud ; sun / the sun / sunshine ; birds / bird ; planes / plane / airplane ; moon / the moon ; stars / star ; rainbow / rainbows
+Name a type of weather | rain, sun, snow | rain / rainy / raining ; sun / sunny / sunshine ; snow / snowy / snowing ; wind / windy ; cloud / cloudy / overcast ; storm / stormy / thunderstorm / thunder / lightning ; fog / foggy / mist / misty ; hail / hailstorm
+Something that falls from the sky | rain, snow, hail | rain / raindrops / rain drops ; snow / snowflakes / snowflake ; hail / hailstones / hail stones ; meteor / meteorite / shooting star / asteroid ; leaves / leaf ; bird poop / bird droppings
+A season | summer, winter, spring | autumn / fall
+Something you see in autumn | leaves, pumpkins, rain | leaves / leaf / falling leaves / autumn leaves / fallen leaves / red leaves / orange leaves ; pumpkins / pumpkin ; rain / rainy days ; conkers / acorns / acorn / chestnuts / nuts ; squirrels / squirrel
+Something you see in spring | flowers, lambs, blossom | flowers / flower / tulips / daffodils ; blossom / blossoms / cherry blossom / cherry blossoms ; lambs / lamb / baby animals ; birds / bird / baby birds / chicks ; rain / showers / rain showers ; bees / bee / butterflies / butterfly
+Something you find in a forest | trees, animals, mushrooms | trees / tree ; animals / wildlife ; mushrooms / mushroom / fungi / toadstools ; leaves / leaf ; bears / bear ; deer / deers ; birds / bird ; squirrels / squirrel
+Something you find on a mountain | snow, rocks, goats | snow / snowy peak / ice ; rocks / rock / stones / boulders ; goats / goat / mountain goats ; trees / tree / pine trees ; climbers / hikers / people ; cabin / huts / lodge
+Something you find in a desert | sand, cactus, camels | sand / sand dunes / dunes ; cactus / cacti / cactuses ; camels / camel ; snakes / snake / rattlesnake ; scorpions / scorpion ; oasis / water
+Something at the bottom of the ocean | sand, shipwrecks, fish | sand / seabed / sea floor ; shipwrecks / shipwreck / wreck / sunken ship / ship / ships ; fish ; treasure / gold / treasure chest ; coral / reef ; rocks / stones ; crabs / crab / starfish
+Something you find in a pond | fish, frogs, ducks | fish / goldfish / koi ; frogs / frog / tadpoles / tadpole / frogspawn ; ducks / duck ; lily pads / lily pad / water lily / water lilies ; reeds / weeds / pond weed / algae
+Something you can see from space | Great Wall of China, Earth, city lights | great wall of china / great wall / the great wall ; earth / the earth / planet earth ; city lights / lights / cities / city ; oceans / ocean / sea ; moon / the moon ; stars / sun ; clouds / weather / storms / hurricanes
+Something that grows | plants, trees, hair | plants / plant ; trees / tree ; hair / your hair ; children / kids / babies / people ; flowers / flower ; grass / weeds ; nails / fingernails
+Something with roots | tree, plant, flower | tree / trees ; plant / plants ; flower / flowers ; tooth / teeth ; hair ; carrot / carrots / vegetables / vegetable ; family / family tree
+A natural disaster | earthquake, tornado, flood | earthquake / earthquakes / quake ; tornado / tornadoes / twister ; flood / floods / flooding ; hurricane / cyclone / typhoon ; volcano / volcanic eruption / eruption ; tsunami / tidal wave ; wildfire / bushfire / forest fire / fire
+Something you find on a riverbank | rocks, reeds, ducks | rocks / rock / pebbles / stones ; reeds / reed / bulrushes ; ducks / duck ; mud / dirt ; trees / tree / willow ; fishermen / fisherman / people fishing ; frogs / frog
+A shape | circle, square, triangle | circle / circles / round ; square / squares ; triangle / triangles ; rectangle / oblong ; star / stars ; heart / hearts ; oval / ellipse ; diamond / rhombus ; hexagon / pentagon / octagon
+A number people think is lucky | 7, 3, 8 | 7 / seven ; 3 / three ; 8 / eight ; 13 / thirteen ; 9 / nine ; 21 / twenty one / twenty-one
+Pick a number from 1 to 10 | 7, 3, 5 | 7 / seven ; 3 / three ; 5 / five ; 1 / one ; 2 / two ; 4 / four ; 6 / six ; 8 / eight ; 9 / nine ; 10 / ten
+A day of the week people love | Friday, Saturday, Sunday | friday / fri / fridays ; saturday / sat / saturdays ; sunday / sun / sundays
+A month people like | December, July, June | december / dec ; july / jul ; june ; may ; october / oct ; august / aug
+Something that's in a rainbow | colors, red, light | colors / colours / all the colors / every color ; red ; light / sunlight / water / rain ; pot of gold / gold / leprechaun ; unicorn / unicorns
+Something that's very loud | thunder, fireworks, siren | thunder / thunderstorm / storm ; fireworks / firework ; siren / sirens / ambulance / fire alarm / alarm ; baby / babies / crying baby ; concert / music / rock concert ; plane / jet / jet engine ; lion / roar
+Something that's very quiet | mouse, library, whisper | mouse / mice ; library / libraries ; whisper / whispering ; night / nighttime / middle of the night ; snow / snowfall ; cat / cats / kitten ; sleeping baby / baby
+Something that's very old | dinosaurs, pyramids, grandparents | dinosaurs / dinosaur / fossils / fossil ; pyramids / the pyramids ; grandparents / grandma / grandpa / old people ; earth / the earth / the world / the universe ; trees / tree / ancient trees ; rocks / rock / mountains ; castle / castles / ruins
+Something that's very expensive | house, car, diamond | house / houses / home ; car / cars / sports car / ferrari ; diamond / diamonds / ring / diamond ring ; gold / gold bars ; jewelry / jewels ; yacht / private jet / plane / boat
+Something that's free | air, hugs, love | air / fresh air / oxygen ; hugs / hug ; love ; water / tap water ; smiles / a smile / smile ; advice ; sunshine / the sun / sunlight
+Something you can't see | air, wind, ghost | air / oxygen ; wind / breeze ; ghost / ghosts ; germs / bacteria / virus / viruses ; love / feelings / emotions ; time / future / tomorrow
+Something that's fast | cheetah, car, rocket | cheetah / cheetahs ; car / race car / racing car / sports car / formula 1 / f1 car ; rocket / rockets / spaceship ; plane / jet / airplane / jet plane ; light / speed of light ; train / bullet train
+Something that's slow | snail, turtle, sloth | snail / snails / slug ; turtle / turtles / tortoise / tortoises ; sloth / sloths ; traffic / traffic jam ; internet / wifi / slow internet
+Something that's smelly | socks, feet, garbage | socks / sock / old socks / smelly socks ; feet / foot / smelly feet ; garbage / trash / rubbish / bin / trash can ; skunk / skunks ; fart / farts ; cheese / blue cheese / stinky cheese ; fish / rotten fish
+Something that smells nice | flowers, perfume, cookies baking | flowers / flower / roses / rose ; perfume / cologne / scent ; cookies baking / baking / cookies / cake / fresh cookies ; bread / fresh bread / baking bread ; candles / candle / scented candles ; coffee / fresh coffee ; cut grass / fresh cut grass / grass ; rain / petrichor
+Something you hear at night | owls, crickets, wind | owls / owl / hooting ; crickets / cricket / insects / bugs ; wind / the wind / breeze ; snoring / snore / snores ; dogs barking / dog barking / dogs / barking ; cars / traffic / sirens
+
+# ---- Fill in the blank ----
+Rise and ___ | shine | shine / shining
+Thunder and ___ | lightning | lightning / lightening / lighting
+Ladies and ___ | gentlemen | gentlemen / gentleman / gents
+Rock and ___ | roll, stone | roll / rock n roll ; stone / stones ; paper / paper scissors
+Hide and ___ | seek | seek / go seek
+Pots and ___ | pans | pans / pan
+Bow and ___ | arrow | arrow / arrows
+Cat and ___ | mouse, dog | mouse / mice ; dog / dogs
+Romeo and ___ | Juliet | juliet / juliette / julet
+Hugs and ___ | kisses | kisses / kiss / xoxo
+Lock and ___ | key | key / keys ; load
+Knife and ___ | fork | fork / forks
+Shoes and ___ | socks | socks / sock ; laces / shoelaces
+Socks and ___ | shoes, sandals | shoes / shoe ; sandals / sandal
+Sun and ___ | moon, sand, rain | moon / the moon ; rain / showers ; sand ; sea ; stars / star ; fun
+Night and ___ | day | day / days
+Up and ___ | down | down ; away ; up ; running / up and running
+Black and ___ | white, blue | white ; blue / bruised
+Left and ___ | right | right
+Sweet and ___ | sour, salty, sticky | sour ; salty / savory / savoury ; sticky ; spicy / hot
+Bigger and ___ | better | better ; bigger ; stronger
+Pros and ___ | cons | cons / con
+Trial and ___ | error | error / errors
+Safe and ___ | sound | sound
+Odds and ___ | ends | ends ; evens
+Hot and ___ | cold, spicy | cold ; spicy ; sour ; bothered
+Pen and ___ | paper, pencil | paper ; pencil / pencils ; ink
+Head and ___ | shoulders | shoulders / shoulder ; toes ; heart ; tail
+Tooth___ | brush, paste | brush / toothbrush ; paste / toothpaste ; fairy / tooth fairy ; pick / toothpick / toothpicks ; ache / toothache
+Snow___ | man, ball, flake | man / snowman ; ball / snowball / snowballs ; flake / snowflake / snowflakes ; board / snowboard ; storm / snowstorm
+Sun___ | flower, shine, glasses | flower / sunflower / sunflowers ; shine / sunshine ; glasses / sunglasses ; burn / sunburn ; set / sunset ; rise / sunrise ; screen / sunscreen ; day / sunday
+Rain___ | bow, coat, drop | bow / rainbow ; coat / raincoat ; drop / raindrop / raindrops ; forest / rainforest ; storm / rainstorm ; boots / rainboots
+Butter___ | fly, milk, cup | fly / butterfly / butterflies ; milk / buttermilk ; cup / buttercup / buttercups ; scotch / butterscotch ; nut / butternut / butternut squash ; fingers / butterfingers
+Fire___ | works, man, place | works / fireworks / firework ; man / fireman / fire fighter / firefighter ; place / fireplace ; fly / firefly / fireflies ; truck / fire truck / engine / fire engine ; ball / fireball
+Pop___ | corn | corn / popcorn ; star / pop star ; music / pop music ; sicle / popsicle ; up / popup / pop up
+Cup___ | cake | cake / cupcake / cupcakes ; board / cupboard / cupboards
+Foot___ | ball, print, path | ball / football ; print / footprint / footprints ; path / footpath ; step / footstep / footsteps ; note / footnote
+Water___ | fall, melon, slide | fall / waterfall ; melon / watermelon ; slide / waterslide / water slide ; bottle / water bottle ; park / water park ; proof / waterproof
+Birth___ | day | day / birthday ; mark / birthmark ; place / birthplace
+Book___ | shelf, worm, case | shelf / bookshelf / bookshelves ; worm / bookworm ; case / bookcase ; mark / bookmark ; shop / bookshop / bookstore / store ; end / bookend / bookends
+Moon___ | light, walk | light / moonlight ; walk / moonwalk ; beam / moonbeam ; shine / moonshine
+Star___ | fish, light | fish / starfish ; light / starlight ; dust / stardust ; struck / starstruck ; ship / starship
+Honey___ | moon, bee, comb | moon / honeymoon ; bee / honeybee / honey bee ; comb / honeycomb ; dew / honeydew / honeydew melon ; suckle / honeysuckle
+Home___ | work, made, sick | work / homework ; made / homemade / home made ; sick / homesick ; town / hometown / home town ; run / home run
+Rocking ___ | chair, horse | chair / rocking chair ; horse / rocking horse
+Teddy ___ | bear | bear / bears / teddy bear
+Bubble ___ | gum, bath, wrap | gum / bubblegum / bubble gum ; bath / bubble bath ; wrap / bubble wrap ; tea / bubble tea / boba
+Piggy ___ | bank, back | bank / piggy bank / piggybank ; back / piggyback / piggy back
+Hot ___ | dog, chocolate, air balloon | dog / hot dog / hotdog / hot dogs ; chocolate / hot chocolate / cocoa ; air balloon / hot air balloon / balloon ; sauce / hot sauce ; tub / hot tub ; water bottle / hot water bottle
+Ice ___ | cream, cube, skating | cream / ice cream ; cube / ice cube / ice cubes ; skating / ice skating / skate / skates ; berg / iceberg ; age / ice age ; hockey / ice hockey ; rink / ice rink
+Jelly ___ | fish, beans | fish / jellyfish / jelly fish ; beans / jelly beans / jellybeans / bean ; babies / jelly babies ; roll / jelly roll ; donut / jelly donut / doughnut
+Apple ___ | pie, juice, tree | pie / apple pie ; juice / apple juice ; tree / apple tree ; sauce / applesauce / apple sauce ; crumble / apple crumble ; cider
+Chocolate ___ | cake, chip, milk | cake / chocolate cake ; chip / chips / chocolate chip ; milk / chocolate milk ; bar / bars / chocolate bar ; brownie / brownies ; sauce / chocolate sauce ; spread ; mousse ; pudding
+Birthday ___ | cake, party, present | cake / birthday cake ; party / birthday party ; present / presents / gift / gifts / birthday present ; card / cards / birthday card ; candles / candle ; boy ; girl ; song
+Christmas ___ | tree, present, day | tree / christmas tree ; present / presents / gift / gifts ; day / christmas day ; eve / christmas eve ; lights / light ; dinner ; pudding ; carol / carols ; cracker / crackers
+Summer ___ | holiday, camp, time | holiday / holidays / vacation / summer vacation / summer holidays / break ; camp / summer camp ; time / summertime ; day / days ; job / jobs ; love / romance ; sun ; heat
+Rubber ___ | duck, band, ball | duck / ducky / rubber duck / rubber ducky ; band / bands / rubber band ; ball / bouncy ball ; boots ; gloves / glove ; stamp ; tree ; chicken
+Fairy ___ | tale, godmother, lights | tale / tales / fairy tale / fairytale ; godmother / fairy godmother ; lights / fairy lights ; dust / fairy dust ; wings / wing ; cake / cakes / fairy cakes
+Treasure ___ | chest, map, hunt | chest / treasure chest / box ; map / treasure map ; hunt / treasure hunt ; island / treasure island
+Washing ___ | machine, up, line | machine / washing machine / washer ; up / washing up / dishes ; line / washing line / clothesline ; powder / washing powder / detergent ; basket
+Sleeping ___ | bag, beauty | bag / sleeping bag ; beauty / sleeping beauty ; pill / pills ; baby / babies ; dog ; cat
+Shopping ___ | cart, list, mall | cart / trolley / shopping cart / shopping trolley / basket ; list / shopping list ; mall / center / centre / shopping centre / shopping mall ; bag / bags / shopping bag ; spree ; trip
+Picture ___ | frame, book, perfect | frame / picture frame / frames ; book / picture book / picture books ; perfect / picture perfect
+Swimming ___ | pool, costume, lessons | pool / swimming pool / pools ; costume / swimsuit / swimming costume / trunks ; lessons / lesson / swimming lessons ; cap / swimming cap ; goggles
+Traffic ___ | light, jam, cone | light / lights / traffic lights ; jam / traffic jam / jams ; cone / cones / traffic cone ; warden
+Brush your ___ | teeth, hair | teeth / tooth ; hair
+Wash your ___ | hands, face, hair | hands / hand ; face ; hair ; feet
+Over the ___ | rainbow, moon, top | rainbow / the rainbow ; moon / the moon ; top / the top ; hill / hills ; river ; bridge ; fence ; wall
+Once upon a ___ | time | time / times
+Happy ___ | birthday, new year, holidays | birthday / birthdays / happy birthday ; new year / new years / happy new year ; holidays / holiday ; christmas ; days / day ; hour / happy hour ; feet ; face
+As busy as a ___ | bee | bee / bees / beaver
+As cold as ___ | ice, snow | ice / an ice cube / ice cube / ice box / ice cold ; snow ; stone / a stone ; the arctic / the north pole / antarctica / the south pole
+As happy as a ___ | clam, lark, pig in mud | clam / clams ; lark / larks ; pig in mud / pig / pig in muck ; dog with two tails / dog ; kid / child ; king
+As quiet as a ___ | mouse | mouse / mice / church mouse ; lamb ; ghost ; whisper
+As cool as a ___ | cucumber | cucumber / cucumbers / cucumbr
+Time ___ | flies, machine, out | flies / time flies ; machine / time machine ; out / time out / timeout ; travel / time travel ; zone ; table ; bomb ; capsule
+Sticks and ___ | stones | stones / stone ; bones / bone
+Apples and ___ | oranges, pears, bananas | oranges / orange ; pears / pear ; bananas / banana ; custard ; caramel ; peanut butter
+Ready, set, ___ | go | go / goo
+Ding dong ___ | bell, the witch is dead | bell / bells ; the witch is dead / witch ; merrily / merrily on high
+Rain, rain, go ___ | away | away / way
+Twinkle, twinkle, little ___ | star | star / stars
+Row, row, row your ___ | boat | boat / boats
+The early bird catches the ___ | worm | worm / worms
+An apple a day keeps the ___ away | doctor | doctor / doctors ; dentist
+Don't cry over spilled ___ | milk | milk / spilt milk / spilled milk
+Every cloud has a ___ | silver lining | silver lining / lining / silver
+Actions speak louder than ___ | words | words / word
+It's raining cats and ___ | dogs | dogs / dog
+Better late than ___ | never | never
+Practice makes ___ | perfect | perfect / perfection ; progress
+Home sweet ___ | home | home ; house
+When pigs ___ | fly | fly / flying / can fly
+Easy as ___ | pie, ABC, one two three | pie / apple pie ; abc / a b c / abcs ; 123 / one two three / 1 2 3
+Piece of ___ | cake | cake ; pie
+Hit the ___ | road, sack, nail on the head | road / the road ; sack / hay / the hay ; nail on the head / nail ; jackpot ; gym ; books ; ball
+Break a ___ | leg | leg / legs ; bone ; sweat ; record ; rule
+Let the cat out of the ___ | bag | bag / bags ; box
+Under the ___ | sea, weather, bed | sea / ocean ; weather ; bed ; bridge ; table ; stars ; sun
+Cross your ___ | fingers | fingers / finger ; heart ; legs ; arms
+On cloud ___ | nine | nine / 9
+In the blink of an ___ | eye | eye / eyes
+Lights, camera, ___ | action | action / actions
+Hip hip ___ | hooray | hooray / hurray / hurrah / horray / hip hip hooray / huzzah
+Abra___ | cadabra | cadabra / abracadabra / kadabra
+Hocus ___ | pocus | pocus / hocus pocus
+Knock knock, who's ___ | there | there / their
+Ring around the ___ | rosie | rosie / rosy / rosey / roses
+Humpty Dumpty sat on a ___ | wall | wall / walls ; fence
+Jack and Jill went up the ___ | hill | hill / hills ; mountain
+Old MacDonald had a ___ | farm | farm / farms ; cow ; pig ; duck
+Mary had a little ___ | lamb | lamb / lambs ; sheep
+The cow jumped over the ___ | moon | moon / the moon
+Three blind ___ | mice | mice / mouse
+Wheels on the bus go round and ___ | round | round / around
+Head, shoulders, knees and ___ | toes | toes / toe ; feet
+If you're happy and you know it, clap your ___ | hands | hands / hand
+Baa baa black ___ | sheep | sheep ; lamb
+I'm a little ___ | teapot | teapot / tea pot ; kettle ; star ; piggy ; monkey ; donkey
+Hickory dickory ___ | dock | dock / doc
+Five little ___ jumping on the bed | monkeys | monkeys / monkey ; ducks ; kids
+Somewhere over the ___ | rainbow | rainbow / rainbows
+Happy birthday to ___ | you | you / u / ya
+For he's a jolly good ___ | fellow | fellow / fella / fellow / guy
+Jingle ___ | bells | bells / bell / all the way
+Frosty the ___ | snowman | snowman / snow man
+Rudolph the red-nosed ___ | reindeer | reindeer / reindeers
+Trick or ___ | treat | treat / treats
+Merry ___ | Christmas | christmas / xmas / x mas ; go round / go-round / merry go round
+Pop goes the ___ | weasel | weasel / weasle / weasels
+London Bridge is falling ___ | down | down / dawn
+It's a small ___ | world | world
+Bon ___ | appetit, voyage | appetit / appetite ; voyage / voyages ; jovi / bon jovi ; fire / bonfire
+Hakuna ___ | matata | matata / mattata / matatta / mata
+Peek-a-___ | boo | boo / bo / booo
+See you later, ___ | alligator | alligator / aligator / alligater ; crocodile
+Cock-a-doodle-___ | doo | doo / do / dooo
