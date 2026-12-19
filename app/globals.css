@@ -791,6 +791,7 @@ dialog.sheet::backdrop { background: rgb(10 10 10 / 0.4); animation: fade-in 0.2
   .ladder-mini { gap: 3px; }
   .ladder-mini-step { gap: 3px; }
   .ladder-mini-word { font-size: 0.76rem; padding: 0 4px; }
+}
 
 /* ---- fakedef mode ---- */
 .fakedef-word { margin: 4px 0 22px; }
