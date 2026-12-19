@@ -1,11 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { Anybody, Instrument_Sans } from "next/font/google";
 import "./globals.css";
-import { Backdrop } from "@/components/Backdrop";
 
-const display = Fraunces({ subsets: ["latin"], variable: "--font-display", axes: ["opsz"] });
-const sans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
+// Anybody (set at 75% width) for titles and words in play; Instrument Sans for the rest. Both are OFL.
+const display = Anybody({ subsets: ["latin"], variable: "--font-display", axes: ["wdth"] });
+const sans = Instrument_Sans({ subsets: ["latin"], variable: "--font-sans", axes: ["wdth"] });
 
 export const metadata: Metadata = {
   title: "Mashle",
@@ -17,23 +16,21 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f5f2eb" },
-    { media: "(prefers-color-scheme: dark)", color: "#151412" },
+    { media: "(prefers-color-scheme: light)", color: "#f2f1ed" },
+    { media: "(prefers-color-scheme: dark)", color: "#121314" },
   ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`}>
+    <html lang="en" className={`${display.variable} ${sans.variable}`}>
       <body>
-        <Backdrop />
         <div className="shell">
           <header className="masthead">
-            <a href="/" className="wordmark">
-              <span className="wordmark-mark" aria-hidden>M</span>
+            <a href="/" className="wordmark" rel="home">
               Mashle
             </a>
-            <span className="masthead-note">Word games with friends</span>
+            <span className="masthead-note">Invite only</span>
           </header>
           <main>{children}</main>
         </div>
