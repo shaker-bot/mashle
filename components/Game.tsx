@@ -147,7 +147,7 @@ function Reveal({ state, token, refresh }: Props) {
                   <span className="what">
                     {ui.ResultWhat ? <ui.ResultWhat result={r} state={state} /> : r.raw ? r.raw : <span className="hint">No answer</span>}
                   </span>
-                  <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} /></span>
+                  <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} format /></span>
                 </li>
               );
             }
@@ -160,7 +160,7 @@ function Reveal({ state, token, refresh }: Props) {
                     {r.raw ? <span className={r.points ? "" : "struck"}>{r.raw}</span> : <span className="hint">No answer</span>}
                     {d.verdict && VERDICTS[d.verdict] && <span className="tier t0">{VERDICTS[d.verdict]}</span>}
                   </span>
-                  <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} /></span>
+                  <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} format /></span>
                   {r.raw && <span className="meter" style={{ width: `${r.points / 10}%` }} />}
                 </li>
               );
@@ -175,7 +175,7 @@ function Reveal({ state, token, refresh }: Props) {
                   {d.invalid && <span className="tier t0">Not accepted</span>}
                   {!!d.bonus && <span className="bonus">+{d.bonus} room bonus</span>}
                 </span>
-                <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} /></span>
+                <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} format /></span>
               </li>
             );
           })}

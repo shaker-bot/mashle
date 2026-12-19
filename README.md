@@ -1,7 +1,7 @@
 # Mashle
 
 Private, password-protected word games for up to 10 friends per room. A host creates a room, picks one mode
-(Krillion-style rare answers or Chainle-style word bridges), sets 6 to 10 rounds and a room password, and shares the code.
+(Krillion-style rare answers, Chainle-style word bridges, Hot & Cold, Herd, Ladder Race or Fake Definitions), sets 6 to 10 rounds and a room password, and shares the code.
 
 ## Run locally
 
@@ -45,6 +45,12 @@ Any Postgres works (Neon from the Vercel marketplace is fine too).
 - Rooms idle for 24 hours are deleted the next time someone creates a room.
 
 ## Clue packs
+
+The four newer modes keep their content in `data/packs/<mode>.json` (an array of `{ id, ... }` objects), which
+`npm run db:seed` copies into the shared `pack_items` table. Ids starting with `_` hold data shared by the whole mode
+(Hot & Cold's guess vocabulary, Ladder Race's dictionary, Herd's common synonyms) and are never dealt as rounds. Each
+has a build script in `scripts/` (`build_hotcold.py`, `build_herd.py`, `build_ladder.py`, `build_fakedef.py`) that
+regenerates the JSON from its source list; see the top of each script for its inputs.
 
 The files in `data/` are the master copy. `npm run db:seed` copies them into the `krillion_clues` and `chainle_puzzles`
 tables: new items are added, changed ones updated, and items deleted from a file are kept but marked inactive (a game

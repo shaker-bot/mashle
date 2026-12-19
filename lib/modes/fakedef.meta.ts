@@ -6,6 +6,7 @@ export const meta: ModeMeta = {
   tagline: "Invent a believable definition for a strange real word, then spot the real one.",
   // Writing, then voting. Each part ends early once everyone is done.
   stages: [75, 40],
+  revealSeconds: 25,
   maxAnswerLength: 140,
   placeholder: "Your fake definition",
   rules: [

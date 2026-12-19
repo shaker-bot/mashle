@@ -271,7 +271,7 @@ function RevealBody({ reveal, state }: { reveal: RevealView; state: RoomState })
                 {!!d.bonus && <span className="bonus">Knew it +{d.bonus}</span>}
                 {!r.points && <span className="hint">{d.vote ? "Got fooled" : d.fake === null ? "Sat this one out" : "No points"}</span>}
               </span>
-              <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} /></span>
+              <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} format /></span>
             </li>
           );
         })}

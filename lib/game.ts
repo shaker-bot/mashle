@@ -20,6 +20,8 @@ export interface ModeMeta {
    * lists it here; the round moves on when everyone is done with a stage or its time runs out.
    */
   stages: number[];
+  /** Seconds the reveal stays up before the next round (default 15). */
+  revealSeconds?: number;
   /** Longest text accepted for an answer or a move. */
   maxAnswerLength: number;
   placeholder: string;

@@ -4,7 +4,7 @@ import { AppError } from "./errors";
 import { MODE_META, type Mode, type Phase } from "./game";
 import { engineFor, type Move, type Submission } from "./modes";
 
-/** Seconds the answers stay on screen before the next round starts on its own. */
+/** Seconds the answers stay on screen before the next round starts on its own, unless the mode sets its own. */
 export const REVEAL_SECONDS = 15;
 /** Extra seconds after the visible deadline for a late network request to still count. */
 const GRACE_SECONDS = 2;
@@ -125,7 +125,7 @@ export async function advance(code: string, sql: postgres.Sql = db()) {
       if (room.phase === "playing" && (room.due || room.all_in)) {
         await scoreCurrentRound(tx, room);
         await tx`
-          update rooms set phase = 'reveal', phase_ends_at = now() + make_interval(secs => ${REVEAL_SECONDS}),
+          update rooms set phase = 'reveal', phase_ends_at = now() + make_interval(secs => ${MODE_META[room.mode].revealSeconds ?? REVEAL_SECONDS}),
             version = version + 1, updated_at = now()
           where code = ${code}`;
         return true;

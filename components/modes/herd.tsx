@@ -128,7 +128,7 @@ export const ui: ModeUI = {
               <span className="herd-points-who">{nameOf(r.playerId)}</span>
               <span className="herd-points-how hint">{breakdown(r)}</span>
               <span className="herd-points-pts">
-                <CountUp value={r.points} delay={j * 60 + 400} />
+                <CountUp value={r.points} delay={j * 60 + 400} format />
               </span>
             </li>
           ))}
