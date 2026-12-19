@@ -14,14 +14,16 @@ export default function Home() {
   return (
     <>
       <section className="home-open">
-        <h1 className="home-title enter">Six word games for one room of friends.</h1>
-        <TileField />
-        <div className="home-side enter enter-1">
-          <p className="lede">
+        <div className="home-intro">
+          <h1 className="home-title enter">Six word games for one room of friends.</h1>
+          <p className="lede enter enter-1">
             {tab === "join"
               ? "Ask your host for the room code and password, then join here."
               : "Pick a game, set a password and send your friends the code."}
           </p>
+        </div>
+        <TileField />
+        <div className="panel home-task enter enter-2">
           <div className="switch" role="tablist" aria-label="Join or host">
             <button role="tab" aria-selected={tab === "join"} aria-controls="home-task" onClick={() => setTab("join")}>
               Join a room
@@ -30,17 +32,17 @@ export default function Home() {
               Host a room
             </button>
           </div>
-        </div>
-        <div id="home-task" role="tabpanel" className="panel home-task enter enter-2">
-          <div key={tab} className="enter">{tab === "join" ? <JoinForm /> : <HostForm />}</div>
+          <div id="home-task" role="tabpanel">
+            <div key={tab} className="enter">{tab === "join" ? <JoinForm /> : <HostForm />}</div>
+          </div>
         </div>
       </section>
       <section className="games enter enter-3" aria-labelledby="games-title">
         <h2 id="games-title">The games</h2>
         <p className="hint">The host picks one game per room. Every game runs 6 to 10 rounds.</p>
         <ul className="game-list">
-          {GAMES.map((g) => (
-            <li key={g.mode} className={`game-row mode-${g.mode}`}>
+          {GAMES.map((g, i) => (
+            <li key={g.mode} className={`game-row mode-${g.mode}`} style={{ "--i": i } as React.CSSProperties}>
               <span className="mode-name">{MODE_NAMES[g.mode]}</span>
               <span className="game-how">{g.how}</span>
               <span className="game-example">{g.example}</span>
