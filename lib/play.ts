@@ -1,98 +1,63 @@
-import type postgres from "postgres";
-import { db } from "./db";
+import { and, asc, countDistinct, eq, sql } from "drizzle-orm";
+import { bump, now, orm, secondsFromNow, type Orm, type Tx } from "./db";
 import { dealItems } from "./deal";
 import { AppError } from "./errors";
 import { MODE_META, type Mode, type Phase } from "./game";
 import { engineFor, type Move, type Submission } from "./modes";
+import { answers, moves, players, rooms } from "./schema";
 
 /** Seconds the answers stay on screen before the next round starts on its own, unless the mode sets its own. */
 export const REVEAL_SECONDS = 15;
 /** Extra seconds after the visible deadline for a late network request to still count. */
 const GRACE_SECONDS = 2;
 
-interface LockedRoom {
-  code: string;
-  mode: Mode;
-  total_rounds: number;
-  phase: Phase;
-  current_round: number;
-  phase_ends_at: Date | null;
-  plan: string[] | null;
-  stage: number;
-  due: boolean;
-  all_in: boolean;
-}
-
-type Tx = postgres.TransactionSql;
+type Room = typeof rooms.$inferSelect;
 
 export async function beginGame(tx: Tx, code: string, mode: Mode, totalRounds: number) {
   const plan = await dealItems(tx, mode, totalRounds);
-  await tx`delete from answers where room_code = ${code}`;
-  await tx`delete from moves where room_code = ${code}`;
-  await tx`update players set score = 0 where room_code = ${code}`;
-  await tx`
-    update rooms set phase = 'playing', current_round = 1, plan = ${tx.json(plan)},
-      stage = 0, round_started_at = now(), phase_ends_at = now() + make_interval(secs => ${stageSeconds(mode, 0) + 1}),
-      version = version + 1, updated_at = now()
-    where code = ${code}`;
+  await tx.delete(answers).where(eq(answers.roomCode, code));
+  await tx.delete(moves).where(eq(moves.roomCode, code));
+  await tx.update(players).set({ score: 0 }).where(eq(players.roomCode, code));
+  await tx.update(rooms).set({
+    phase: "playing", currentRound: 1, plan, stage: 0, roundStartedAt: now, phaseEndsAt: secondsFromNow(stageSeconds(mode, 0) + 1), ...bump,
+  }).where(eq(rooms.code, code));
 }
 
 export function stageSeconds(mode: Mode, stage: number): number {
   return MODE_META[mode].stages[stage] ?? MODE_META[mode].stages[0];
 }
 
-interface SubRow {
-  player_id: string;
-  raw: string | null;
-  ms: number | null;
-}
-
-interface MoveRow {
-  player_id: string;
-  stage: number;
-  seq: number;
-  raw: string;
-  result: Record<string, unknown>;
-  final: boolean;
-  ms: number;
-}
+const msIntoRound = (at: typeof moves.at | typeof answers.submittedAt) =>
+  sql<number>`(extract(epoch from (${at} - ${rooms.roundStartedAt})) * 1000)::int`;
 
 /** Every player's answer and moves for a round, including players who haven't answered. */
-async function submissions(sql: postgres.Sql | Tx, code: string, round: number): Promise<Submission[]> {
-  const rows = await sql<SubRow[]>`
-    select p.id as player_id, a.raw,
-      case when a.raw is null then null
-        else (extract(epoch from (a.submitted_at - r.round_started_at)) * 1000)::int end as ms
-    from players p
-    join rooms r on r.code = p.room_code
-    left join answers a on a.player_id = p.id and a.room_code = p.room_code and a.round = ${round}
-    where p.room_code = ${code}
-    order by p.joined_at`;
-  const moves = await sql<MoveRow[]>`
-    select m.player_id, m.stage, m.seq, m.raw, m.result, m.final,
-      (extract(epoch from (m.at - r.round_started_at)) * 1000)::int as ms
-    from moves m join rooms r on r.code = m.room_code
-    where m.room_code = ${code} and m.round = ${round}
-    order by m.at, m.seq`;
+async function submissions(db: Orm | Tx, code: string, round: number): Promise<Submission[]> {
+  const rows = await db
+    .select({ playerId: players.id, raw: answers.raw, ms: msIntoRound(answers.submittedAt) })
+    .from(players)
+    .innerJoin(rooms, eq(rooms.code, players.roomCode))
+    .leftJoin(answers, and(eq(answers.playerId, players.id), eq(answers.roomCode, players.roomCode), eq(answers.round, round)))
+    .where(eq(players.roomCode, code))
+    .orderBy(asc(players.joinedAt));
+  const made = await db
+    .select({ playerId: moves.playerId, stage: moves.stage, seq: moves.seq, raw: moves.raw, result: moves.result, final: moves.final, ms: msIntoRound(moves.at) })
+    .from(moves)
+    .innerJoin(rooms, eq(rooms.code, moves.roomCode))
+    .where(and(eq(moves.roomCode, code), eq(moves.round, round)))
+    .orderBy(asc(moves.at), asc(moves.seq));
   const byPlayer = new Map<string, Move[]>();
-  for (const m of moves) {
-    const list = byPlayer.get(m.player_id) ?? [];
-    list.push({ stage: m.stage, seq: m.seq, raw: m.raw, result: m.result, final: m.final, ms: m.ms });
-    byPlayer.set(m.player_id, list);
-  }
-  return rows.map((r) => ({ playerId: r.player_id, raw: r.raw, ms: r.ms, moves: byPlayer.get(r.player_id) ?? [] }));
+  for (const { playerId, ...m } of made) byPlayer.set(playerId, [...(byPlayer.get(playerId) ?? []), m]);
+  return rows.map((r) => ({ playerId: r.playerId, raw: r.raw, ms: r.raw === null ? null : r.ms, moves: byPlayer.get(r.playerId) ?? [] }));
 }
 
-async function scoreCurrentRound(tx: Tx, room: LockedRoom) {
+async function scoreCurrentRound(tx: Tx, room: Room) {
   const engine = engineFor(room.mode)!;
-  const itemId = room.plan![room.current_round - 1];
-  const scored = await engine.score(itemId, await submissions(tx, room.code, room.current_round));
-  for (const s of scored) {
-    await tx`
-      insert into answers (room_code, round, player_id, raw, points, detail)
-      values (${room.code}, ${room.current_round}, ${s.playerId}, null, ${s.points}, ${tx.json(s.detail as postgres.JSONValue)})
-      on conflict (room_code, round, player_id) do update set points = excluded.points, detail = excluded.detail`;
-    if (s.points) await tx`update players set score = score + ${s.points} where id = ${s.playerId}`;
+  const itemId = room.plan![room.currentRound - 1];
+  const scored = await engine.score(itemId, await submissions(tx, room.code, room.currentRound));
+  for (const { playerId, points, detail } of scored) {
+    await tx.insert(answers).values({ roomCode: room.code, round: room.currentRound, playerId, points, detail })
+      .onConflictDoUpdate({ target: [answers.roomCode, answers.round, answers.playerId], set: { points, detail } });
+    if (points) await tx.update(players).set({ score: sql`${players.score} + ${points}` }).where(eq(players.id, playerId));
   }
 }
 
@@ -100,45 +65,30 @@ async function scoreCurrentRound(tx: Tx, room: LockedRoom) {
  * Moves the game along when a deadline has passed or everyone has answered. Called on every read and write,
  * so the game needs no background worker. The row lock makes sure a round is only scored once.
  */
-export async function advance(code: string, sql: postgres.Sql = db()) {
+export async function advance(code: string) {
   for (let step = 0; step < 3; step++) {
-    const moved = await sql.begin(async (tx) => {
-      const [room] = await tx<LockedRoom[]>`
-        select r.code, r.mode, r.total_rounds, r.phase, r.current_round, r.phase_ends_at, r.plan, r.stage,
-          (r.phase_ends_at is not null and now() >= r.phase_ends_at) as due,
-          (case when r.stage = 0
-             then (select count(*) from answers a where a.room_code = r.code and a.round = r.current_round)
-             else (select count(distinct m.player_id) from moves m
-                   where m.room_code = r.code and m.round = r.current_round and m.stage = r.stage and m.final) end)
-            >= (select count(*) from players p where p.room_code = r.code) as all_in
-        from rooms r where r.code = ${code} for update`;
+    const moved = await orm().transaction(async (tx) => {
+      const [room] = await tx.select().from(rooms).where(eq(rooms.code, code)).for("update");
       if (!room) return false;
-      if (room.phase === "playing" && (room.due || room.all_in) && room.stage + 1 < MODE_META[room.mode].stages.length) {
-        await tx`
-          update rooms set stage = stage + 1,
-            phase_ends_at = now() + make_interval(secs => ${stageSeconds(room.mode, room.stage + 1) + 1}),
-            version = version + 1, updated_at = now()
-          where code = ${code}`;
-        return true;
-      }
-      if (room.phase === "playing" && (room.due || room.all_in)) {
-        await scoreCurrentRound(tx, room);
-        await tx`
-          update rooms set phase = 'reveal', phase_ends_at = now() + make_interval(secs => ${MODE_META[room.mode].revealSeconds ?? REVEAL_SECONDS}),
-            version = version + 1, updated_at = now()
-          where code = ${code}`;
-        return true;
-      }
-      if (room.phase === "reveal" && room.due) {
-        if (room.current_round >= room.total_rounds) {
-          await tx`update rooms set phase = 'finished', phase_ends_at = null, version = version + 1, updated_at = now() where code = ${code}`;
+      const set = (values: Partial<Record<keyof Room, unknown>>) =>
+        tx.update(rooms).set({ ...(values as Partial<Room>), ...bump }).where(eq(rooms.code, code));
+      const [{ due }] = await tx.select({ due: sql<boolean>`coalesce(now() >= ${rooms.phaseEndsAt}, false)` }).from(rooms).where(eq(rooms.code, code));
+      if (room.phase === "playing" && (due || (await allIn(tx, room)))) {
+        if (room.stage + 1 < MODE_META[room.mode].stages.length) {
+          await set({ stage: room.stage + 1, phaseEndsAt: secondsFromNow(stageSeconds(room.mode, room.stage + 1) + 1) });
         } else {
-          await tx`
-            update rooms set phase = 'playing', current_round = current_round + 1, stage = 0, round_started_at = now(),
-              phase_ends_at = now() + make_interval(secs => ${stageSeconds(room.mode, 0) + 1}),
-              version = version + 1, updated_at = now()
-            where code = ${code}`;
+          await scoreCurrentRound(tx, room);
+          await set({ phase: "reveal", phaseEndsAt: secondsFromNow(MODE_META[room.mode].revealSeconds ?? REVEAL_SECONDS) });
         }
+        return true;
+      }
+      if (room.phase === "reveal" && due) {
+        if (room.currentRound >= room.totalRounds) await set({ phase: "finished", phaseEndsAt: null });
+        else
+          await set({
+            phase: "playing", currentRound: room.currentRound + 1, stage: 0, roundStartedAt: now,
+            phaseEndsAt: secondsFromNow(stageSeconds(room.mode, 0) + 1),
+          });
         return true;
       }
       return false;
@@ -147,13 +97,18 @@ export async function advance(code: string, sql: postgres.Sql = db()) {
   }
 }
 
+async function allIn(tx: Tx, room: Room): Promise<boolean> {
+  const seated = await tx.$count(players, eq(players.roomCode, room.code));
+  if (room.stage === 0) return (await tx.$count(answers, and(eq(answers.roomCode, room.code), eq(answers.round, room.currentRound)))) >= seated;
+  const [{ n }] = await tx.select({ n: countDistinct(moves.playerId) }).from(moves)
+    .where(and(eq(moves.roomCode, room.code), eq(moves.round, room.currentRound), eq(moves.stage, room.stage), eq(moves.final, true)));
+  return n >= seated;
+}
+
 /** Cheap check so most polls skip the lock entirely. */
 export async function advanceIfDue(code: string) {
-  const sql = db();
-  const [r] = await sql<{ due: boolean }[]>`
-    select (phase in ('playing', 'reveal') and phase_ends_at is not null and now() >= phase_ends_at) as due
-    from rooms where code = ${code}`;
-  if (r?.due) await advance(code, sql);
+  const [r] = await orm().select({ due: sql<boolean>`${rooms.phase} in ('playing', 'reveal') and now() >= ${rooms.phaseEndsAt}` }).from(rooms).where(eq(rooms.code, code));
+  if (r?.due) await advance(code);
 }
 
 function cleanText(mode: Mode, raw: unknown): string {
@@ -164,19 +119,21 @@ function cleanText(mode: Mode, raw: unknown): string {
 
 export async function submitAnswer(code: string, mode: Mode, playerId: string, round: unknown, raw: unknown) {
   const text = cleanText(mode, raw);
-  const sql = db();
-  const inserted = await sql`
-    insert into answers (room_code, round, player_id, raw)
-    select r.code, r.current_round, ${playerId}, ${text} from rooms r
-    where r.code = ${code} and r.phase = 'playing' and r.current_round = ${Number(round)} and r.stage = 0
-      and now() <= r.phase_ends_at + make_interval(secs => ${GRACE_SECONDS})
-    on conflict (room_code, round, player_id) do nothing
-    returning round`;
+  // Reads the room and writes the answer in one statement, so the round can't end in between.
+  const inserted = await orm().insert(answers).select(
+    orm().select({
+      roomCode: rooms.code, round: rooms.currentRound, playerId: sql<string>`${playerId}::uuid`.as("player_id"), raw: sql<string>`${text}::text`.as("raw"),
+      points: sql<number>`null::int`.as("points"), detail: sql`null::jsonb`.as("detail"), submittedAt: sql<Date>`now()`.as("submitted_at"),
+    }).from(rooms).where(and(
+      eq(rooms.code, code), eq(rooms.phase, "playing"), eq(rooms.currentRound, Number(round)), eq(rooms.stage, 0),
+      sql`now() <= ${rooms.phaseEndsAt} + make_interval(secs => ${GRACE_SECONDS})`,
+    )),
+  ).onConflictDoNothing().returning({ round: answers.round });
   if (inserted.length === 0) {
-    const [existing] = await sql`select 1 from answers where room_code = ${code} and round = ${Number(round)} and player_id = ${playerId} and raw is not null`;
+    const existing = await orm().$count(answers, and(eq(answers.roomCode, code), eq(answers.round, Number(round)), eq(answers.playerId, playerId), sql`${answers.raw} is not null`));
     throw new AppError(409, existing ? "You've already answered this round." : "Time's up for this round.");
   }
-  await advance(code, sql);
+  await advance(code);
 }
 
 /**
@@ -187,58 +144,50 @@ export async function makeMove(code: string, mode: Mode, playerId: string, round
   const engine = engineFor(mode);
   if (!engine?.move) throw new AppError(400, "This mode doesn't take moves.");
   const text = cleanText(mode, raw);
-  const sql = db();
-  const outcome = await sql.begin(async (tx) => {
-    await tx`select pg_advisory_xact_lock(hashtext(${code + ":" + playerId}))`;
-    const [room] = await tx<{ plan: string[]; current_round: number; stage: number; open: boolean }[]>`
-      select plan, current_round, stage,
-        (phase = 'playing' and now() <= phase_ends_at + make_interval(secs => ${GRACE_SECONDS})) as open
-      from rooms where code = ${code}`;
-    if (!room?.open || room.current_round !== Number(round)) throw new AppError(409, "Time's up for this round.");
+  const outcome = await orm().transaction(async (tx) => {
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${code + ":" + playerId}))`);
+    const [room] = await tx.select({
+      plan: rooms.plan, currentRound: rooms.currentRound, stage: rooms.stage,
+      open: sql<boolean>`${rooms.phase} = 'playing' and now() <= ${rooms.phaseEndsAt} + make_interval(secs => ${GRACE_SECONDS})`,
+    }).from(rooms).where(eq(rooms.code, code));
+    if (!room?.open || room.currentRound !== Number(round)) throw new AppError(409, "Time's up for this round.");
     if (room.stage !== Number(stage ?? 0)) throw new AppError(409, "This part of the round is over.");
-    const everyone = await submissions(tx, code, room.current_round);
+    const everyone = await submissions(tx, code, room.currentRound);
     const me = everyone.find((s) => s.playerId === playerId);
     if (!me) throw new AppError(401, "You're no longer in this room. Join again.");
     const mine = (me.moves ?? []).filter((m) => m.stage === room.stage);
     if (room.stage === 0 && me.raw !== null) throw new AppError(409, "You've already locked in this round.");
     if (room.stage > 0 && mine.some((m) => m.final)) throw new AppError(409, "You're already done with this part.");
-    const out = await engine.move!(room.plan[room.current_round - 1], { stage: room.stage, playerId, raw: text, mine, everyone });
+    const out = await engine.move!(room.plan![room.currentRound - 1], { stage: room.stage, playerId, raw: text, mine, everyone });
     if (out.store !== false) {
-      await tx`
-        insert into moves (room_code, round, player_id, stage, seq, raw, result, final)
-        values (${code}, ${room.current_round}, ${playerId}, ${room.stage}, ${mine.length}, ${text},
-          ${tx.json(out.result as postgres.JSONValue)}, ${room.stage > 0 && !!out.done})`;
+      await tx.insert(moves).values({
+        roomCode: code, round: room.currentRound, playerId, stage: room.stage, seq: mine.length, raw: text, result: out.result, final: room.stage > 0 && !!out.done,
+      });
     }
     if (room.stage === 0 && out.lockIn !== undefined) {
-      await tx`
-        insert into answers (room_code, round, player_id, raw)
-        values (${code}, ${room.current_round}, ${playerId}, ${out.lockIn.slice(0, MODE_META[mode].maxAnswerLength) || "-"})
-        on conflict (room_code, round, player_id) do nothing`;
+      await tx.insert(answers).values({
+        roomCode: code, round: room.currentRound, playerId, raw: out.lockIn.slice(0, MODE_META[mode].maxAnswerLength) || "-",
+      }).onConflictDoNothing();
     }
     return out;
   });
-  if ((outcome.lockIn !== undefined && Number(stage ?? 0) === 0) || outcome.done) await advance(code, sql);
+  if ((outcome.lockIn !== undefined && Number(stage ?? 0) === 0) || outcome.done) await advance(code);
   return outcome.result;
 }
 
 /** Host skips the rest of the reveal and starts the next round now. */
 export async function skipReveal(code: string) {
-  const sql = db();
-  await sql`update rooms set phase_ends_at = now() where code = ${code} and phase = 'reveal'`;
-  await advance(code, sql);
+  await orm().update(rooms).set({ phaseEndsAt: now }).where(and(eq(rooms.code, code), eq(rooms.phase, "reveal")));
+  await advance(code);
 }
 
 /** Host sends everyone back to the lobby with scores cleared, keeping the room and its players. */
 export async function backToLobby(code: string) {
-  const sql = db();
-  await sql.begin(async (tx) => {
-    await tx`delete from answers where room_code = ${code}`;
-    await tx`delete from moves where room_code = ${code}`;
-    await tx`update players set score = 0 where room_code = ${code}`;
-    await tx`
-      update rooms set phase = 'lobby', current_round = 0, stage = 0, plan = null, phase_ends_at = null,
-        version = version + 1, updated_at = now()
-      where code = ${code}`;
+  await orm().transaction(async (tx) => {
+    await tx.delete(answers).where(eq(answers.roomCode, code));
+    await tx.delete(moves).where(eq(moves.roomCode, code));
+    await tx.update(players).set({ score: 0 }).where(eq(players.roomCode, code));
+    await tx.update(rooms).set({ phase: "lobby", currentRound: 0, stage: 0, plan: null, phaseEndsAt: null, ...bump }).where(eq(rooms.code, code));
   });
 }
 
@@ -267,15 +216,14 @@ export async function roundViews(code: string, mode: Mode, phase: Phase, round: 
   const engine = engineFor(mode);
   if (!engine || !plan || round < 1) return { round: null, reveal: null };
   const itemId = plan[round - 1];
-  const sql = db();
-  const rows = await sql<{ player_id: string; raw: string | null; points: number | null; detail: Record<string, unknown> | null }[]>`
-    select player_id, raw, points, detail from answers where room_code = ${code} and round = ${round}`;
+  const rows = await orm().select({ playerId: answers.playerId, raw: answers.raw, points: answers.points, detail: answers.detail })
+    .from(answers).where(and(eq(answers.roomCode, code), eq(answers.round, round)));
   if (phase === "playing") {
-    const mine = rows.find((r) => r.player_id === playerId);
-    let answeredIds = rows.map((r) => r.player_id);
+    const mine = rows.find((r) => r.playerId === playerId);
+    let answeredIds = rows.map((r) => r.playerId);
     let view: Record<string, unknown> = {};
     if (stage > 0 || engine.view) {
-      const everyone = await submissions(sql, code, round);
+      const everyone = await submissions(orm(), code, round);
       if (stage > 0) answeredIds = everyone.filter((s) => s.moves?.some((m) => m.stage === stage && m.final)).map((s) => s.playerId);
       if (engine.view) view = await engine.view(itemId, { stage, playerId, everyone });
     }
@@ -292,7 +240,7 @@ export async function roundViews(code: string, mode: Mode, phase: Phase, round: 
     return { round: round_, reveal: null };
   }
   if (phase === "reveal" || phase === "finished") {
-    const results = rows.map((r) => ({ playerId: r.player_id, raw: r.raw, points: r.points ?? 0, detail: r.detail ?? {} }));
+    const results = rows.map((r) => ({ playerId: r.playerId, raw: r.raw, points: r.points ?? 0, detail: r.detail ?? {} }));
     const reveal: RevealView = {
       number: round,
       prompt: await engine.prompt(itemId),

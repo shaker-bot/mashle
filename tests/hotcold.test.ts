@@ -7,7 +7,7 @@ process.env.SESSION_SECRET ??= "test-secret-test-secret-test-secret";
 
 const core = await import("@/lib/modes/hotcold-core");
 const { planRounds } = await import("@/lib/modes/hotcold");
-const { db } = await import("@/lib/db");
+const { db, orm } = await import("@/lib/db");
 const rooms = await import("@/lib/rooms");
 const { readToken } = await import("@/lib/auth");
 const { judgeGuess, prepareTarget, prepareVocab, rankPoints, hitPoints, scoreGuesses, cleanGuess, MAX_GUESSES } = core;

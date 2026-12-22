@@ -1,6 +1,8 @@
 import { randomInt, randomUUID } from "node:crypto";
 import type postgres from "postgres";
-import { db } from "./db";
+import { eq } from "drizzle-orm";
+import { db, orm } from "./db";
+import { rooms } from "./schema";
 import { hashPassword, issueToken, verifyPassword, type Session } from "./auth";
 import { questionCounts, resetUsed, type QuestionCount } from "./deal";
 import { AppError } from "./errors";
@@ -239,18 +241,17 @@ export async function updateSettings(session: Session | null, rawCode: string, i
 export async function startGame(session: Session | null, rawCode: string) {
   const { sql, room, isHost } = await requireMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can start the game.");
-  await sql.begin(async (tx) => {
-    const [locked] = await tx<{ phase: Phase; mode: Mode; total_rounds: number }[]>`
-      select phase, mode, total_rounds from rooms where code = ${room.code} for update`;
+  await orm().transaction(async (tx) => {
+    const [locked] = await tx.select().from(rooms).where(eq(rooms.code, room.code)).for("update");
     if (locked.phase !== "lobby") throw new AppError(409, "The game has already started.");
-    await beginGame(tx, room.code, locked.mode, locked.total_rounds);
+    await beginGame(tx, room.code, locked.mode, locked.totalRounds);
   });
 }
 
 /** How many of the room's mode's questions haven't come up yet, across every room on the site. */
 export async function questionsLeft(session: Session | null, rawCode: string): Promise<QuestionCount> {
   const { sql, room } = await requireMember(session, rawCode);
-  return (await questionCounts(sql))[room.mode];
+  return (await questionCounts(orm()))[room.mode];
 }
 
 /** Makes every question of the room's mode available again, for every room on the site. */
@@ -258,7 +259,7 @@ export async function resetQuestions(session: Session | null, rawCode: string) {
   const { sql, room, isHost } = await requireMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can reset the questions.");
   if (room.phase !== "lobby") throw new AppError(409, "Go back to the lobby to reset the questions.");
-  await sql.begin((tx) => resetUsed(tx, room.mode));
+  await orm().transaction((tx) => resetUsed(tx, room.mode));
 }
 
 export async function answer(session: Session | null, rawCode: string, input: { round?: unknown; answer?: unknown }) {

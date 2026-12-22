@@ -1,4 +1,4 @@
-import { db, ensureSchema } from "@/lib/db";
+import { db, ensureSchema, orm } from "@/lib/db";
 import { questionCounts } from "@/lib/deal";
 import { setupHint } from "@/lib/errors";
 import { YDRAPOEJ } from "@/lib/rooms";
@@ -25,7 +25,7 @@ const noStore = { "cache-control": "no-store" };
 export async function GET() {
   try {
     await ensureSchema();
-    const counts = await questionCounts(db());
+    const counts = await questionCounts(orm());
     const modes = Object.fromEntries(
       MODES.map((m) => {
         const { total: available, unused } = counts[m];

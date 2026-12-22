@@ -1,10 +1,15 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { sql, type SQL } from "drizzle-orm";
+import { drizzle, type PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
+import * as schema from "./schema";
 
 declare global {
   // eslint-disable-next-line no-var
   var __mashleSql: postgres.Sql | undefined;
+  // eslint-disable-next-line no-var
+  var __mashleOrm: Orm | undefined;
   // eslint-disable-next-line no-var
   var __mashleSchema: Promise<void> | undefined;
 }
@@ -18,6 +23,22 @@ export function db(): postgres.Sql {
   }
   return globalThis.__mashleSql;
 }
+
+export type Orm = PostgresJsDatabase<typeof schema>;
+export type Tx = Parameters<Parameters<Orm["transaction"]>[0]>[0];
+
+/** Drizzle needs its own client: it changes how the client reads dates and JSON, which breaks raw queries sharing it. */
+export function orm(): Orm {
+  if (!globalThis.__mashleOrm) {
+    globalThis.__mashleOrm = drizzle(postgres(process.env.DATABASE_URL!, { prepare: false, max: 5, idle_timeout: 20 }), { schema });
+  }
+  return globalThis.__mashleOrm;
+}
+
+export const now = sql`now()`;
+export const secondsFromNow = (s: number): SQL => sql`now() + make_interval(secs => ${s})`;
+/** Every change players should notice goes with this. */
+export const bump = { version: sql`${schema.rooms.version} + 1`, updatedAt: now };
 
 /**
  * Applies db/schema.sql once per server instance, so a fresh database needs no manual setup.

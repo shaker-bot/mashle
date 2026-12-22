@@ -4,7 +4,7 @@ import type { PackItem } from "@/lib/packs";
 
 process.env.DATABASE_URL ??= "postgres://mashle:mashle@localhost:5432/mashle";
 
-const { db } = await import("@/lib/db");
+const { db, orm } = await import("@/lib/db");
 const { dropOldTables, syncModePack } = await import("@/lib/packs");
 const { dealItems } = await import("@/lib/deal");
 const { engineFor } = await import("@/lib/modes");
@@ -43,7 +43,7 @@ describe("question table", () => {
 
   it("groups Chainle puzzles by how many clues they have", async () => {
     await syncModePack(db(), "chainle", [c("p", ["one", "two"]), c("q", ["solo"]), c("t", ["a", "b", "c"])]);
-    const pool = await engineFor("chainle")!.pool(db());
+    const pool = await engineFor("chainle")!.pool(orm());
     expect(Object.fromEntries(pool.map((i) => [i.id, i.group]))).toEqual({ p: "bridge2", q: "closest", t: "bridge3" });
     expect(await engineFor("chainle")!.prompt("p")).toMatchObject({ clues: ["one", "two"], kind: "bridge2" });
   });
@@ -51,7 +51,7 @@ describe("question table", () => {
   it("plays retired items a game already picked", async () => {
     await syncModePack(db(), "krillion", [k("a")]);
     const engine = engineFor("krillion")!;
-    expect(await db().begin((tx) => dealItems(tx, "krillion", 3))).toEqual(["a", "a", "a"]);
+    expect(await orm().transaction((tx) => dealItems(tx, "krillion", 3))).toEqual(["a", "a", "a"]);
     const scored = await engine.score("b", [{ playerId: "p1", raw: "apples" }]);
     expect(scored[0].points).toBe(10);
     expect(await engine.prompt("b")).toEqual({ clue: "b" });
@@ -59,7 +59,7 @@ describe("question table", () => {
 
   it("explains an empty database", async () => {
     await db()`delete from pack_items where mode = 'krillion'`;
-    await expect(db().begin((tx) => dealItems(tx, "krillion", 6))).rejects.toThrow(/db:seed/);
+    await expect(orm().transaction((tx) => dealItems(tx, "krillion", 6))).rejects.toThrow(/db:seed/);
   });
 });
 

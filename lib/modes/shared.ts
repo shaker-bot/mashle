@@ -1,7 +1,8 @@
 import { randomInt } from "node:crypto";
-import type postgres from "postgres";
-import { db } from "../db";
+import { and, eq, sql } from "drizzle-orm";
+import { orm, type Orm, type Tx } from "../db";
 import type { Mode } from "../game";
+import { packItems } from "../schema";
 
 /** A guess, check or vote a player made during a round (see the moves table). */
 export interface Move {
@@ -69,7 +70,7 @@ export interface PoolItem {
 /** What the server needs from each game mode. Prompts, views and reveals go to the browser as-is. */
 export interface ModeEngine {
   /** Every active question. Must read through `sql`, since dealing calls this inside its transaction. */
-  pool(sql: postgres.Sql | postgres.TransactionSql): Promise<PoolItem[]>;
+  pool(db: Orm | Tx): Promise<PoolItem[]>;
   /**
    * Optional: picks n of the given questions (at least n, all different) and puts them in playing order.
    * It must always return n, even when the groups it would like are used up. Default: a random sample.
@@ -127,9 +128,9 @@ export function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
  * `groupField` names the field of the item to use as its group.
  */
 export function packPool(mode: Mode, groupField = ""): ModeEngine["pool"] {
-  return async (sql) => sql<PoolItem[]>`
-    select id, coalesce(data->>${groupField}, '') as "group" from pack_items
-    where mode = ${mode} and active and left(id, 1) <> '_'`;
+  return (db) =>
+    db.select({ id: packItems.id, group: sql<string>`coalesce(${packItems.data}->>${groupField}, '')` }).from(packItems)
+      .where(and(eq(packItems.mode, mode), eq(packItems.active, true), sql`left(${packItems.id}, 1) <> '_'`)).then((r) => r);
 }
 
 /**
@@ -138,8 +139,8 @@ export function packPool(mode: Mode, groupField = ""): ModeEngine["pool"] {
  */
 export function packItem<T>(mode: Mode, id: string): Promise<T> {
   return cached(`p:${mode}:${id}`, async () => {
-    const [row] = await db()<{ data: T }[]>`select data from pack_items where mode = ${mode} and id = ${id}`;
+    const [row] = await orm().select({ data: packItems.data }).from(packItems).where(and(eq(packItems.mode, mode), eq(packItems.id, id)));
     if (!row) throw new Error(`Unknown ${mode} item ${id}`);
-    return { ...row.data, id };
+    return { ...row.data, id } as T;
   });
 }

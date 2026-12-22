@@ -124,7 +124,7 @@ describe("ladder rules", () => {
 });
 
 describe("ladder game", async () => {
-  const { db } = await import("@/lib/db");
+  const { db, orm } = await import("@/lib/db");
   const rooms = await import("@/lib/rooms");
   const { readToken } = await import("@/lib/auth");
   const { syncModePack } = await import("@/lib/packs");
