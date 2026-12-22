@@ -54,16 +54,23 @@ the list, so newly added questions start out unused. `/api/health` shows how man
 
 ## Clue packs
 
-The four newer modes keep their content in `data/packs/<mode>.json` (an array of `{ id, ... }` objects), which
-`npm run db:seed` copies into the shared `pack_items` table. Ids starting with `_` hold data shared by the whole mode
-(Hot & Cold's guess vocabulary, Ladder Race's dictionary, Herd's common synonyms) and are never dealt as rounds. Each
-has a build script in `scripts/` (`build_hotcold.py`, `build_herd.py`, `build_ladder.py`, `build_fakedef.py`) that
-regenerates the JSON from its source list; see the top of each script for its inputs.
+All six modes keep their questions in one table, `pack_items`, with one row per question and a `mode` column. The files
+in `data/` are the master copy: Krillion's is `data/krillion.txt`, Chainle's is `data/chainle.json`, and the other four
+use `data/packs/<mode>.json` (an array of `{ id, ... }` objects).
 
-The files in `data/` are the master copy. `npm run db:seed` copies them into the `krillion_clues` and `chainle_puzzles`
-tables: new items are added, changed ones updated, and items deleted from a file are kept but marked inactive (a game
-in progress may still be using one). The app reads only the tables, so the files aren't shipped with the deployed
-functions. All tables have row-level security on with no policies, which keeps them hidden from Supabase's public web API.
+`npm run db:seed` copies the files into the table: new items are added, changed ones updated, and items deleted from a
+file are kept but marked inactive (a game in progress may still be using one). The app reads only the table, so the files
+aren't shipped with the deployed functions. All tables have row-level security on with no policies, which keeps them
+hidden from Supabase's public web API.
+
+In `data/packs/`, ids starting with `_` hold data shared by the whole mode (Hot & Cold's guess vocabulary, Ladder Race's
+dictionary, Herd's common synonyms) and are never dealt as rounds. Each file there has a build script in `scripts/`
+(`build_hotcold.py`, `build_herd.py`, `build_ladder.py`, `build_fakedef.py`) that regenerates it from its source list;
+see the top of each script for its inputs.
+
+Databases set up before Krillion and Chainle moved into `pack_items` also have `krillion_clues` and `chainle_puzzles`.
+The app no longer reads them. Seeding copies any retired questions out of them, so they can be dropped once the new
+version has been live for a day.
 
 **Krillion** clues live in `data/krillion.txt`, a plain-text file you can edit directly:
 

@@ -9,7 +9,7 @@ process.env.SESSION_SECRET ??= "test-secret-test-secret-test-secret";
 const { db } = await import("@/lib/db");
 const { dealItems, questionCounts, resetUsed } = await import("@/lib/deal");
 const { engineFor } = await import("@/lib/modes");
-const { syncModePack, syncPacks } = await import("@/lib/packs");
+const { syncModePack } = await import("@/lib/packs");
 const rooms = await import("@/lib/rooms");
 const { readToken } = await import("@/lib/auth");
 
@@ -26,6 +26,8 @@ const chainle = [...Array(49)].map((_, i) => ({
 }));
 const krillion = [...Array(30)].map((_, i) => ({ id: `k${i}`, clue: `k${i}`, answers: { "1": ["x"] } }));
 const packs: Record<string, PackItem[]> = {
+  krillion,
+  chainle,
   hotcold: [...Array(37)].map((_, i) => ({ id: `h${i}`, category: i < 25 ? "An animal" : i < 28 ? "A thing" : "An action (verb)" })),
   herd: [...Array(25)].map((_, i) => ({ id: `r${i}`, prompt: "x" })),
   ladder: [...Array(33)].map((_, i) => ({ id: `l${i}`, level: i < 3 ? 1 : i < 28 ? 2 : 3 })),
@@ -36,12 +38,11 @@ beforeAll(async () => {
   await db().unsafe(readFileSync("db/schema.sql", "utf8"));
 });
 beforeEach(async () => {
-  await db()`truncate used_items, krillion_clues, chainle_puzzles, pack_items`;
-  await syncPacks(db(), krillion, chainle);
+  await db()`truncate used_items, pack_items`;
   for (const [mode, items] of Object.entries(packs)) await syncModePack(db(), mode, items);
 });
 afterAll(async () => {
-  await db()`truncate used_items, krillion_clues, chainle_puzzles, pack_items`;
+  await db()`truncate used_items, pack_items`;
   await db().end();
 });
 

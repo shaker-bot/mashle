@@ -3,11 +3,10 @@
 //
 // With --if-configured it skips quietly when DATABASE_URL isn't set, and on Vercel it only runs for
 // production builds, so a preview build of a branch can't overwrite the live clues.
-import { existsSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import postgres from "postgres";
 import { parseKrillionPack } from "../lib/modes/krillion-pack.ts";
-import { syncModePack, syncPacks, type PackItem } from "../lib/packs.ts";
-import type { ChainlePuzzle } from "../lib/modes/chainle.ts";
+import { copyOldTables, syncModePack, type PackItem } from "../lib/packs.ts";
 
 const optional = process.argv.includes("--if-configured");
 const url = process.env.DATABASE_URL;
@@ -25,24 +24,27 @@ if (optional && process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production
 }
 
 const read = (p: string) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
-const krillion = parseKrillionPack(read("data/krillion.txt"));
-const chainle = JSON.parse(read("data/chainle.json")) as ChainlePuzzle[];
+const json = (p: string) => JSON.parse(read(p)) as PackItem[];
 
-const PACK_MODES = ["hotcold", "herd", "ladder", "fakedef"];
+/** Where each mode's content comes from. */
+const PACKS: Record<string, () => PackItem[]> = {
+  krillion: () => parseKrillionPack(read("data/krillion.txt")).map((c) => ({ ...c })),
+  chainle: () => json("data/chainle.json"),
+  hotcold: () => json("data/packs/hotcold.json"),
+  herd: () => json("data/packs/herd.json"),
+  ladder: () => json("data/packs/ladder.json"),
+  fakedef: () => json("data/packs/fakedef.json"),
+};
 
 const sql = postgres(url, { prepare: false, max: 1, onnotice: () => {} });
 try {
   await sql.unsafe(read("db/schema.sql"));
-  const r = await syncPacks(sql, krillion, chainle);
-  for (const [mode, c] of Object.entries(r))
-    console.log(`${mode}: ${c.total} in pack, ${c.changed} added or updated, ${c.deactivated} retired`);
-  // Newer modes: data/packs/<mode>.json, an array of { id, ... } objects.
-  for (const mode of PACK_MODES) {
-    const file = `data/packs/${mode}.json`;
-    if (!existsSync(new URL(`../${file}`, import.meta.url))) continue;
-    const c = await syncModePack(sql, mode, JSON.parse(read(file)) as PackItem[]);
+  for (const [mode, load] of Object.entries(PACKS)) {
+    const c = await syncModePack(sql, mode, load());
     console.log(`${mode}: ${c.total} in pack, ${c.changed} added or updated, ${c.deactivated} retired`);
   }
+  const copied = await copyOldTables(sql);
+  if (copied) console.log(`${copied} retired questions copied from the old Krillion and Chainle tables`);
 } finally {
   await sql.end();
 }

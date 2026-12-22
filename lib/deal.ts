@@ -59,14 +59,9 @@ export interface QuestionCount {
 export async function questionCounts(sql: postgres.Sql): Promise<Record<Mode, QuestionCount>> {
   const rows = await sql<{ mode: Mode; total: number; unused: number }[]>`
     select i.mode, count(*)::int as total, (count(*) filter (where u.id is null))::int as unused
-    from (
-      select 'krillion' as mode, id from krillion_clues where active
-      union all
-      select 'chainle', id from chainle_puzzles where active
-      union all
-      select mode, id from pack_items where active and left(id, 1) <> '_'
-    ) i
+    from pack_items i
     left join used_items u on u.mode = i.mode and u.id = i.id
+    where i.active and left(i.id, 1) <> '_'
     group by i.mode`;
   const byMode = new Map(rows.map((r) => [r.mode, { total: r.total, unused: r.unused }]));
   return Object.fromEntries(MODES.map((m) => [m, byMode.get(m) ?? { total: 0, unused: 0 }])) as Record<Mode, QuestionCount>;

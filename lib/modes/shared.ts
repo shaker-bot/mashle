@@ -132,11 +132,14 @@ export function packPool(mode: Mode, groupField = ""): ModeEngine["pool"] {
     where mode = ${mode} and active and left(id, 1) <> '_'`;
 }
 
-/** One item from a mode's pack (the object from data/packs/<mode>.json). Inactive items are still served. */
+/**
+ * One item from a mode's pack (see lib/packs.ts). Inactive items are still served: a game in
+ * progress may have been dealt one before it was retired.
+ */
 export function packItem<T>(mode: Mode, id: string): Promise<T> {
   return cached(`p:${mode}:${id}`, async () => {
     const [row] = await db()<{ data: T }[]>`select data from pack_items where mode = ${mode} and id = ${id}`;
     if (!row) throw new Error(`Unknown ${mode} item ${id}`);
-    return row.data;
+    return { ...row.data, id };
   });
 }

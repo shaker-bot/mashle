@@ -1,5 +1,4 @@
 import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainlePuzzle } from "./chainle";
-import { db } from "../db";
 import type { Mode } from "../game";
 import { answerKey } from "../text";
 import { rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
@@ -7,29 +6,15 @@ import { engine as fakedef } from "./fakedef";
 import { engine as herd } from "./herd";
 import { engine as hotcold } from "./hotcold";
 import { engine as ladder } from "./ladder";
-import { cached, pickMix, type ModeEngine, type PoolItem } from "./shared";
+import { packItem, packPool, pickMix, type ModeEngine } from "./shared";
 
 export type { ModeEngine, Move, MoveContext, MoveOutcome, PoolItem, Scored, Submission, ViewContext } from "./shared";
 
-// Inactive rows are still served: a game in progress may have picked one before it was retired.
-function krillionClue(id: string): Promise<KrillionClue> {
-  return cached(`k:${id}`, async () => {
-    const [c] = await db()<KrillionClue[]>`select id, clue, answers from krillion_clues where id = ${id}`;
-    if (!c) throw new Error(`Unknown Krillion clue ${id}`);
-    return c;
-  });
-}
-
-function chainlePuzzle(id: string): Promise<ChainlePuzzle> {
-  return cached(`c:${id}`, async () => {
-    const [p] = await db()<ChainlePuzzle[]>`select id, clues, best, answers from chainle_puzzles where id = ${id}`;
-    if (!p) throw new Error(`Unknown Chainle puzzle ${id}`);
-    return p;
-  });
-}
+const krillionClue = (id: string) => packItem<KrillionClue>("krillion", id);
+const chainlePuzzle = (id: string) => packItem<ChainlePuzzle>("chainle", id);
 
 const krillion: ModeEngine = {
-  pool: async (sql) => sql<PoolItem[]>`select id from krillion_clues where active`,
+  pool: packPool("krillion"),
   prompt: async (id) => ({ clue: (await krillionClue(id)).clue }),
   score: async (id, subs) =>
     scoreRound(await krillionClue(id), subs).map((r) => ({
@@ -46,7 +31,11 @@ const krillion: ModeEngine = {
 };
 
 const chainle: ModeEngine = {
-  pool: async (sql) => sql<PoolItem[]>`select id, kind as "group" from chainle_puzzles where active`,
+  pool: async (sql) => {
+    const rows = await sql<{ id: string; clues: string[] }[]>`
+      select id, data->'clues' as clues from pack_items where mode = 'chainle' and active`;
+    return rows.map((r) => ({ id: r.id, group: kindOf(r) }));
+  },
   plan: (items, n) => pickMix(items, roundMix(n)),
   prompt: async (id) => {
     const p = await chainlePuzzle(id);
