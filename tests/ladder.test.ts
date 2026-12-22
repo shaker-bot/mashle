@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import {
@@ -131,12 +132,12 @@ describe("ladder game", async () => {
   type PackItem = import("@/lib/packs").PackItem;
 
   beforeAll(async () => {
-    await db().unsafe(readFileSync("db/schema.sql", "utf8"));
-    await db()`truncate rooms, players, join_attempts, answers, moves cascade`;
+    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    await db().execute(sql`truncate rooms, players, join_attempts, answers, moves cascade`);
     await syncModePack(db(), "ladder", pack as unknown as PackItem[]);
   });
   afterAll(async () => {
-    await db().end();
+    await db().$client.end();
   });
 
   it("plays a round with steps, refusals, undo, finishing and stopping", async () => {
@@ -146,7 +147,7 @@ describe("ladder game", async () => {
     const guest = readToken(j.token);
     await rooms.startGame(host, r.code);
 
-    const [{ plan }] = await db()<{ plan: string[] }[]>`select plan from rooms where code = ${r.code}`;
+    const [{ plan }] = await db().execute<{ plan: string[] }>(sql`select plan from rooms where code = ${r.code}`);
     expect(plan).toHaveLength(6);
     expect(new Set(plan).size).toBe(6);
     const levels = plan.map((id) => puzzles.find((p) => p.id === id)!.level!);
@@ -199,7 +200,7 @@ describe("ladder game", async () => {
     await rooms.nextRound(host, r.code);
     s = await rooms.getRoomState(guest, r.code);
     expect([s.phase, s.currentRound]).toEqual(["playing", 2]);
-    await db()`update rooms set phase_ends_at = now() - interval '5 seconds' where code = ${r.code}`;
+    await db().execute(sql`update rooms set phase_ends_at = now() - interval '5 seconds' where code = ${r.code}`);
     s = await rooms.getRoomState(guest, r.code);
     expect(s.phase).toBe("reveal");
     expect(s.reveal!.results.every((x) => x.points === 0)).toBe(true);

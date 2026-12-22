@@ -13,6 +13,7 @@
     "db:seed": "node --experimental-strip-types scripts/seed.ts"
   },
   "dependencies": {
+    "drizzle-orm": "^0.45.4",
     "next": "^16.5.3",
     "postgres": "^4.3.0",
     "react": "^19.3.1",

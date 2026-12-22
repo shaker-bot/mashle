@@ -1,14 +1,22 @@
+import { DrizzleQueryError } from "drizzle-orm/errors";
+
 export class AppError extends Error {
   constructor(public status: number, message: string) {
     super(message);
   }
 }
 
+/** Drizzle wraps a database error in one of its own, whose message includes the query's values. This is the original. */
+export function originalError(err: unknown): unknown {
+  return err instanceof DrizzleQueryError && err.cause ? err.cause : err;
+}
+
 /**
  * Turns a setup problem (missing variable, unreachable or misconfigured database) into a plain hint, so whoever
  * deployed the site can see what to fix. The hints never include the connection string or other secrets.
  */
-export function setupHint(err: unknown): string | null {
+export function setupHint(error: unknown): string | null {
+  const err = originalError(error);
   const e = err as { code?: string; message?: string };
   const msg = e?.message ?? "";
   if (msg.includes("DATABASE_URL is not set")) return "DATABASE_URL isn't set on the server. Add it and redeploy.";
@@ -42,7 +50,7 @@ export function setupHint(err: unknown): string | null {
 
 export function errorResponse(err: unknown): Response {
   if (err instanceof AppError) return Response.json({ error: err.message }, { status: err.status });
-  console.error(err);
+  console.error(originalError(err));
   const hint = setupHint(err);
   return Response.json({ error: hint ? `Server setup problem: ${hint}` : "Something went wrong. Try again." }, { status: 500 });
 }

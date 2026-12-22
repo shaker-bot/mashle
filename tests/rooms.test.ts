@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { beforeAll, afterAll, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 
@@ -12,15 +13,15 @@ const create = (over: Record<string, unknown> = {}) =>
   rooms.createRoom({ name: "Host", password: "hunter22", mode: "krillion", rounds: 6, ...over });
 
 beforeAll(async () => {
-  await db().unsafe(readFileSync("db/schema.sql", "utf8"));
-  await db()`truncate rooms, players, join_attempts, answers cascade`;
+  await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+  await db().execute(sql`truncate rooms, players, join_attempts, answers cascade`);
   const { syncModePack } = await import("@/lib/packs");
   const { parseKrillionPack } = await import("@/lib/modes/krillion-pack");
   await syncModePack(db(), "krillion", parseKrillionPack(readFileSync("data/krillion.txt", "utf8")).map((c) => ({ ...c })));
   await syncModePack(db(), "chainle", JSON.parse(readFileSync("data/chainle.json", "utf8")));
 });
 afterAll(async () => {
-  await db().end();
+  await db().$client.end();
 });
 
 describe("rooms", () => {
@@ -95,7 +96,7 @@ describe("rooms", () => {
     const s = await rooms.getRoomState(readToken(j.token), r.code);
     expect(s.you.isHost).toBe(true);
     await rooms.leaveRoom(readToken(j.token), r.code);
-    const [{ n }] = await db()`select count(*)::int as n from rooms where code = ${r.code}`;
+    const [{ n }] = await db().execute(sql`select count(*)::int as n from rooms where code = ${r.code}`);
     expect(n).toBe(0);
   });
 
@@ -119,7 +120,7 @@ describe("krillion game flow", () => {
     let s = await rooms.getRoomState(guest, r.code);
     expect(s.phase).toBe("playing");
     expect(typeof s.round?.prompt.clue).toBe("string");
-    const [{ plan }] = await db()`select plan from rooms where code = ${r.code}`;
+    const [{ plan }] = await db().execute<{ plan: string[] }>(sql`select plan from rooms where code = ${r.code}`);
     expect(plan).toHaveLength(6);
 
     await rooms.answer(host, r.code, { round: 1, answer: "zzzz not an answer" });
@@ -148,7 +149,7 @@ describe("krillion game flow", () => {
 
     // A deadline passing with nobody answering still ends the round.
     for (let round = 2; round <= 6; round++) {
-      await db()`update rooms set phase_ends_at = now() - interval '1 second' where code = ${r.code}`;
+      await db().execute(sql`update rooms set phase_ends_at = now() - interval '1 second' where code = ${r.code}`);
       s = await rooms.getRoomState(guest, r.code);
       expect([s.phase, s.currentRound]).toEqual(["reveal", round]);
       await rooms.nextRound(host, r.code);
@@ -166,7 +167,7 @@ describe("krillion game flow", () => {
     const r = await create();
     const host = readToken(r.token);
     await rooms.startGame(host, r.code);
-    const [{ plan }] = await db()`select plan from rooms where code = ${r.code}`;
+    const [{ plan }] = await db().execute<{ plan: string[] }>(sql`select plan from rooms where code = ${r.code}`);
     const { parseKrillionPack } = await import("@/lib/modes/krillion-pack");
     const pack = parseKrillionPack(readFileSync("data/krillion.txt", "utf8"));
     const clue = pack.find((c) => c.id === plan[0])!;

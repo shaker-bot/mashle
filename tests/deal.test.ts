@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import type { Mode } from "@/lib/game";
@@ -13,7 +14,7 @@ const { syncModePack } = await import("@/lib/packs");
 const rooms = await import("@/lib/rooms");
 const { readToken } = await import("@/lib/auth");
 
-const deal = (mode: Mode, n: number) => db().begin((tx) => dealItems(tx, mode, n));
+const deal = (mode: Mode, n: number) => db().transaction((tx) => dealItems(tx, mode, n));
 const word = (id: string): PackItem => ({ id, word: id, pos: "noun", definition: "x" });
 const words = (n: number) => Array.from({ length: n }, (_, i) => word(`w${i}`));
 
@@ -35,15 +36,15 @@ const packs: Record<string, PackItem[]> = {
 };
 
 beforeAll(async () => {
-  await db().unsafe(readFileSync("db/schema.sql", "utf8"));
+  await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
 });
 beforeEach(async () => {
-  await db()`truncate used_items, pack_items`;
-  for (const [mode, items] of Object.entries(packs)) await syncModePack(db(), mode, items);
+  await db().execute(sql`truncate used_items, pack_items`);
+  for (const [mode, items] of Object.entries(packs) as [Mode, PackItem[]][]) await syncModePack(db(), mode, items);
 });
 afterAll(async () => {
-  await db()`truncate used_items, pack_items`;
-  await db().end();
+  await db().execute(sql`truncate used_items, pack_items`);
+  await db().$client.end();
 });
 
 describe("dealing questions", () => {
@@ -90,13 +91,13 @@ describe("dealing questions", () => {
   it("resets one mode without touching the others", async () => {
     await deal("fakedef", 6);
     await deal("herd", 6);
-    await db().begin((tx) => resetUsed(tx, "fakedef"));
+    await db().transaction((tx) => resetUsed(tx, "fakedef"));
     const c = await questionCounts(db());
     expect([c.fakedef.unused, c.herd.unused]).toEqual([20, 19]);
   });
 
   it("doesn't use anything up when starting a game fails", async () => {
-    await expect(db().begin(async (tx) => { await dealItems(tx, "herd", 6); throw new Error("nope"); })).rejects.toThrow("nope");
+    await expect(db().transaction(async (tx) => { await dealItems(tx, "herd", 6); throw new Error("nope"); })).rejects.toThrow("nope");
     expect((await questionCounts(db())).herd.unused).toBe(25);
   });
 });
@@ -118,7 +119,7 @@ describe("in a room", () => {
   it("starts many rooms at once without running out of connections", async () => {
     const made = await Promise.all(Array.from({ length: 8 }, () => rooms.createRoom({ name: "Host", password: "hunter22", mode: "herd", rounds: 6 })));
     await Promise.all(made.map((r) => rooms.startGame(readToken(r.token), r.code)));
-    const rows = await db()<{ plan: string[] }[]>`select plan from rooms where code = any(${made.map((r) => r.code)})`;
+    const rows = await db().execute<{ plan: string[] }>(sql`select plan from rooms where code = any(${sql.param(made.map((r) => r.code))})`);
     expect(rows.every((r) => new Set(r.plan).size === 6)).toBe(true);
   });
 });

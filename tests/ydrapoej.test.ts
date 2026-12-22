@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import { answerKey } from "@/lib/text";
@@ -191,13 +192,13 @@ describe("rooms", async () => {
   const { readToken } = await import("@/lib/auth");
 
   beforeAll(async () => {
-    await db().unsafe(readFileSync("db/schema.sql", "utf8"));
+    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
     await syncModePack(db(), "ydrapoej", boards.map((b) => ({ ...b })));
-    await db()`delete from used_items where mode = 'ydrapoej'`;
+    await db().execute(sql`delete from used_items where mode = 'ydrapoej'`);
   });
   afterAll(async () => {
-    await db()`delete from pack_items where mode = 'ydrapoej'`;
-    await db().end();
+    await db().execute(sql`delete from pack_items where mode = 'ydrapoej'`);
+    await db().$client.end();
   });
 
   async function room() {
@@ -230,10 +231,10 @@ describe("rooms", async () => {
   it("gives simultaneous buzzes to exactly one player", async () => {
     const { code, host, guest } = await room();
     const s = await y.ydraAct(host, code, { type: "start" });
-    await db()`update ydrapoej_games set state = jsonb_set(state, '{boards,0,doubles}', '[]') where room_code = ${code}`;
+    await db().execute(sql`update ydrapoej_games set state = jsonb_set(state, '{boards,0,doubles}', '[]') where room_code = ${code}`);
     const picker = s.game!.picker === host!.player ? host : guest;
     await y.ydraAct(picker, code, { type: "pick", c: 0, r: 0 });
-    await db()`update ydrapoej_games set state = jsonb_set(state, '{live,openAt}', '0') where room_code = ${code}`;
+    await db().execute(sql`update ydrapoej_games set state = jsonb_set(state, '{live,openAt}', '0') where room_code = ${code}`);
     const [a, b] = await Promise.all([host, guest].map((p) => y.ydraAct(p, code, { type: "buzz" })));
     expect(a.game!.step).toBe("answer");
     expect(a.game!.live!.buzzed).toBe(b.game!.live!.buzzed);
@@ -249,7 +250,7 @@ describe("rooms", async () => {
   });
 
   it("deals every board once before repeating", async () => {
-    await db()`delete from used_items where mode = 'ydrapoej'`;
+    await db().execute(sql`delete from used_items where mode = 'ydrapoej'`);
     const seen = new Set<string>();
     for (let i = 0; i < boards.length; i++) {
       const { code, host } = await room();

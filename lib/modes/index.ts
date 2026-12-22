@@ -1,3 +1,5 @@
+import { and, eq, sql } from "drizzle-orm";
+import { packItems } from "../schema";
 import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainlePuzzle } from "./chainle";
 import type { Mode } from "../game";
 import { answerKey } from "../text";
@@ -31,9 +33,9 @@ const krillion: ModeEngine = {
 };
 
 const chainle: ModeEngine = {
-  pool: async (sql) => {
-    const rows = await sql<{ id: string; clues: string[] }[]>`
-      select id, data->'clues' as clues from pack_items where mode = 'chainle' and active`;
+  pool: async (conn) => {
+    const rows = await conn.select({ id: packItems.id, clues: sql<string[]>`${packItems.data}->'clues'` }).from(packItems)
+      .where(and(eq(packItems.mode, "chainle"), eq(packItems.active, true)));
     return rows.map((r) => ({ id: r.id, group: kindOf(r) }));
   },
   plan: (items, n) => pickMix(items, roundMix(n)),

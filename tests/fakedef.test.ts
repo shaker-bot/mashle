@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import type { Submission } from "@/lib/modes/shared";
@@ -152,12 +153,12 @@ describe("fake definitions: a game through the rooms API", async () => {
   const { syncModePack } = await import("@/lib/packs");
 
   beforeAll(async () => {
-    await db().unsafe(readFileSync("db/schema.sql", "utf8"));
-    await db()`truncate rooms, players, join_attempts, answers, moves cascade`;
+    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    await db().execute(sql`truncate rooms, players, join_attempts, answers, moves cascade`);
     await syncModePack(db(), "fakedef", PACK);
   });
   afterAll(async () => {
-    await db().end();
+    await db().$client.end();
   });
 
   async function setup() {
@@ -167,7 +168,7 @@ describe("fake definitions: a game through the rooms API", async () => {
     const bo = readToken((await rooms.joinRoom(r.code, { name: "Bo", password: "hunter22" })).token)!;
     await rooms.startGame(host, r.code);
     // Deal a known word for every round.
-    await db()`update rooms set plan = ${db().json(Array(6).fill("gongoozler"))} where code = ${r.code}`;
+    await db().execute(sql`update rooms set plan = ${JSON.stringify(Array(6).fill("gongoozler"))}::jsonb where code = ${r.code}`);
     return { code: r.code, host, ana, bo };
   }
 
@@ -230,14 +231,14 @@ describe("fake definitions: a game through the rooms API", async () => {
   it("moves through both stages on the timer when nobody acts", async () => {
     const { code, host, bo } = await setup();
     await rooms.answer(host, code, { round: 1, answer: "A shitty kind of hat" });
-    await db()`update rooms set phase_ends_at = now() - interval '1 second' where code = ${code}`;
+    await db().execute(sql`update rooms set phase_ends_at = now() - interval '1 second' where code = ${code}`);
     let s = await rooms.getRoomState(bo, code);
     expect([s.phase, s.currentRound, s.round?.stage]).toEqual(["playing", 1, 1]);
     const ballot = s.round!.mine.ballot as { id: string; text: string }[];
     expect(ballot.map((o) => o.text)).toContain("A ****** kind of hat.");
     await rooms.move(bo, code, { round: 1, stage: 1, input: ballot.find((o) => o.text.includes("hat"))!.id });
 
-    await db()`update rooms set phase_ends_at = now() - interval '1 second' where code = ${code}`;
+    await db().execute(sql`update rooms set phase_ends_at = now() - interval '1 second' where code = ${code}`);
     s = await rooms.getRoomState(bo, code);
     expect([s.phase, s.currentRound]).toEqual(["reveal", 1]);
     expect(Object.fromEntries(s.players.map((p) => [p.name, p.score]))).toEqual({ Host: 250, Ana: 0, Bo: 0 });

@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { readFileSync, statSync } from "node:fs";
 import type { HotColdItem } from "@/lib/modes/hotcold-core";
@@ -112,12 +113,12 @@ describe("hot & cold pack", () => {
 
 describe("hot & cold game", () => {
   beforeAll(async () => {
-    await db().unsafe(readFileSync("db/schema.sql", "utf8"));
+    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
     const { syncModePack } = await import("@/lib/packs");
     await syncModePack(db(), "hotcold", pack);
   });
   afterAll(async () => {
-    await db().end();
+    await db().$client.end();
   });
 
   it("plays a round of private guesses, ends when everyone is done, and reveals", async () => {
@@ -126,11 +127,11 @@ describe("hot & cold game", () => {
     const j = await rooms.joinRoom(r.code, { name: "Ana", password: "hunter22" });
     const guest = readToken(j.token);
     await rooms.startGame(host, r.code);
-    const [{ plan }] = await db()`select plan from rooms where code = ${r.code}`;
+    const [{ plan }] = await db().execute<{ plan: string[] }>(sql`select plan from rooms where code = ${r.code}`);
     expect(plan).toHaveLength(6);
     plan[0] = "pancake";
     plan[1] = "lion";
-    await db()`update rooms set plan = ${db().json(plan)} where code = ${r.code}`;
+    await db().execute(sql`update rooms set plan = ${JSON.stringify(plan)}::jsonb where code = ${r.code}`);
 
     let s = await rooms.getRoomState(guest, r.code);
     expect(s.round?.prompt).toEqual({ category: "Food or drink", guesses: MAX_GUESSES });
@@ -175,7 +176,7 @@ describe("hot & cold game", () => {
     await rooms.nextRound(host, r.code);
     await rooms.move(host, r.code, { round: 2, stage: 0, input: "tiger" });
     await rooms.move(host, r.code, { round: 2, stage: 0, input: "piano" });
-    await db()`update rooms set phase_ends_at = now() - interval '3 seconds' where code = ${r.code}`;
+    await db().execute(sql`update rooms set phase_ends_at = now() - interval '3 seconds' where code = ${r.code}`);
     await expect(rooms.move(guest, r.code, { round: 2, stage: 0, input: "cat" })).rejects.toThrow(/Time's up/);
     s = await rooms.getRoomState(host, r.code);
     expect([s.phase, s.currentRound]).toEqual(["reveal", 2]);

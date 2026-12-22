@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { buildIndex, groupKeys, herdKey, knownGroup, scoreHerd, type HerdCommon, type HerdItem } from "@/lib/modes/herd-match";
@@ -122,13 +123,13 @@ describe("herd game flow", () => {
   let db: typeof import("@/lib/db").db;
   beforeAll(async () => {
     ({ db } = await import("@/lib/db"));
-    await db().unsafe(readFileSync("db/schema.sql", "utf8"));
-    await db()`truncate rooms, players, join_attempts, answers cascade`;
+    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    await db().execute(sql`truncate rooms, players, join_attempts, answers cascade`);
     const { syncModePack } = await import("@/lib/packs");
     await syncModePack(db(), "herd", PACK);
   });
   afterAll(async () => {
-    await db().end();
+    await db().$client.end();
   });
 
   it("plays a round end to end: groups, scores and reveal", async () => {
@@ -142,7 +143,7 @@ describe("herd game flow", () => {
 
     let s = await rooms.getRoomState(ana, r.code);
     expect(s.phase).toBe("playing");
-    const [{ plan }] = await db()`select plan from rooms where code = ${r.code}`;
+    const [{ plan }] = await db().execute<{ plan: string[] }>(sql`select plan from rooms where code = ${r.code}`);
     expect(plan).toHaveLength(6);
     expect(new Set(plan).size).toBe(6);
     expect(plan.some((id: string) => id.startsWith("_"))).toBe(false);
@@ -170,7 +171,7 @@ describe("herd game flow", () => {
     // Next round: a blank (time runs out) scores nothing and doesn't form a group.
     await rooms.nextRound(host, r.code);
     await rooms.answer(host, r.code, { round: 2, answer: "anything" });
-    await db()`update rooms set phase_ends_at = now() - interval '1 second' where code = ${r.code}`;
+    await db().execute(sql`update rooms set phase_ends_at = now() - interval '1 second' where code = ${r.code}`);
     s = await rooms.getRoomState(host, r.code);
     expect([s.phase, s.currentRound]).toEqual(["reveal", 2]);
     expect((s.reveal!.extra.groups as unknown[]).length).toBe(1);
