@@ -52,10 +52,10 @@ create table if not exists answers (
 -- Step 5: more modes, rounds with more than one stage (a vote), and moves made during a round.
 -- Only rewrites the mode check when it's out of date, so a cold start doesn't lock the rooms table.
 do $$ begin
-  if coalesce((select pg_get_constraintdef(oid) from pg_constraint where conname = 'rooms_mode_check'), '') not like '%fakedef%' then
+  if coalesce((select pg_get_constraintdef(oid) from pg_constraint where conname = 'rooms_mode_check'), '') not like '%ydrapoej%' then
     alter table rooms drop constraint if exists rooms_mode_check;
     alter table rooms add constraint rooms_mode_check
-      check (mode in ('krillion', 'chainle', 'hotcold', 'herd', 'ladder', 'fakedef'));
+      check (mode in ('krillion', 'chainle', 'hotcold', 'herd', 'ladder', 'fakedef', 'ydrapoej'));
   end if;
 end $$;
 alter table rooms add column if not exists stage int not null default 0;
@@ -98,6 +98,14 @@ create table if not exists used_items (
   primary key (mode, id)
 );
 
+-- Step 7: Ydrapoej, a quiz board game with its own page. It uses the same rooms and players; its settings and the whole
+-- game in progress (null in the lobby) are kept here as JSON. See lib/ydrapoej.
+create table if not exists ydrapoej_games (
+  room_code   text primary key references rooms(code) on delete cascade,
+  settings    jsonb not null,
+  state       jsonb
+);
+
 -- Supabase serves the public schema through its web API to anyone holding the project's anon key.
 -- With row-level security on and no policies, that API sees nothing; the app connects as the table
 -- owner, which isn't affected.
@@ -108,3 +116,4 @@ alter table answers enable row level security;
 alter table moves enable row level security;
 alter table pack_items enable row level security;
 alter table used_items enable row level security;
+alter table ydrapoej_games enable row level security;

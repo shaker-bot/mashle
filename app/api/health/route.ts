@@ -1,6 +1,7 @@
 import { db, ensureSchema } from "@/lib/db";
 import { questionCounts } from "@/lib/deal";
 import { setupHint } from "@/lib/errors";
+import { YDRAPOEJ } from "@/lib/rooms";
 import { MODES, MODE_NAMES, type Mode } from "@/lib/game";
 
 export const dynamic = "force-dynamic";
@@ -31,11 +32,14 @@ export async function GET() {
         return [m, { name: MODE_NAMES[m], ready: available > 0, available, unused, of: ITEM_KIND[m] }];
       }),
     );
+    const [{ boards }] = await db()<{ boards: number }[]>`select count(*)::int as boards from pack_items where mode = ${YDRAPOEJ} and active`;
     const empty = MODES.filter((m) => !counts[m].total).map((m) => MODE_NAMES[m]);
+    if (!boards) empty.push("Ydrapoej");
     const body = {
       ok: empty.length === 0,
       database: "connected",
       modes,
+      ydrapoej: { ready: boards > 0, boards },
       ...(empty.length ? { problem: `No content loaded for ${empty.join(", ")}. Run npm run db:seed.` } : {}),
     };
     return Response.json(body, { status: empty.length ? 503 : 200, headers: noStore });

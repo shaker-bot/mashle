@@ -4,7 +4,10 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { api, rememberName, rememberedName, saveSession } from "@/lib/client";
 
-export function JoinForm({ fixedCode, onJoined }: { fixedCode?: string; onJoined?: () => void }) {
+const PATHS = { words: "/room", ydrapoej: "/ydrapoej" };
+
+/** Joins a room of either kind, then goes to that kind's page. `kind` is the page the form is on. */
+export function JoinForm({ fixedCode, onJoined, kind = "words" }: { fixedCode?: string; onJoined?: () => void; kind?: keyof typeof PATHS }) {
   const router = useRouter();
   const [code, setCode] = useState(fixedCode ?? "");
   const [name, setName] = useState("");
@@ -20,13 +23,13 @@ export function JoinForm({ fixedCode, onJoined }: { fixedCode?: string; onJoined
     setError("");
     const clean = code.trim().toUpperCase();
     try {
-      const r = await api<{ code: string; playerId: string; token: string }>(`/api/rooms/${encodeURIComponent(clean)}/join`, {
+      const r = await api<{ code: string; kind: keyof typeof PATHS; playerId: string; token: string }>(`/api/rooms/${encodeURIComponent(clean)}/join`, {
         body: { name, password },
       });
       rememberName(name.trim());
       saveSession(r.code, { token: r.token, playerId: r.playerId });
-      if (onJoined) onJoined();
-      else router.push(`/room/${r.code}`);
+      if (onJoined && r.kind === kind) onJoined();
+      else router.push(`${PATHS[r.kind]}/${r.code}`);
     } catch (err) {
       setError((err as Error).message);
     } finally {

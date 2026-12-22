@@ -3,9 +3,10 @@
 //
 // With --if-configured it skips quietly when DATABASE_URL isn't set, and on Vercel it only runs for
 // production builds, so a preview build of a branch can't overwrite the live clues.
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import postgres from "postgres";
 import { parseKrillionPack } from "../lib/modes/krillion-pack.ts";
+import { parseBoards } from "../lib/ydrapoej/pack.ts";
 import { copyOldTables, syncModePack, type PackItem } from "../lib/packs.ts";
 
 const optional = process.argv.includes("--if-configured");
@@ -34,6 +35,11 @@ const PACKS: Record<string, () => PackItem[]> = {
   herd: () => json("data/packs/herd.json"),
   ladder: () => json("data/packs/ladder.json"),
   fakedef: () => json("data/packs/fakedef.json"),
+  ydrapoej: () =>
+    readdirSync(new URL("../data/ydrapoej/", import.meta.url))
+      .filter((f) => f.endsWith(".txt"))
+      .sort()
+      .flatMap((f) => parseBoards(read(`data/ydrapoej/${f}`)).map((b) => ({ ...b }))),
 };
 
 const sql = postgres(url, { prepare: false, max: 1, onnotice: () => {} });

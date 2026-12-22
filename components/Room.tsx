@@ -24,11 +24,12 @@ export function Room({ code }: { code: string }) {
 
   // A session the server no longer accepts (removed, room closed) sends you back to the join form.
   useEffect(() => {
+    if (error?.status === 421) router.replace(`/ydrapoej/${code}`);
     if (error && (error.status === 401 || error.status === 404)) {
       clearSession(code);
       setToken(null);
     }
-  }, [error, code]);
+  }, [error, code, router]);
 
   if (!checked) return null;
 

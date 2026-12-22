@@ -15,6 +15,20 @@ The app creates its tables on the first request (from `db/schema.sql`). The clue
 so load them once with `DATABASE_URL=... npm run db:seed` (safe to rerun after editing the packs).
 Tests (`npm test`) need a Postgres at `DATABASE_URL` (defaults to `postgres://mashle:mashle@localhost:5432/mashle`).
 
+## Ydrapoej
+
+A quiz board game for the same private rooms, on its own page at `/ydrapoej` (linked from the home page). Players pick
+clues from a 6 by 5 board, race to buzz in, find Daily Doubles and bet on a Final. The host chooses one or two boards,
+by name or at random from those not played yet.
+
+- The rules are plain functions over a JSON state in `lib/ydrapoej/game.ts`; `lib/ydrapoej/rooms.ts` stores that state in
+  `ydrapoej_games` and locks the room around each change, so two buzzes can't both win. Buzzers unlock at a time sent out
+  in advance, so slower polling doesn't put anyone behind.
+- Boards are text files in `data/ydrapoej/` (format at the top of `lib/ydrapoej/pack.ts`; checked clues and their sources are in
+  `data/ydrapoej-sources.md`), seeded into `pack_items` like
+  every other game's content. Boards marked `show` use the categories and facts of past broadcast games with clues
+  written in our own words; don't paste in clue text from the show.
+
 ## Deploy on Vercel
 
 1. Create a free project at supabase.com. Pick the region closest to you, and note the database password.
