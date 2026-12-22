@@ -7020,3 +7020,1011 @@
 3: bestsellers, children's section, maps, journals, puzzles
 4: author signing, gift cards, posters, a bargain bin, a bookshop cat
 5: a story time, a first edition, a staff pick, a rare book, a used book, an audiobook, a book club, a poetry corner
+
+# ---- Bible ----
+
+## A book of the Old Testament
+1: genesis, exodus, psalms, proverbs
+2: leviticus, numbers, deuteronomy, job, isaiah, daniel, ruth, joshua, judges
+3: jeremiah, ezekiel, esther, ecclesiastes, jonah, song of solomon | song of songs, first samuel | 1 samuel | samuel, first kings | 1 kings | kings
+4: lamentations, nehemiah, ezra, hosea, joel, amos, micah, malachi, zechariah, first chronicles | 1 chronicles | chronicles, second samuel | 2 samuel, second kings | 2 kings
+5: obadiah, nahum, habakkuk, zephaniah, haggai, second chronicles | 2 chronicles
+
+## A book of the New Testament
+1: matthew | gospel of matthew, mark | gospel of mark, luke | gospel of luke, john | gospel of john
+2: acts | acts of the apostles, romans, revelation | book of revelation, corinthians | 1 corinthians | first corinthians
+3: galatians, ephesians, hebrews, james, philippians, second corinthians | 2 corinthians
+4: colossians, thessalonians | 1 thessalonians | first thessalonians, timothy | 1 timothy | first timothy, peter | 1 peter | first peter, titus, first john | 1 john
+5: philemon, jude, second thessalonians | 2 thessalonians, second timothy | 2 timothy, second peter | 2 peter, second john | 2 john, third john | 3 john
+
+## A woman in the Bible
+1: mary, eve, mary magdalene
+2: sarah | sarai, ruth, esther, rachel, delilah, martha, rebekah | rebecca
+3: leah, miriam, hannah, naomi, bathsheba, elizabeth, deborah, jezebel, abigail
+4: hagar, rahab, priscilla, lydia, dinah, tamar, anna, michal, sapphira, salome, zipporah
+5: jael, huldah, dorcas | tabitha, jochebed, bilhah, zilpah, orpah, vashti, peninnah, abishag, rhoda, phoebe | phebe, eunice, lois, athaliah, rizpah, keturah, joanna, susanna
+
+## A king in the Bible
+1: david, solomon, herod | herod the great
+2: saul, nebuchadnezzar, pharaoh, darius
+3: ahab, hezekiah, josiah, cyrus, ahasuerus | xerxes, belshazzar
+4: jeroboam, rehoboam, jehu, asa, jehoshaphat, manasseh, agrippa | herod agrippa, melchizedek, uzziah | azariah, artaxerxes
+5: omri, sennacherib, zedekiah, ahaz, joash | jehoash, jotham, amaziah, abimelech, balak, jehoiakim, jehoiachin, hoshea, pekah, zimri, og, sihon, agag, hiram, baasha, nadab, amon
+
+## A prophet in the Bible
+1: moses, elijah, isaiah, daniel
+2: jeremiah, ezekiel, jonah, samuel, elisha
+3: john the baptist, nathan, amos, hosea, micah, joel, malachi, miriam, deborah
+4: habakkuk, zechariah, obadiah, nahum, haggai, zephaniah, anna, balaam
+5: huldah, agabus, ahijah, gad, micaiah, iddo, shemaiah, hanani, oded, jehu, enoch, azariah, urijah | uriah
+
+## One of the twelve apostles, or another early follower of Jesus
+1: peter | simon peter | simon, john, judas | judas iscariot, matthew | levi
+2: james, andrew, thomas | doubting thomas, paul | saul, mary magdalene
+3: philip, bartholomew | nathanael, mark | john mark, luke, stephen, martha, lazarus
+4: thaddaeus | thaddeus | jude, simon the zealot, matthias, barnabas, timothy, silas, nicodemus, joseph of arimathea
+5: james the less | james son of alphaeus, cleopas, joanna, susanna, salome, titus, priscilla, aquila, apollos, philemon, onesimus, ananias
+
+## An animal mentioned in the Bible
+1: lamb | sheep, lion, donkey | ass, dove, snake | serpent
+2: fish, whale, camel, goat, pig | swine, raven, ram, calf | golden calf
+3: bear, wolf, eagle, ox, horse, frog, locust, dog, fox, deer | hart, lice, sparrow
+4: ant, bee, leopard, scorpion, quail, ostrich, peacock, mule, spider, hen, worm, owl, bull, moth, grasshopper
+5: behemoth, leviathan, coney | rock badger, ape, pelican, stork, hornet, flea, gazelle | roe, lizard, crane, swallow, cormorant, chameleon, wild boar | boar, heron, tortoise, vulture, bat, weasel
+
+## A place in the Bible
+1: bethlehem, jerusalem, egypt, garden of eden | eden, nazareth
+2: jericho, galilee, babylon, sodom, gomorrah, israel, red sea, judea | judaea | judah, mount sinai | sinai
+3: canaan, jordan river | jordan, damascus, samaria, rome, nineveh, corinth, bethany, calvary | golgotha, gethsemane | garden of gethsemane, mount ararat | ararat, ephesus
+4: capernaum, antioch, hebron, bethel, tyre, sidon, tarsus, patmos, cana, mount carmel | carmel, dead sea | salt sea, philippi, ur, bethesda, gaza, mount of olives, athens, assyria
+5: shiloh, beersheba, thessalonica, emmaus, gilgal, joppa, caesarea, haran, nod | land of nod, tarshish, goshen, moab, gath, bethsaida, smyrna, laodicea, pergamos | pergamum, sardis, philadelphia, thyatira, malta | melita, colossae, berea, endor
+
+## A thing or person in the story of Noah's Ark
+1: ark | noahs ark, noah, animals | two of every animal, flood, rain
+2: dove, rainbow, olive branch | olive leaf, water, forty days | 40 days | forty days and forty nights, wood
+3: raven, mountain | mount ararat | ararat, noahs wife, sons | noahs sons, window, door
+4: gopher wood, shem, ham, japheth, pitch, covenant, altar
+5: cubits, three decks | three stories, clean animals, sons wives, wickedness, vineyard, seven pairs
+
+## Something in the Christmas story
+1: baby jesus | jesus, mary, joseph, star | star of bethlehem, manger, three wise men | wise men | magi | three kings
+2: shepherds, angel, gold, stable, bethlehem, donkey, inn, sheep
+3: frankincense, myrrh, innkeeper, king herod | herod, gabriel, swaddling clothes, camels, no room at the inn
+4: census, nazareth, flight to egypt | egypt, caesar augustus | augustus, a dream, hay | straw
+5: heavenly host, elizabeth, zechariah | zacharias, simeon, anna, quirinius | cyrenius, house of david, the east
+
+## A fruit, plant or crop in the Bible
+1: grape | vine, fig, apple, wheat, olive | olive tree
+2: palm | palm tree, lily, corn, mustard seed | mustard, barley, burning bush, pomegranate
+3: date, cedar | cedar of lebanon, thorns | thorn bush | thistle, rose | rose of sharon, reed | bulrushes, almond, lentil, oak
+4: hyssop, myrrh, frankincense, cinnamon, melon, cucumber, onion, garlic, leek, mint, flax, gourd, sycamore | sycamore fig, willow
+5: mandrake, coriander, cumin | cummin, dill | anise, saffron, spikenard, aloe, myrtle, wormwood, tares | weeds, papyrus, juniper, balm, rue, bean, millet, cypress, acacia | shittim, fitches
+
+## A miracle in the Bible
+1: walking on water, parting the red sea | parting of the red sea | red sea, turning water into wine | water into wine, resurrection | jesus rising from the dead
+2: feeding the five thousand | feeding the 5000 | loaves and fishes, raising lazarus | lazarus, healing the blind | healing a blind man, burning bush, virgin birth
+3: calming the storm, manna | manna from heaven, healing the sick, ten plagues | plagues of egypt, daniel in the lions den | daniel and the lions, jonah and the whale | jonah, healing a leper | healing the lepers | healing lepers
+4: the great catch of fish | catch of fish | miraculous catch of fish, water from a rock | water from the rock, fiery furnace | shadrach meshach and abednego, sun standing still | the sun stood still, walls of jericho | walls of jericho falling, raising jairus daughter | jairus daughter, elijah and the ravens | ravens feeding elijah
+5: floating axe head | floating ax head, talking donkey | balaams donkey, widows oil, naaman healed | healing of naaman | naaman, aarons rod | aarons staff, coin in the fishs mouth, withered fig tree | cursing the fig tree, healing malchus ear | healing an ear, healing the paralytic | healing the paralyzed man, handwriting on the wall | writing on the wall, chariot of fire | elijah taken to heaven, casting out demons
+
+## A parable, teaching or saying of Jesus
+1: good samaritan, prodigal son | the lost son, love your neighbor | love thy neighbor | love your neighbour, golden rule | do unto others
+2: lost sheep, mustard seed, turn the other cheek, lords prayer | our father, sermon on the mount, the sower | parable of the sower
+3: beatitudes, love your enemies, lost coin, the talents, blessed are the meek, judge not | do not judge, salt of the earth, light of the world | i am the light of the world, wise and foolish builders | house on the rock
+4: ten virgins | wise and foolish virgins, camel through the eye of a needle | eye of a needle, pearl of great price | the pearl, wheat and tares | wheat and weeds | the weeds, rich fool, unforgiving servant | unmerciful servant, let him cast the first stone | cast the first stone, blessed are the peacemakers, rich man and lazarus, ask and you shall receive | ask and it shall be given
+5: workers in the vineyard | laborers in the vineyard, hidden treasure, fig tree | the barren fig tree, unjust steward | the shrewd manager, persistent widow | the unjust judge, the friend at midnight, wedding feast | the wedding banquet | the great banquet, pharisee and the tax collector, new wine in old wineskins, two sons, the leaven | yeast, render unto caesar
+
+## An object or symbol from a Bible story
+1: cross, ark | noahs ark, apple | forbidden fruit, ten commandments | stone tablets
+2: slingshot | sling | davids sling, crown of thorns, manger, bread, wine, coat of many colors | josephs coat, burning bush, rainbow, golden calf
+3: ark of the covenant, thirty pieces of silver | 30 pieces of silver, staff | moses staff | rod, trumpet, harp | davids harp, basket | moses basket, nails, fishing net | net, star, stone, oil lamp | lamp
+4: olive branch, jawbone of a donkey | jawbone, pillar of salt, tower of babel, manna, chariot of fire, goblet | cup | chalice, scroll, sword, tent peg, ladder | jacobs ladder
+5: fig leaf | fig leaves, menorah | golden lampstand, breastplate, fleece | gideons fleece, bronze serpent | brazen serpent, millstone, alabaster jar | alabaster box, urim and thummim, veil | temple curtain, ephod, censer, signet ring, cruse of oil, mantle | elijahs mantle, writing on the wall
+
+## A man in the Old Testament who wasn't a king
+1: adam, moses, noah, abraham | abram
+2: joseph, jacob, isaac, goliath, cain, abel, samson, jonah, daniel
+3: joshua, job, aaron, elijah, samuel, gideon, esau, isaiah, lot, jonathan
+4: boaz, elisha, methuselah, caleb, nehemiah, ezra, mordecai, absalom, ishmael, uriah, seth, enoch, benjamin, reuben
+5: haman, shadrach, meshach, abednego, naaman, jethro, laban, eli, potiphar, nimrod, korah, joab, abner, mephibosheth, jephthah, ehud, balaam, bezalel, nabal, barzillai, zerubbabel, ahithophel, lamech, terah, baruch, gehazi, obed, jesse
+
+## One of Jacob's sons, or another member of the family of Abraham
+1: joseph, abraham | abram, isaac, sarah | sarai
+2: jacob | israel, judah, benjamin, esau, rebekah | rebecca, rachel
+3: levi, reuben, simeon, leah, ishmael, lot
+4: dan, asher, gad, naphtali, issachar, zebulun, dinah, hagar, laban
+5: ephraim, manasseh, bilhah, zilpah, keturah, terah, bethuel, nahor, haran, perez | pharez, zerah | zarah, tamar, onan, midian
+
+## A job or role people had in the Bible
+1: shepherd, king, fisherman, carpenter, priest
+2: prophet, queen, tax collector | publican, soldier, farmer | sower, disciple | apostle, servant | slave
+3: judge, midwife, tentmaker, doctor | physician, innkeeper, scribe, governor, high priest, centurion, baker | pharaohs baker
+4: cupbearer | butler, potter, blacksmith | smith, musician | harpist, hunter, merchant | trader, beekeeper, builder | mason, spy, gardener, pharisee, shipbuilder
+5: silversmith, tanner, dyer | seller of purple, coppersmith, weaver, gatekeeper | doorkeeper, astrologer | magi, vinedresser, lawyer, jailer, steward, goldsmith, fuller, gleaner, watchman, charioteer, armor bearer | armour bearer, eunuch
+
+## A food or drink in the Bible
+1: bread | unleavened bread, wine, fish, milk, honey
+2: lamb, grapes, figs, olives, manna, water, apple | fruit, olive oil | oil
+3: wheat, barley, dates, pomegranate, quail, lentil stew | lentils | pottage, salt, cheese, vinegar, goat, eggs
+4: locusts, raisins, almonds, cucumbers, melons, onions, garlic, leeks, butter | curds, corn | roasted grain | parched corn, beef | fatted calf
+5: beans, cumin, mustard, mint, bitter herbs, pistachio | pistachio nuts, millet, coriander, cinnamon, dill, venison
+
+## A name from the Bible that people still use today
+1: mary, john, david, michael, sarah
+2: matthew, luke, mark, james, adam, peter, paul, daniel, joseph, elizabeth, rachel, noah, joshua, benjamin
+3: rebecca, hannah, samuel, thomas, andrew, jacob, simon, ruth, abigail, nathan, leah, gabriel, timothy, isaac, aaron, stephen, philip
+4: naomi, caleb, elijah, ethan, seth, levi, esther, martha, deborah, abraham, tabitha, priscilla, eve, delilah, lydia, silas, jesse, joel, tamar, eli, chloe
+5: jemima, dinah, miriam, phoebe, claudia, bethany, tobias, ezra, amos, gideon, reuben, dorcas, titus, julia, candace, eunice, lois, rhoda, damaris, ira, jared, asher
+
+## An everyday phrase that comes from the Bible or a Bible story
+1: good samaritan, an eye for an eye, david and goliath, forbidden fruit
+2: the writing on the wall, turn the other cheek, doubting thomas, prodigal son, by the skin of your teeth | skin of my teeth, go the extra mile, salt of the earth
+3: the blind leading the blind, a wolf in sheeps clothing, promised land, apple of my eye | apple of his eye, a drop in the bucket, ashes to ashes, scapegoat, cast the first stone, manna from heaven, land of milk and honey
+4: a leopard cant change its spots, fly in the ointment, at my wits end | wits end, pearls before swine, powers that be, patience of job, feet of clay, a thorn in the flesh | thorn in the side | thorn in my side, my brothers keeper, bite the dust, fall from grace | fallen from grace, sign of the times
+5: nothing new under the sun, eat drink and be merry, labor of love | labour of love, the love of money is the root of all evil | root of all evil, a house divided, reap what you sow | you reap what you sow, broken heart, the straight and narrow, from strength to strength, twinkling of an eye | in the twinkling of an eye, jonah, old as methuselah, burning bush, a little bird told me
+
+## Something mentioned in the creation story in Genesis
+1: light, adam, eve, animals, water
+2: sun, moon, stars, day, night, earth | land | dry land, darkness, tree, heaven | sky
+3: birds | fowl, fish, garden of eden | eden, serpent | snake, seventh day | day of rest | rest, plants | grass, man, sea, god
+4: rib, whales | sea creatures, tree of knowledge | tree of the knowledge of good and evil, tree of life, dust, cattle, breath of life, seeds, fruit
+5: firmament, the deep, creeping things, void, herbs, morning, evening, river, image of god, mist, pishon | pison, gihon, euphrates, tigris | hiddekel, gold, onyx
+
+## A musical instrument, song or piece of music with a Bible connection
+1: harp | lyre, trumpet, amazing grace, psalm, hallelujah chorus | hallelujah | messiah
+2: drum, flute | pipe, tambourine | timbrel, hallelujah by leonard cohen, silent night, away in a manger, lords prayer, joy to the world
+3: cymbals, horn, bells, go down moses, when the saints go marching in, he's got the whole world in his hands | hes got the whole world, jesus loves me, joshua fit the battle of jericho, o little town of bethlehem, song of solomon | song of songs, hark the herald angels sing
+4: shofar | rams horn, turn turn turn, swing low sweet chariot, by the rivers of babylon | rivers of babylon, psaltery, magnificat, the lord is my shepherd | psalm 23, we three kings, the first noel | the first nowell, this little light of mine
+5: lute, sistrum | sistra, dulcimer, song of moses, song of deborah, song of miriam, sackbut, cornet, viol, zither, nunc dimittis, elijah, israel in egypt, dem bones | dry bones, st matthew passion
+
+## A movie, musical or TV show based on the Bible
+1: the ten commandments, the prince of egypt, noah, the passion of the christ
+2: jesus christ superstar, joseph and the amazing technicolor dreamcoat | joseph, evan almighty, veggietales, the chosen, the nativity story | nativity
+3: ben-hur, exodus gods and kings | exodus, godspell, son of god, samson and delilah, jesus of nazareth
+4: the greatest story ever told, king of kings, david and bathsheba, the star, risen, the robe, the bible, left behind, superbook, one night with the king
+5: joseph king of dreams, the gospel according to st matthew | the gospel according to matthew, the miracle maker, children of eden, barabbas, mary magdalene, paul apostle of christ, house of david, year one, king david, esther and the king, the story of ruth, quo vadis, sodom and gomorrah
+
+## Something in the Bible that goes with a number
+1: three, twelve, seven, forty, ten commandments
+2: ten, twelve disciples | twelve apostles, forty days | forty days and nights, two, one, seven days | seven days of creation
+3: twelve tribes, ten plagues, three days, five thousand, five loaves, two fish, thirty pieces of silver, three wise men, four gospels, 666 | six hundred sixty six
+4: seventy times seven, sixty six books, 969 years | 969, seven churches, thirty, four horsemen, 144000, three denials, 5
+5: 153 fish | 153, ten lepers, seven seals, seven trumpets, five smooth stones, one hundred fifty psalms | 150 psalms, seventy elders, forty years, three hundred men | gideons 300, 120 years, 1000 years | one thousand years
+
+# ---- World history ----
+
+## An ancient city
+1: rome, athens, troy, pompeii, babylon
+2: sparta, carthage, alexandria, jerusalem, constantinople | byzantium, petra, thebes
+3: memphis, machu picchu, ur, nineveh, corinth, tenochtitlan, damascus, persepolis, chichen itza, tikal
+4: mycenae, knossos, uruk, ephesus, teotihuacan, mohenjo-daro, harappa, cuzco | cusco, jericho, angkor, delphi, syracuse, luxor, palmyra
+5: catalhoyuk, hattusa, tyre, sidon, susa, akkad | agade, eridu, assur | ashur, ctesiphon, antioch, herculaneum, palenque, copan, caral, xian | changan, pataliputra, taxila, great zimbabwe, sardis, pergamon | pergamum, byblos, ugarit, nippur, lagash, argos, miletus, halicarnassus, cahokia
+
+## An empire in history
+1: roman | rome, british | british empire, ottoman, mongol
+2: persian | persia, egyptian, russian, aztec, byzantine | eastern roman, spanish, inca | incan
+3: french | napoleonic, german, japanese, austro-hungarian | austrian, holy roman, portuguese, chinese, macedonian | alexanders empire | alexander the great, babylonian
+4: mughal, assyrian, qing, ming, mali, han, dutch, carolingian | frankish, brazilian, parthian, hittite, maurya | mauryan
+5: songhai, gupta, akkadian, achaemenid, seljuk, safavid, khmer, sassanid | sasanian, ghana, neo-assyrian, umayyad, abbasid, kushan, timurid, chola, majapahit, srivijaya, ethiopian, aksumite | aksum, oyo, ashanti | asante, comanche, qin, tang, song, yuan, bulgarian, serbian
+
+## A war in history
+1: world war ii | world war 2 | ww2 | second world war, world war i | world war 1 | ww1 | first world war | the great war, vietnam war | vietnam, american civil war | civil war | us civil war, revolutionary war | american revolution | american revolutionary war | war of independence
+2: cold war, korean war, trojan war, gulf war, war of 1812, hundred years war, spanish-american war
+3: napoleonic wars, crusades, iraq war, crimean war, boer war, seven years war | french and indian war, punic wars, wars of the roses, mexican-american war, thirty years war, peloponnesian war, falklands war, english civil war, spanish civil war
+4: six day war, franco-prussian war, opium wars, russo-japanese war, zulu war | anglo-zulu war, winter war, greco-persian wars | persian wars, war of the austrian succession, war of the spanish succession, yom kippur war, russian civil war, chinese civil war
+5: emu war | great emu war, war of jenkins ear, pig war, cod wars, sino-japanese war, boshin war, war of the triple alliance | paraguayan war, eighty years war, great northern war, football war | soccer war, balkan wars, gallic wars, chaco war, war of the pacific, social war, pastry war, bishops wars, barons war, aroostook war
+
+## A famous battle or siege
+1: gettysburg, waterloo, d-day | normandy, alamo, pearl harbor
+2: hastings, stalingrad, battle of the bulge | bulge, bunker hill, thermopylae, yorktown, midway, battle of britain
+3: somme, verdun, iwo jima, trafalgar, marathon, agincourt, antietam, dunkirk, gallipoli, little bighorn, saratoga, lexington and concord | lexington | concord, vicksburg, okinawa
+4: bannockburn, culloden, el alamein, austerlitz, bull run | manassas, salamis, cannae, guadalcanal, trenton, leningrad, borodino, bosworth | bosworth field, actium, monte cassino, passchendaele, shiloh, kursk
+5: crecy, poitiers, gaugamela, stirling bridge, naseby, plassey, zama, lepanto, tours, manzikert, ypres, jutland, leyte gulf, coral sea, hampton roads, marston moor, tsushima, sekigahara, isandlwana, rorkes drift, balaclava, issus, ain jalut, plains of abraham, orleans, granicus, plataea, vienna, chickamauga
+
+## An event in American history
+1: declaration of independence, civil war, moon landing | apollo 11, boston tea party, 9/11 | september 11
+2: great depression, pearl harbor, gold rush | california gold rush, louisiana purchase, world war ii | ww2, revolutionary war | american revolution, prohibition, civil rights movement, assassination of jfk | jfk assassination | kennedy assassination, vietnam war
+3: emancipation proclamation, watergate, lewis and clark expedition | lewis and clark, underground railroad, salem witch trials, trail of tears, assassination of abraham lincoln | lincoln assassination | assassination of lincoln, dust bowl, boston massacre, constitutional convention, stock market crash, womens suffrage | 19th amendment, cuban missile crisis, march on washington
+4: transcontinental railroad, war of 1812, alaska purchase | purchase of alaska, montgomery bus boycott, new deal, ellis island, homestead act, whiskey rebellion, mayflower landing | mayflower | pilgrims landing, harlem renaissance, great chicago fire, roaring twenties, spanish-american war, first flight | wright brothers flight, woodstock
+5: shays rebellion, xyz affair, dred scott decision | dred scott, bleeding kansas, triangle shirtwaist fire, stamp act, missouri compromise, hindenburg disaster, great san francisco earthquake | san francisco earthquake, pony express, seneca falls convention | seneca falls, bay of pigs, brown v board of education | brown versus board of education, monroe doctrine, teapot dome | teapot dome scandal, great migration, whitman massacre, scopes trial, iran hostage crisis, gadsden purchase, three mile island, gettysburg address
+
+## An event in European history
+1: world war ii | ww2, world war i | ww1, french revolution, renaissance, black death | bubonic plague | plague
+2: industrial revolution, fall of the berlin wall | berlin wall, russian revolution, holocaust, crusades, fall of rome | fall of the roman empire, brexit, battle of hastings | norman conquest
+3: magna carta | signing of the magna carta, reformation | protestant reformation, d-day, great fire of london, spanish inquisition, enlightenment, spanish armada, battle of waterloo | waterloo, chernobyl | chernobyl disaster, irish potato famine | great famine | potato famine, storming of the bastille | bastille day
+4: treaty of versailles, hundred years war, congress of vienna, wars of the roses, english civil war, spanish civil war, unification of germany | german unification, assassination of franz ferdinand | assassination of archduke franz ferdinand, unification of italy | italian unification, reign of terror, blitz, eruption of vesuvius | pompeii, maastricht treaty, reconquista
+5: peace of westphalia, glorious revolution, tulip mania, great schism, defenestration of prague, treaty of rome, crimean war, velvet revolution, diet of worms, council of trent, gunpowder plot, lisbon earthquake, year without a summer, prague spring, peasants revolt, battle of tours, treaty of tordesillas, edict of nantes, carnation revolution, act of union, great stink, easter rising
+
+## A Roman emperor
+1: augustus | octavian, nero, caligula
+2: marcus aurelius, hadrian, constantine | constantine the great, claudius, tiberius, trajan
+3: vespasian, titus, commodus, diocletian, domitian
+4: antoninus pius, septimius severus, caracalla, galba, otho, vitellius, nerva, justinian, elagabalus, aurelian, theodosius | theodosius the great, julian | julian the apostate, valerian
+5: pertinax, geta, macrinus, severus alexander | alexander severus, maximinus thrax, gordian, philip the arab, decius, gallienus, probus, maximian, honorius, romulus augustulus, didius julianus, lucius verus, valens, jovian, carus, licinius, tacitus, constantius
+
+## An Egyptian pharaoh or ruler of ancient Egypt
+1: tutankhamun | king tut | tutankhamen, cleopatra | cleopatra vii, ramesses ii | ramses | ramesses | ramses ii | ramesses the great
+2: hatshepsut, khufu | cheops, akhenaten, nefertiti
+3: ptolemy, thutmose iii | thutmose, seti | seti i, amenhotep iii | amenhotep, djoser, khafre | chephren, alexander the great
+4: menkaure | mycerinus, narmer, menes, snefru | sneferu, ahmose, ay, horemheb, merneptah
+5: pepi ii | pepi, unas, senusret | sesostris, sobekneferu, taharqa, piye, psamtik | psammetichus, necho, amenemhat, smenkhkare, mentuhotep, den, teti, shabaka, arsinoe, berenice, cambyses, apries, amasis, userkaf
+
+## A king or queen of England or Britain
+1: elizabeth ii | queen elizabeth | elizabeth | queen elizabeth ii, henry viii | king henry viii | henry, victoria | queen victoria, charles iii | king charles | charles
+2: elizabeth i | queen elizabeth i, george iii, george vi, william the conqueror | william i, mary i | bloody mary | queen mary, edward viii, john | king john, richard the lionheart | richard i, anne | queen anne
+3: george v, edward vii, richard iii, james i, charles i, charles ii, henry vii, henry v, edward vi, lady jane grey, edward i | edward longshanks, george iv, mary ii, william iii | william of orange
+4: george i, george ii, william iv, james ii, henry ii, henry vi, edward iii, edward ii, henry iv, richard ii, edward the confessor, harold godwinson | harold, henry i, henry iii, alfred the great | alfred, stephen | king stephen
+5: matilda, william rufus | william ii, canute | cnut, aethelred the unready | ethelred the unready, edward iv, edward v, edmund ironside, athelstan, harthacnut, harold harefoot, sweyn forkbeard, edgar the peaceful | edgar, edward the elder
+
+## A leader during the World Wars
+1: winston churchill | churchill, franklin d roosevelt | fdr | franklin roosevelt | roosevelt, adolf hitler | hitler, joseph stalin | stalin, benito mussolini | mussolini
+2: dwight d eisenhower | eisenhower, harry truman | harry s truman | truman, woodrow wilson | wilson, charles de gaulle | de gaulle, hirohito | emperor hirohito
+3: george patton | patton, douglas macarthur | macarthur, bernard montgomery | montgomery | monty, erwin rommel | rommel, kaiser wilhelm ii | kaiser wilhelm | wilhelm ii, neville chamberlain | chamberlain, tsar nicholas ii | nicholas ii | czar nicholas
+4: hideki tojo | tojo, isoroku yamamoto | yamamoto, david lloyd george | lloyd george, georges clemenceau | clemenceau, philippe petain | petain, chiang kai-shek, george marshall, paul von hindenburg | hindenburg, john j pershing | pershing, omar bradley, chester nimitz | nimitz, george vi
+5: ferdinand foch | foch, franz joseph | emperor franz joseph, georgy zhukov | zhukov, douglas haig | haig, vladimir lenin | lenin, william lyon mackenzie king, john curtin, robert menzies, herbert asquith | asquith, clement attlee, mustafa kemal ataturk | ataturk, josip broz tito | tito, haile selassie, jan smuts, enver pasha, vittorio orlando, carl mannerheim | mannerheim, queen wilhelmina, ion antonescu
+
+## A US president before 1900
+1: george washington | washington, abraham lincoln | lincoln, thomas jefferson | jefferson
+2: john adams, andrew jackson, ulysses s grant | ulysses grant | grant, james madison | madison
+3: james monroe | monroe, john quincy adams, andrew johnson, william mckinley | mckinley, grover cleveland | cleveland
+4: james k polk | james polk | polk, zachary taylor, john tyler | tyler, martin van buren | van buren, william henry harrison, franklin pierce | pierce, james garfield | garfield
+5: rutherford b hayes | rutherford hayes | hayes, millard fillmore | fillmore, james buchanan | buchanan, chester a arthur | chester arthur | arthur, benjamin harrison
+
+## A US president since 1900
+1: barack obama | obama, donald trump | trump, joe biden | biden, john f kennedy | jfk | kennedy, bill clinton | clinton
+2: george w bush | bush, ronald reagan | reagan, richard nixon | nixon, franklin d roosevelt | fdr | franklin roosevelt, theodore roosevelt | teddy roosevelt, jimmy carter | carter
+3: lyndon b johnson | lbj | lyndon johnson, george h w bush | george bush senior, harry truman | harry s truman | truman, dwight d eisenhower | dwight eisenhower | eisenhower, gerald ford | ford, woodrow wilson | wilson
+4: herbert hoover | hoover, calvin coolidge | coolidge, william howard taft | taft
+5: warren g harding | warren harding | harding, william mckinley | mckinley
+
+## An invention that came before 1800
+1: wheel, printing press | movable type, paper, compass, clock
+2: telescope, steam engine, gunpowder, thermometer, microscope, plow | plough, boat | ship, glasses | eyeglasses | spectacles, hot air balloon, cotton gin
+3: lightning rod, piano, abacus, umbrella, windmill, sundial, calendar, toothbrush, paper money, wheelbarrow, bifocals, bow and arrow | bow, water wheel | watermill, pencil, soap, barometer, cannon
+4: pendulum clock, sextant, spinning jenny, spinning wheel, crossbow, aqueduct, concrete, parachute, flush toilet, stirrup, fireworks, kite, vaccine | smallpox vaccine, guillotine, fork, catapult, pocket watch
+5: astrolabe, seismoscope | seismograph, archimedes screw, slide rule, marine chronometer, power loom, water frame, flying shuttle, seed drill, leyden jar, orrery, diving bell, hourglass, harpsichord, submarine, vacuum pump, franklin stove, alphabet, greek fire, threshing machine
+
+## An invention from the 1800s
+1: light bulb, telephone, train | locomotive | steam locomotive, camera | photography, car | automobile
+2: telegraph, typewriter, sewing machine, phonograph | record player | gramophone, bicycle, battery, vaccine | rabies vaccine, radio, x-ray | x-ray machine
+3: dynamite, zipper, matches, elevator, morse code, safety pin, stethoscope, jeans | blue jeans, revolver, escalator, stapler, motorcycle, basketball, dishwasher, barbed wire, coca-cola | coke, motion picture camera | kinetoscope | movie camera
+4: postage stamp, braille, can opener, tin can, steamboat, ferris wheel, roller coaster, vulcanized rubber | rubber, pasteurization, microphone, fountain pen, cash register, electric motor, refrigerator, drinking straw | paper straw, skyscraper, contact lenses, saxophone, machine gun | gatling gun, corn flakes, chewing gum
+5: mechanical reaper | reaper, diesel engine, mousetrap, bunsen burner, linotype, electric fan, tractor, harmonica, ballpoint pen, coat hanger, pneumatic tire, doorbell | electric doorbell, stock ticker, analytical engine, transformer, fire extinguisher, earmuffs, aspirin, cinematograph, lawn mower, solar cell, accordion, concertina, jigsaw, artificial sweetener | saccharin, milking machine, kaleidoscope, stereoscope
+
+## An invention from the 1900s
+1: airplane | aeroplane, television | tv, computer, internet, cell phone | mobile phone
+2: microwave | microwave oven, video game, helicopter, laptop, air conditioning | air conditioner, nuclear bomb | atomic bomb, penicillin | antibiotics, satellite, world wide web, washing machine
+3: laser, credit card, velcro, teddy bear, band-aid, radar, jet engine, barcode, email, ballpoint pen, plastic, polio vaccine, sliced bread, robot, post-it note, transistor, cassette tape | cassette, compact disc | cd, remote control
+4: assembly line, traffic light, nylon, frisbee, tea bag, photocopier, seat belt, tank, crossword puzzle | crossword, pacemaker, parking meter, super glue, vacuum cleaner, gps, lego, microchip | integrated circuit, digital camera, dvd, aerosol can | spray can, teflon, snowmobile, smoke detector
+5: rubiks cube, insulin, monopoly, kevlar, zeppelin, liquid paper | white-out | correction fluid, defibrillator, hovercraft, geiger counter, sonar, bubble wrap, instant coffee, zip fastener, slinky, play-doh, electron microscope, safety razor, cellophane, neon lights | neon sign, windshield wipers, stainless steel, polygraph | lie detector, bra, scuba gear | aqua-lung, atomic clock, mri scanner | mri, chocolate chip cookies | chocolate chip cookie, bulldozer, paper towels
+
+## A famous explorer's ship, warship or other historic ship
+1: titanic, mayflower, santa maria
+2: nina, pinta, bismarck, uss arizona | arizona, lusitania
+3: uss constitution | old ironsides, hms victory | victory, beagle | hms beagle, endeavour | hms endeavour, golden hind, bounty | hms bounty, endurance, queen mary, cutty sark, mary rose, uss missouri | missouri, uss enterprise
+4: monitor | uss monitor, merrimack | css virginia, uss maine | maine, britannic, andrea doria, mary celeste | marie celeste, vasa, terra nova, hms hood, potemkin | battleship potemkin, amistad | la amistad, yamato, uss indianapolis | indianapolis
+5: fram, hms terror, hms erebus, discovery, great eastern, hl hunley | hunley, batavia, uss nautilus | nautilus, trinidad, half moon | halve maen, hms dreadnought | dreadnought, graf spee, edmund fitzgerald, clermont, resolution | hms resolution, turtle, belgrano | general belgrano, hms belfast | belfast, kon-tiki, calypso, rainbow warrior, whydah | whydah gally
+
+## A person in ancient Greek history or thought
+1: socrates, plato, aristotle, alexander the great | alexander, homer
+2: pythagoras, archimedes, hippocrates, leonidas, pericles, sophocles, euclid, aesop
+3: herodotus, euripides, sappho, aristophanes, diogenes, democritus, solon, epicurus
+4: thucydides, aeschylus, xenophon, heraclitus, philip ii of macedon | philip of macedon | philip ii, themistocles, demosthenes, alcibiades, thales, plutarch, ptolemy, eratosthenes, zeno, draco, pindar, hesiod
+5: cleisthenes, lysander, parmenides, anaximander, empedocles, hypatia, phidias, praxiteles, lycurgus, miltiades, aspasia, galen, aristarchus, hipparchus, gorgias, protagoras, anaxagoras, theophrastus, menander, pytheas, epaminondas, polybius, heron | hero of alexandria, pausanias, olympias, strabo, cleon, peisistratos, epictetus
+
+## A famous Roman who wasn't an emperor
+1: julius caesar | caesar, mark antony | marc antony | antony, cicero, brutus | marcus brutus
+2: spartacus, virgil, pompey | pompey the great, ovid
+3: pontius pilate | pilate, cato | cato the elder | cato the younger, pliny the elder | pliny, seneca, scipio | scipio africanus, crassus, romulus, remus, livy, horace, tacitus, agrippa, juvenal
+4: cassius, sulla, cincinnatus, livia, agrippina, plautus, marius | gaius marius, catullus, sejanus, lucretius, pliny the younger, suetonius, tarquin | tarquin the proud, tiberius gracchus | gracchus, gaius gracchus, calpurnia, vitruvius, terence, martial
+5: maecenas, lepidus, fabius maximus | fabius, regulus, varro, horatius, coriolanus, agricola, octavia, messalina, fulvia, cornelia, clodius, catiline, varus, germanicus, propertius, lucan, petronius, quintilian, sallust, frontinus, marcellus, verres, lucretia, numa pompilius, aulus gellius, apicius, poppaea
+
+## A leader or figure of the American Revolution
+1: george washington | washington, benjamin franklin | ben franklin, paul revere, thomas jefferson | jefferson, john adams
+2: alexander hamilton | hamilton, benedict arnold, samuel adams | sam adams, betsy ross, john hancock, king george iii | george iii, marquis de lafayette | lafayette
+3: thomas paine, patrick henry, nathan hale, james madison | madison, john jay, martha washington, charles cornwallis | cornwallis | lord cornwallis, abigail adams, molly pitcher, crispus attucks
+4: john paul jones, ethan allen, francis marion | swamp fox, baron von steuben | von steuben, george mason, aaron burr, nathanael greene, henry knox, john andre, william howe | general howe, horatio gates, thomas gage, sybil ludington, phillis wheatley, deborah sampson
+5: casimir pulaski, tadeusz kosciuszko | kosciuszko, john burgoyne | burgoyne, roger sherman, robert morris, richard henry lee, daniel morgan, banastre tarleton, comte de rochambeau | rochambeau, joseph warren, william dawes, george rogers clark, samuel prescott, mercy otis warren, john dickinson, haym salomon, james armistead, joseph brant, henry clinton, gouverneur morris, peggy shippen, charles lee
+
+## A civil rights or human rights activist
+1: martin luther king jr | martin luther king | mlk, rosa parks, malcolm x, gandhi | mahatma gandhi, nelson mandela | mandela
+2: harriet tubman, frederick douglass, susan b anthony, malala yousafzai | malala, john lewis, cesar chavez, ruby bridges, sojourner truth
+3: jesse jackson, web du bois, booker t washington, desmond tutu, elizabeth cady stanton, emmeline pankhurst, eleanor roosevelt, thurgood marshall, coretta scott king, gloria steinem, muhammad ali, medgar evers
+4: harvey milk, ida b wells, dolores huerta, angela davis, stokely carmichael, helen keller, ella baker, fannie lou hamer, james meredith, claudette colvin, william wilberforce, steve biko, ralph abernathy, aung san suu kyi, elie wiesel, lucretia mott
+5: bayard rustin, fred korematsu, alice paul, daisy bates, dorothy height, sylvia rivera, marsha p johnson, mary wollstonecraft, bryan stevenson, fred shuttlesworth, diane nash, asa philip randolph | a philip randolph, olympe de gouges, wangari maathai, rigoberta menchu, bobby seale, huey newton, br ambedkar | ambedkar, shirin ebadi, roy wilkins, millicent fawcett, septima clark, russell means, larry itliong, viola desmond, helen suzman
+
+## An ancient or historical weapon or piece of armor
+1: sword, bow and arrow | bow, shield, spear, helmet
+2: axe | battle axe, catapult, crossbow, dagger, cannon, mace, knife, armor | suit of armor | armour | plate armor, club
+3: musket, lance, trebuchet, chainmail, sling | slingshot, javelin, katana, longbow, battering ram, flail | morning star, breastplate, gauntlet, trident, halberd
+4: rapier, pike, scimitar, war hammer, ballista, cutlass, gladius, tomahawk, sabre | saber, boomerang, flintlock, nunchucks | nunchaku, claymore, greaves, broadsword, blowgun, visor
+5: atlatl, poleaxe, arquebus, pilum, falchion, glaive, morion, buckler, khopesh, mangonel, naginata, cuirass, caltrop, bolas, partisan, blunderbuss, matchlock, sarissa, hauberk, cestus, shuriken | throwing star, kris, macuahuitl, bec de corbin, scutum, pauldron, siege tower
+
+## A Native American or First Nations people
+1: cherokee, navajo | dine, sioux, apache
+2: cheyenne, iroquois | haudenosaunee, comanche, mohawk, seminole, hopi, cree
+3: pueblo, choctaw, lakota, crow, blackfoot | blackfeet, mohegan | mohican, creek | muscogee, shawnee, chickasaw, pawnee, inuit, ojibwe | chippewa | ojibwa | ojibway, zuni, arapaho, powhatan
+4: ute, kiowa, seneca, osage, delaware | lenape, dakota, shoshone, wampanoag, nez perce, huron | wyandot, omaha, algonquin, haida, tlingit, paiute, chinook, pequot, oneida, miami
+5: kickapoo, sauk | sac, onondaga, cayuga, tuscarora, potawatomi, mandan, yakama | yakima, ponca, caddo, catawba, natchez, micmac | mikmaq, chumash, pima, hidatsa, arikara, menominee, ottawa | odawa, assiniboine, narragansett, havasupai, tohono oodham | papago, spokane, umatilla, meskwaki | fox, timucua, winnebago | ho-chunk, abenaki, modoc, klamath, massachusett, calusa, kwakiutl, salish
+
+## A woman who ruled a country or empire
+1: queen elizabeth ii | elizabeth ii | queen elizabeth, queen victoria | victoria, cleopatra, elizabeth i | queen elizabeth i
+2: catherine the great, margaret thatcher | thatcher, angela merkel | merkel, mary queen of scots, bloody mary | mary i, hatshepsut
+3: indira gandhi | gandhi, golda meir, queen isabella | isabella | isabella of castile, benazir bhutto, eleanor of aquitaine, maria theresa, wu zetian | empress wu, queen anne | anne, jacinda ardern, theresa may, boudica | boudicca, nefertiti
+4: empress cixi | cixi | dowager empress cixi, liliuokalani | queen liliuokalani, zenobia, corazon aquino, cristina fernandez de kirchner | cristina kirchner, dilma rousseff, lady jane grey, christina of sweden | queen christina, liz truss, queen wilhelmina | wilhelmina, margrethe ii | queen margrethe, queen beatrix | beatrix, julia gillard, ellen johnson sirleaf
+5: theodora, sirimavo bandaranaike, nzinga | queen nzinga, seondeok | queen seondeok, mary robinson, vigdis finnbogadottir, irene of athens | empress irene, razia sultana | razia, isabel peron, helen clark, gro harlem brundtland, sheikh hasina, empress suiko | suiko, tamar of georgia | queen tamar, amina | queen amina, violeta chamorro, michelle bachelet, giorgia meloni, artemisia, empress matilda | matilda, ranavalona, kim campbell, mary mcaleese, claudia sheinbaum, elizabeth of russia, juana of castile
+
+## A dynasty or royal house in history
+1: tudor, ming, windsor, romanov
+2: habsburg | hapsburg, stuart, qing, bourbon, lancaster, york, han
+3: tang, plantagenet, ottoman, ptolemaic | ptolemy, medici, hanover, borgia, savoy, orange | orange-nassau, song, zhou
+4: shang, qin, yuan, valois, mughal, grimaldi, saxe-coburg and gotha | saxe-coburg, capet | capetian, xia, normandy | norman, merovingian, carolingian, safavid, bonaparte | napoleon, julio-claudian, bernadotte, sui
+5: hohenzollern, joseon | yi, chola, braganza, pahlavi, jagiellon, wittelsbach, flavian, abbasid, umayyad, fatimid, wessex, zand, sforza, nguyen, saud | al saud, chakri, seljuk, rurik, gupta, maurya, wettin, almohad, qajar, solomonic, ayyubid, trastamara, severan, balliol, bruce
+
+## Something you'd learn about in a World War II lesson
+1: d-day | normandy, pearl harbor, adolf hitler | hitler, holocaust, atomic bomb | hiroshima
+2: anne frank, winston churchill, concentration camps | auschwitz, nazis | nazi germany, nagasaki, axis powers, allies | allied powers, franklin d roosevelt | fdr, blitz, stalin
+3: battle of the bulge, rosie the riveter, rationing | ration books, blitzkrieg, kamikaze, dunkirk, enigma | enigma machine, battle of britain, ve day, gestapo, tuskegee airmen, navajo code talkers | code talkers, submarines | u-boats, manhattan project, tanks, midway
+4: iwo jima, stalingrad, spitfire, nuremberg trials, lend-lease | lend lease act, vichy france, french resistance, evacuees | evacuation, war bonds, japanese internment | internment camps, victory garden, maginot line, eisenhower, evacuation of children, normandy beaches | omaha beach
+5: bletchley park, alan turing, yalta conference | yalta, treaty of versailles, invasion of poland, kristallnacht, anschluss, operation barbarossa, siege of leningrad, home guard, sudetenland, potsdam conference, munich agreement, operation market garden, oskar schindler, luftwaffe, radar, paratroopers, bataan death march, doolittle raid, kindertransport, lidice, atlantic charter, monuments men, gas masks
+
+## A thing from the Middle Ages
+1: castle, knight, king, plague | black death, sword
+2: peasant, armor | armour | suit of armor, crusades, moat, joust | jousting, horses, church | cathedral, monk, feudalism | feudal system, drawbridge
+3: serf, catapult, lord, jester, magna carta, shield, dungeon, monastery, vikings, manuscript | illuminated manuscript, crossbow, nobles, coat of arms | heraldry, blacksmith, squire, chivalry, guild
+4: longbow, trebuchet, minstrel | troubadour, tapestry | bayeux tapestry, vassal, page, abbey, gargoyle, tournament, keep, chainmail, manor | manor house, pilgrimage, charlemagne, falconry, watermill, alchemy | alchemist
+5: domesday book, fief | fiefdom, crop rotation, portcullis, hanseatic league, great schism, apothecary, gothic architecture, knights templar | templars, scriptorium, motte and bailey, mead, barber surgeon, stained glass, canterbury tales, reeve, plague doctor, leech, lute, hundred years war, tithe, flail, garderobe, trencher, bestiary, astrolabe, anchorite
+
+## Something from ancient Rome
+1: colosseum | coliseum, gladiator, toga, julius caesar | caesar, latin
+2: roman numerals, aqueduct, chariot | chariot race, emperor, roads, senate | senator, legion | legionary, baths | bathhouse | roman baths, soldiers | roman army
+3: forum | roman forum, sandals, centurion, slaves | slavery, pantheon, mosaic, jupiter, villa, spartacus, amphitheater | amphitheatre, romulus and remus, circus maximus, vestal virgins, coins | denarius, laurel wreath, concrete, temple
+4: plebeian | plebs, patrician, consul, gladius, republic, hypocaust, mars, hadrians wall, saturnalia, twelve tables, appian way, tunic, catacombs, praetorian guard, venus, olive oil, triumphal arch | arch of constantine | arch of titus
+5: garum, tribune, triclinium, atrium, lararium, aquila | eagle standard, ides of march, fasces, amphora | amphorae, vomitorium, insula | insulae, lictor, quaestor, domus, scutum, strigil, cohort, bulla, dictator, first triumvirate | triumvirate, velarium, testudo, trajans column, pax romana, cloaca maxima, stola
+
+## Something from ancient Greece
+1: olympics | olympic games, parthenon, zeus, democracy, temples
+2: acropolis, athens, sparta | spartans, philosophers | philosophy, theater | theatre | plays, trojan horse, columns, mythology | myths | greek myths, homer, statues
+3: socrates, plato, aristotle, vase | pottery, odyssey, iliad, chiton | tunic, olive oil | olives, hoplite, alexander the great, marathon, oracle | oracle of delphi, city-state | polis, tragedy, comedy, trireme, sandals
+4: agora, amphora, lyre, helmet | corinthian helmet, colossus of rhodes, phalanx, masks | theatre masks, pythagorean theorem, delphi, ionic | ionic columns, doric | doric columns, corinthian | corinthian columns, hippocratic oath, symposium, discus, amphitheater | amphitheatre, laurel wreath | olive wreath, geometry
+5: ostracism | ostraka, drachma, peplos, krater, helots, frieze, caryatid, kouros, stoa, gymnasium, antikythera mechanism, minoans, delian league, pankration, elgin marbles, archon, stadion, aspis, eleusinian mysteries, hydria, labyrinth, acropolis museum, rhapsode, kylix, pheidippides, linear b
+
+## A famous document, speech or law in history
+1: declaration of independence, constitution | us constitution, magna carta, i have a dream, bill of rights
+2: gettysburg address, emancipation proclamation, ten commandments, treaty of versailles, mayflower compact, communist manifesto
+3: articles of confederation, federalist papers, code of hammurabi | hammurabis code, rosetta stone, universal declaration of human rights, common sense, declaration of the rights of man | declaration of the rights of man and of the citizen, dead sea scrolls, domesday book, star-spangled banner, civil rights act, title ix, martin luthers 95 theses | 95 theses | ninety-five theses, geneva convention
+4: monroe doctrine, stamp act, fourteenth amendment, we shall fight on the beaches, homestead act, voting rights act, geneva protocol, social security act, day of infamy speech | day of infamy, tear down this wall, letter from birmingham jail, treaty of paris, balfour declaration, book of the dead, washingtons farewell address, indian removal act, ask not what your country can do for you | jfks inaugural address, fireside chats, common law
+5: twelve tables, treaty of tordesillas, petition of right, zimmermann telegram, atlantic charter, aint i a woman, justinian code | code of justinian, kansas-nebraska act, edict of nantes, edict of milan, treaty of waitangi, pentagon papers, declaration of sentiments, truman doctrine, marshall plan, fourteen points, napoleonic code, treaty of westphalia, declaration of arbroath, northwest ordinance, treaty of ghent, blood toil tears and sweat, cross of gold speech | cross of gold, poor laws, iron curtain speech | iron curtain
+
+## An ancient or medieval wonder you can still visit
+1: great wall of china | great wall, pyramids of giza | pyramids | great pyramid, colosseum, stonehenge, machu picchu
+2: parthenon | acropolis, petra, leaning tower of pisa | tower of pisa, angkor wat, pompeii, sphinx | great sphinx, notre-dame, easter island | moai, chichen itza
+3: pantheon, hagia sophia, terracotta army | terracotta warriors, tower of london, alhambra, abu simbel, mont-saint-michel, hadrians wall, forbidden city, westminster abbey, valley of the kings, knossos, karnak | temple of karnak, teotihuacan | pyramid of the sun, delphi
+4: borobudur, tikal, bagan, newgrange, lalibela, carcassonne, chartres cathedral, mesa verde, pont du gard, ephesus, himeji castle, edinburgh castle, cappadocia, persepolis, lascaux, windsor castle, ajanta caves, roman baths | roman baths at bath, sagrada familia
+5: gobekli tepe, great zimbabwe, sigiriya, nazca lines, sacsayhuaman, skara brae, hampi, ellora caves | ellora, potala palace, leshan giant buddha, palmyra, meteora, great mosque of cordoba | mezquita, djenne mosque | great mosque of djenne, prambanan, chan chan, baalbek, cahokia, carnac stones | carnac, chaco canyon, paestum, st basils cathedral, meroe, paphos
+
+## An important year in history
+1: 1776, 1492, 2001, 1945, 1066
+2: 1969, 1914, 1941, 1865, 1989, 1939, 1812, 2020, 1918, 1861
+3: 1929, 1963, 2000, 1215, 1789, 1912, 1984, 1849, 1863, 1944, 2008, 1968, 1917, 1920
+4: 1620, 1607, 1588, 1666, 1815, 1848, 1903, 1954, 1991, 1787, 1803, 1986, 476, 1348, 1517, 1964, 1961, 1947
+5: 1453, 1648, 1804, 1871, 1605, 1707, 1959, 1994, 1893, 1905, 1957, 1911, 1755, 1833, 1973, 1979, 1953, 1883, 1922, 1521, 1532, 1346, 1415, 1099, 1271, 1206, 800, 1936, 1974, 1977
+
+# ---- Medicine and the body ----
+
+## A symptom you'd tell a doctor about
+1: fever | temperature | high temperature, cough, headache, sore throat, runny nose
+2: nausea | feeling sick, rash, stomach ache | stomach pain, vomiting | throwing up, dizziness | dizzy, tiredness | fatigue, congestion | stuffy nose, sneezing, pain
+3: chills, earache | ear pain, back pain, chest pain, diarrhea | diarrhoea, shortness of breath | trouble breathing, itching | itchiness, swelling, cramps, weakness, constipation, loss of appetite, aches | body aches | muscle aches
+4: numbness, blurred vision | blurry vision, insomnia | trouble sleeping, wheezing, sweating | night sweats, bleeding, heartburn, joint pain, stiffness | stiff neck, bruising, weight loss, tingling, hives, fainting, palpitations, bloating
+5: vertigo, tinnitus | ringing in the ears, jaundice, tremor | shaking, loss of smell, photophobia | sensitivity to light, inflammation, malaise, dehydration, hoarseness, confusion, indigestion, edema, seizure, memory loss, lethargy, twitching, dry mouth
+
+## Something you'd see in an operating room
+1: scalpel | knife, surgeon | doctor, mask | surgical mask, gloves | surgical gloves, patient
+2: nurse, operating table | table | bed, scissors, lights | surgical light | lamp, scrubs, anesthesia | anaesthesia, monitor | heart monitor, blood
+3: anesthesiologist | anaesthetist, iv | iv drip | drip, stitches | sutures, needle, forceps, clamp, gown, bandages | gauze, oxygen | oxygen mask, tools | instruments, cap | hair net
+4: retractor, tray, sponge, drapes | surgical drape, ventilator, defibrillator, sink | scrub sink, syringe, x-ray, blood pressure cuff, tweezers, stapler | surgical stapler, goggles | face shield
+5: cautery | electrocautery, laparoscope | endoscope, catheter, robot | surgical robot, trocar, hemostat, speculum, bone saw | saw, pulse oximeter, suction | suction tube, scrub nurse, intubation tube | breathing tube, iodine | antiseptic, stopwatch | clock, heart lung machine, perfusionist, autoclave
+
+## A specialist in medicine
+1: surgeon, pediatrician | paediatrician, dentist, dermatologist | skin doctor, cardiologist | heart doctor
+2: optometrist | eye doctor, psychiatrist, neurologist, radiologist, orthodontist, gynecologist | gynaecologist, oncologist
+3: anesthesiologist | anaesthetist, orthopedist | orthopedic surgeon | orthopaedic surgeon, podiatrist | foot doctor, allergist, urologist, obstetrician, ophthalmologist, pathologist, psychologist, physical therapist | physiotherapist, plastic surgeon
+4: gastroenterologist, endocrinologist, otolaryngologist | ent | ear nose and throat doctor, pulmonologist, nephrologist, rheumatologist, hematologist | haematologist, immunologist, geriatrician, neurosurgeon, chiropractor
+5: hepatologist, epidemiologist, neonatologist, proctologist, audiologist, toxicologist, intensivist, perinatologist, vascular surgeon, periodontist, endodontist, geneticist, virologist, phlebotomist, sports medicine doctor, hospitalist, internist, general practitioner | family doctor, colorectal surgeon
+
+## Something in a hospital that isn't a person
+1: bed | hospital bed, wheelchair, stethoscope, needle | syringe, ambulance
+2: iv | drip | iv drip, x-ray machine | x-ray, crutches, medicine | drugs, bandage, gown | hospital gown, monitor | heart monitor, operating table
+3: stretcher | gurney, scalpel, mri machine | mri, thermometer, waiting room, emergency room | er, gloves, mask, elevator | lift, defibrillator, call button, hand sanitizer | sanitizer, gift shop, cafeteria, ventilator
+4: oxygen tank | oxygen, blood pressure cuff | blood pressure monitor, clipboard | chart, incubator, ct scanner | cat scan | ct scan, bedpan, curtain, pharmacy, blood bag, vending machine, helipad, nurses station, cast
+5: ultrasound machine | ultrasound, pulse oximeter, crash cart, sharps bin | sharps container, catheter, laboratory | lab, dialysis machine, chapel, maternity ward, intensive care unit | icu, pager, autoclave, ekg machine | ecg, wristband | id bracelet, traction, tongue depressor, morgue
+
+## A muscle, tendon or ligament in the body
+1: biceps, triceps, abs | abdominals, heart, hamstring
+2: quadriceps | quads, calf | gastrocnemius, glutes | gluteus maximus, pecs | pectorals | pectoralis major, achilles tendon | achilles, tongue, deltoid
+3: diaphragm, acl | anterior cruciate ligament, trapezius | traps, lats | latissimus dorsi, forearm, rotator cuff, groin | adductor
+4: soleus, mcl | medial collateral ligament, obliques, sartorius, masseter, rhomboid, rectus femoris, gluteus medius, patellar tendon, hip flexor
+5: sternocleidomastoid, psoas | iliopsoas, brachialis, brachioradialis, tibialis anterior, temporalis, supraspinatus, infraspinatus, teres major, teres minor, subscapularis, gracilis, serratus anterior, orbicularis oculi, stapedius, piriformis, vastus lateralis, vastus medialis, pcl | posterior cruciate ligament, buccinator, erector spinae, plantaris, popliteus, zygomaticus, frontalis, intercostals, biceps femoris, semitendinosus
+
+## A bone, by its proper or everyday name
+1: skull | cranium, femur | thigh bone, rib, spine | backbone, funny bone | humerus
+2: tibia | shin bone | shin, kneecap | patella, collarbone | clavicle, jaw | jawbone | mandible, pelvis | hip bone | hip, fibula, radius, ulna
+3: shoulder blade | scapula, tailbone | coccyx, sternum | breastbone, vertebra | vertebrae, finger bone | phalanges | phalanx, heel bone | calcaneus, ankle bone | talus, cheekbone | zygomatic bone
+4: sacrum, metacarpal, metatarsal, carpal, tarsal, stirrup | stapes, anvil | incus, hammer | malleus, maxilla, ilium
+5: hyoid, atlas, axis, scaphoid, lunate, cuboid, navicular, cuneiform, sphenoid, ethmoid, vomer, frontal bone, parietal bone, occipital bone, temporal bone, ischium, pubis, trapezium, trapezoid, capitate, hamate, pisiform, triquetrum, nasal bone, lacrimal bone, palatine bone
+
+## Something inside the human body
+1: heart, brain, lungs, stomach, blood
+2: liver, kidney, bones, intestines | guts, muscles, veins
+3: bladder, spleen, pancreas, appendix, gallbladder, arteries, nerves, cells, esophagus | oesophagus, colon | large intestine, spine, skeleton, tendons
+4: diaphragm, trachea | windpipe, thyroid, cartilage, ligaments, spinal cord, tonsils, small intestine, plasma, bone marrow | marrow, dna, larynx | voice box, eardrum, aorta
+5: pituitary gland | pituitary, adrenal gland, lymph nodes, duodenum, bronchi | bronchioles, alveoli, hypothalamus, cerebellum, hippocampus, epiglottis, thymus, cochlea, platelets, synapse, neuron, bile, enzymes, pineal gland, jejunum, ileum, amygdala, ventricle, capillaries, vena cava, mitochondria
+
+## A disease people get vaccinated against, or another infectious disease
+1: flu | influenza, covid | covid-19 | coronavirus, measles, chickenpox | varicella, polio
+2: mumps, smallpox, tetanus, rabies, common cold | cold, malaria, tuberculosis | tb, pneumonia, hepatitis | hepatitis b
+3: whooping cough | pertussis, rubella | german measles, shingles, strep throat, plague | bubonic plague | black death, cholera, ebola, yellow fever, typhoid | typhoid fever, meningitis, lyme disease, hepatitis a
+4: diphtheria, scarlet fever, rotavirus, rsv, leprosy, anthrax, west nile virus | west nile, zika, dengue | dengue fever, hpv, monkeypox | mpox, mono | mononucleosis | glandular fever, norovirus, pink eye | conjunctivitis
+5: typhus, hib, japanese encephalitis, legionnaires disease, salmonella, hand foot and mouth disease, sleeping sickness, trachoma, chikungunya, listeria, tularemia, lassa fever, leishmaniasis, giardia, toxoplasmosis, sars, mers, dysentery, impetigo, ringworm, croup, bronchiolitis, chagas disease, brucellosis, q fever
+
+## A medical condition that isn't contagious
+1: diabetes, asthma, cancer, arthritis, allergies
+2: heart disease, alzheimers | alzheimers disease | dementia, broken bone | fracture, epilepsy, high blood pressure | hypertension, migraine, stroke, eczema
+3: parkinsons | parkinsons disease, heart attack, multiple sclerosis | ms, anemia | anaemia, celiac disease | coeliac disease | celiac, scoliosis, gout, lupus, osteoporosis, psoriasis, hernia, cataracts, glaucoma, kidney stones, sleep apnea | sleep apnoea
+4: cystic fibrosis, crohns disease | crohns, hemophilia | haemophilia, down syndrome, sickle cell anemia | sickle cell disease | sickle cell, als | lou gehrigs disease, ulcer | stomach ulcer, narcolepsy, tinnitus, concussion, cerebral palsy, color blindness | colour blindness, ibs | irritable bowel syndrome, carpal tunnel syndrome | carpal tunnel, lactose intolerance, appendicitis
+5: scurvy, rickets, fibromyalgia, vitiligo, albinism, synesthesia, hypothyroidism, raynauds, sciatica, endometriosis, tourettes | tourette syndrome, marfan syndrome, sjogrens syndrome, bells palsy, plantar fasciitis, macular degeneration, addisons disease, cushings syndrome, vertigo, astigmatism, muscular dystrophy, huntingtons disease, angina, arrhythmia, spina bifida, bursitis, tendinitis, prosopagnosia, emphysema
+
+## A famous doctor, nurse or medical pioneer
+1: florence nightingale, louis pasteur | pasteur, hippocrates, clara barton, alexander fleming | fleming
+2: marie curie, edward jenner | jenner, jonas salk | salk, sigmund freud | freud, anthony fauci | fauci, elizabeth blackwell
+3: joseph lister | lister, christiaan barnard, mary seacole, galen, ben carson, charles drew, robert koch, benjamin spock | dr spock, mother teresa, albert schweitzer
+4: john snow, william harvey, andreas vesalius | vesalius, avicenna | ibn sina, frederick banting | banting, ignaz semmelweis | semmelweis, wilhelm roentgen | roentgen, karl landsteiner, virginia apgar, albert sabin, walter reed, henry gray, joseph bell
+5: rene laennec | laennec, ambroise pare, paracelsus, william osler, crawford long, william morton, rebecca lee crumpler, daniel hale williams, edith cavell, vivien thomas, henry heimlich, elizabeth garrett anderson, al-razi | rhazes, tu youyou, paul ehrlich, james parkinson, alois alzheimer, helen taussig, michael debakey, harvey cushing, magdi yacoub, imhotep, metrodora, joseph murray, antonia novello, susan la flesche picotte, denton cooley
+
+## A common medicine or type of medicine
+1: aspirin, ibuprofen | advil | motrin, tylenol | acetaminophen | paracetamol, antibiotic, penicillin
+2: insulin, cough syrup | cough medicine, vaccine, antacid | tums, allergy medicine | antihistamine, painkiller, vitamins
+3: amoxicillin, benadryl | diphenhydramine, claritin | loratadine, pepto-bismol, eye drops, inhaler | albuterol | ventolin, sleeping pills, aleve | naproxen, laxative, cortisone | hydrocortisone, zyrtec | cetirizine, birth control, statin, throat lozenge | cough drops
+4: beta blocker, steroid | prednisone, epinephrine | epipen, blood thinner | warfarin, antidepressant | prozac, decongestant | sudafed | pseudoephedrine, melatonin, codeine, morphine, imodium | loperamide, antiviral | tamiflu, neosporin, nyquil
+5: metformin, lisinopril, atorvastatin | lipitor, digoxin, lidocaine | novocaine, omeprazole | prilosec, quinine, nitroglycerin, azithromycin, levothyroxine, ciprofloxacin, erythromycin, heparin, methotrexate, diuretic, chemotherapy, sedative, hydroxychloroquine, amlodipine, gabapentin, ace inhibitor, tetracycline, dramamine, calamine, streptomycin, antiseptic
+
+## A test or procedure a doctor might do
+1: blood test, x-ray, blood pressure check | blood pressure, shot | vaccination | injection, temperature check | take your temperature
+2: mri | mri scan, surgery | operation, eye exam | vision test | eye test, ct scan | cat scan, urine test | urine sample, stitches, checkup | physical | physical exam, ultrasound
+3: ekg | ecg | electrocardiogram, colonoscopy, biopsy, hearing test, strep test | throat swab | throat culture, allergy test | skin prick test, covid test, blood transfusion, listen to your heart, reflex test | knee tap, appendectomy | appendix removal, mammogram, heart bypass | bypass surgery
+4: stress test, eeg, endoscopy, cholesterol test, transplant | organ transplant | kidney transplant, c-section | cesarean section, spinal tap | lumbar puncture, tonsillectomy | tonsil removal, dialysis, cpr, hip replacement, pet scan, knee replacement, root canal, chemotherapy, bone density scan | dexa scan
+5: angiogram | angiography, echocardiogram, laparoscopy, lasik, intubation, pregnancy test, amniocentesis, sleep study, angioplasty | stent, glucose tolerance test | glucose test, spirometry | lung function test, genetic test, arthroscopy, epidural, cystoscopy, pulse oximetry, skin graft, tracheotomy, barium swallow, bone marrow biopsy, bronchoscopy, electromyography, cataract surgery, defibrillation, vasectomy, patch test
+
+## A part of the brain or nervous system
+1: spinal cord, nerve, brain stem, frontal lobe, neuron | nerve cell
+2: cerebellum, cerebrum, cortex | cerebral cortex, left hemisphere | left brain, right hemisphere | right brain
+3: hippocampus, amygdala, temporal lobe, synapse, optic nerve, hypothalamus, pituitary gland, gray matter | grey matter, occipital lobe, parietal lobe
+4: medulla | medulla oblongata, thalamus, axon, dendrite, prefrontal cortex, corpus callosum, white matter, pons, sciatic nerve, vagus nerve
+5: basal ganglia, midbrain, brocas area, wernickes area, pineal gland, myelin | myelin sheath, meninges, motor cortex, putamen, substantia nigra, nucleus accumbens, olfactory bulb, cauda equina, ganglion, limbic system, ventricles, insula, cingulate, facial nerve, trigeminal nerve, neurotransmitter, glia | glial cells, cerebrospinal fluid, locus coeruleus, median nerve, ulnar nerve, dura mater
+
+## A vitamin, mineral or nutrient your body needs
+1: vitamin c | ascorbic acid, vitamin d, calcium, iron, protein
+2: vitamin a, vitamin b12 | b12, potassium, water, fiber | fibre, carbohydrates | carbs, fat | healthy fats, zinc, magnesium, vitamin e
+3: vitamin k, vitamin b | b vitamins, sodium | salt, folic acid | folate | vitamin b9, omega 3 | fish oil, iodine, sugar | glucose, vitamin b6 | b6, phosphorus
+4: riboflavin | vitamin b2, niacin | vitamin b3, thiamine | thiamin | vitamin b1, selenium, copper, biotin | vitamin b7, manganese, amino acids, chloride, beta carotene
+5: pantothenic acid | vitamin b5, chromium, molybdenum, choline, cobalt, sulfur, lysine, tryptophan, leucine, linoleic acid, fluoride, valine, omega 6, methionine
+
+## Something a paramedic or first aider does or uses
+1: ambulance, bandage, stretcher, cpr, defibrillator | aed
+2: oxygen | oxygen mask, siren, stethoscope, gloves, splint, needle | syringe, blood pressure cuff | takes blood pressure
+3: neck brace | cervical collar, gauze, ice pack, checks pulse | pulse, sling, tourniquet, radio, epipen | epinephrine, antiseptic | antiseptic wipes, first aid kit, flashlight | torch, scissors | trauma shears, blanket | foil blanket
+4: heimlich maneuver | abdominal thrusts, recovery position, backboard | spine board, iv | iv drip, medical tape | tape, rescue breaths | mouth to mouth, thermometer, tweezers, pressure on wound | stop bleeding, bag valve mask | ambu bag, face mask, uniform
+5: chest compressions, triage, pulse oximeter, eye wash, saline, burn dressing | burn gel, glucose, heart monitor | ekg, naloxone | narcan, vital signs | vitals, helicopter | air ambulance, intubation, nebulizer, hemostatic gauze, clipboard | report, elevation, reassurance
+
+## A word doctors use that comes from Latin or Greek
+1: biopsy, anesthesia | anaesthesia, abdomen, diagnosis, appendix
+2: surgery, prognosis, chronic, symptom, virus, bacteria, cardiac, dermatology, cardiology
+3: benign, malignant, acute, fracture, hemorrhage | haemorrhage, asthma, pneumonia, hypertension, femur, cranium, inflammation, placebo, neurology, trauma, antibiotic, hepatitis, arthritis
+4: hypothermia, tachycardia, carcinoma, syndrome, edema | oedema, sepsis, hematoma | haematoma, lesion, pathology, psychology, pediatric, thrombosis, embolism, analgesic, vertigo, coma, remission, ulcer, suture, aneurysm, epidemic, pandemic
+5: bradycardia, ischemia, stat, cyanosis, idiopathic, subcutaneous, dyspnea, palpitation, erythema, tinnitus, prophylaxis, necrosis, stenosis, hyperglycemia, hypoglycemia, pruritus, rhinitis, in vitro, in utero, anaphylaxis, sclerosis, metastasis, febrile, prosthesis, aphasia, apnea
+
+## A way to stay healthy
+1: exercise | work out, eat vegetables | eat healthy | eat well | healthy diet, sleep | get enough sleep, drink water, dont smoke | not smoking | quit smoking
+2: eat fruit, wash your hands | hand washing, brush your teeth, take vitamins | vitamins, go for a walk | walking | walk, run | running | jogging, see the doctor | get checkups | checkups
+3: yoga, meditate | meditation, stretch | stretching, swim | swimming, floss, get vaccinated | vaccines, cycling | ride a bike, less sugar | cut down on sugar, reduce stress | relax, wear sunscreen | sunscreen, lose weight, get sunshine | sunlight | get outside
+4: avoid alcohol | drink less alcohol, eat breakfast, less salt, lift weights | strength training, less screen time, eat fiber | eat fibre, wear a seat belt, take the stairs, laugh, spend time with friends | socialize, dance | dancing, deep breathing | breathe deeply, eat less junk food | avoid junk food
+5: good posture | sit up straight, wear a helmet, tai chi, pilates, know your family history, practice gratitude, journaling, check your blood pressure, volunteer, eat fish, fasting | intermittent fasting, take breaks, own a pet | get a pet, read, cook at home, use hand sanitizer, stay home when sick
+
+## A phobia, by its proper name or what it's a fear of
+1: arachnophobia | spiders | fear of spiders, claustrophobia | small spaces | fear of small spaces, acrophobia | heights | fear of heights
+2: hydrophobia | aquaphobia | water, clowns | coulrophobia | fear of clowns, the dark | nyctophobia, snakes | ophidiophobia, flying | aerophobia, agoraphobia | open spaces | crowds, germs | germaphobia | mysophobia, needles | trypanophobia
+3: dogs | cynophobia, public speaking | glossophobia, thunder | astraphobia | lightning, holes | trypophobia, social phobia | people | anthropophobia, blood | hemophobia, xenophobia | strangers, cats | ailurophobia, the dentist | dentophobia, fire | pyrophobia
+4: triskaidekaphobia | the number 13, birds | ornithophobia, death | thanatophobia | necrophobia, insects | entomophobia | bugs, cockroaches | katsaridaphobia, deep water | thalassophobia | deep ocean, ghosts | phasmophobia, being alone | autophobia | monophobia, mice | musophobia, vomiting | emetophobia, doctors | iatrophobia
+5: arachibutyrophobia | peanut butter, hippopotomonstrosesquippedaliophobia | long words, bees | apiphobia | melissophobia, balloons | globophobia, gephyrophobia | bridges, dolls | pediophobia, frogs | ranidaphobia, books | bibliophobia, flowers | anthophobia, friday the 13th | paraskevidekatriaphobia, losing your phone | nomophobia, cooking | mageirocophobia, chickens | alektorophobia, buttons | koumpounophobia, sharks | galeophobia, driving | vehophobia, school | didaskaleinophobia, horses | equinophobia
+
+## A dental word, tool or treatment
+1: cavity, filling, braces, toothbrush, drill
+2: floss | dental floss, toothpaste, crown, root canal, x-ray, mouthwash, gums, plaque, dentures | false teeth, molar
+3: retainer, enamel, fluoride, wisdom teeth | wisdom tooth, chair | dentists chair, mirror | dental mirror, canine, incisor, extraction | tooth extraction | pulling a tooth, cleaning, novocaine | anesthetic | numbing shot, whitening | teeth whitening, tartar, implant | dental implant
+4: gingivitis, bridge, veneers, premolar | bicuspid, hygienist | dental hygienist, bite, overbite, suction, mask, sealant, abscess, baby teeth, invisalign | clear aligners
+5: periodontist | periodontitis, orthodontist, dentin | dentine, pulp, amalgam, scaler, malocclusion, bruxism | teeth grinding, underbite, mouth guard | night guard, probe, headgear, water flosser | waterpik, nitrous oxide | laughing gas, endodontist, impression | mold, curing light, cementum, inlay, spacer
+
+## Something you do or have when you catch a cold
+1: tissues, cough, sneeze | sneezing, runny nose, soup | chicken soup
+2: sleep | rest | stay in bed, medicine | cold medicine, cough drops | throat lozenges, sore throat, tea | hot tea, fever, stuffy nose | blocked nose | congestion, stay home | day off work | miss school
+3: honey, blow your nose, drink water | fluids, headache, vitamin c | orange juice | oranges, thermometer, blanket, hot water bottle, red nose, watch tv | watch movies, cough syrup, chills
+4: humidifier, nasal spray, gargle salt water | salt water, hot bath | hot shower, lemon, ginger, watery eyes, lose your voice | hoarse voice, vapor rub | vicks | vaporub, wash hands, aches
+5: steam inhalation | steam, echinacea, zinc, decongestant, postnasal drip, menthol, earache, ginger ale, popsicles, garlic, call the doctor, loss of appetite, loss of taste, hot toddy, neti pot, extra pillows, elderberry, phlegm | mucus
+
+## Something about pregnancy, babies or childbirth
+1: baby, diapers | nappies, midwife, crib | cot, baby shower
+2: morning sickness, ultrasound | sonogram, contractions | labor | labour, cravings, twins, bottle, hospital, pacifier | dummy, stroller | pram
+3: due date, c-section | cesarean, water breaking | water breaks, maternity clothes, epidural, bump | baby bump, umbilical cord, formula, breastfeeding, first trimester | trimester, maternity leave, onesie, obstetrician, kicking, car seat, sleepless nights | no sleep, gender reveal, baby name
+4: placenta, nursery, doula, swaddle | swaddling, embryo | fetus, folic acid | prenatal vitamins, delivery room, birth certificate, womb | uterus, incubator, burping, lullaby, premature birth | premature, baby monitor, colic, stretch marks, swollen feet
+5: apgar score, amniotic fluid, vernix, birthing ball, lamaze, braxton hicks, nesting, breech, quickening, colostrum, soft spot | fontanelle, paternity leave, forceps, moses basket, cradle cap, neonatal unit | nicu, push present, water birth, triplets
+
+## A branch of medicine or health science
+1: surgery, pediatrics | paediatrics, cardiology, nursing, dentistry
+2: dermatology, neurology, psychiatry, radiology, oncology, pharmacy | pharmacology, psychology
+3: gynecology | gynaecology, obstetrics, orthopedics | orthopaedics, anesthesiology | anaesthetics, ophthalmology, urology, immunology, pathology, physical therapy | physiotherapy, emergency medicine, family medicine | general practice, nutrition | dietetics, optometry
+4: endocrinology, gastroenterology, hematology | haematology, geriatrics, nephrology, rheumatology, genetics, epidemiology, sports medicine, public health, virology, anatomy, podiatry, physiology, forensic medicine | forensics
+5: otolaryngology | ent, pulmonology, neonatology, toxicology, hepatology, audiology, proctology, palliative care, occupational therapy, nuclear medicine, histology, speech therapy | speech pathology, microbiology, tropical medicine, critical care | intensive care, chiropractic, acupuncture, homeopathy, midwifery, bariatrics
+
+## A body process or thing your body does by itself
+1: breathing | breathe, sneezing | sneeze, digestion | digest food, blinking | blink, heartbeat | pumping blood | heart beating
+2: sweating | sweat, coughing | cough, yawning | yawn, burping | burp, hiccups | hiccuping, sleeping | sleep, crying | cry, healing | heal | healing cuts
+3: growing | grow, blood circulation | circulation, farting | fart | passing gas, shivering | shiver, dreaming | dream, blushing | blush, swallowing, hair growth | growing hair, itching, snoring | snore, urination | peeing | pee, goosebumps, fighting infection | immune response
+4: metabolism, growing nails | nail growth, puberty, aging | ageing, clotting | blood clotting | scabbing, reflexes, balance, vomiting | throwing up, making saliva | salivating | drooling, fever, regulating temperature, ovulation | menstruation, cell division | making new cells, tanning, bruising
+5: respiration, homeostasis, peristalsis, producing hormones, pupil dilation | pupils dilating, filtering blood, storing fat, shedding skin, bone growth, inflammation, swelling, stomach growling | stomach rumbling, ear popping, making vitamin d, fight or flight, producing bile, muscle twitch | twitching, producing earwax, losing baby teeth, circadian rhythm
+
+# ---- Math ----
+
+## A two-dimensional shape
+1: circle, square, triangle, rectangle
+2: pentagon, hexagon, octagon, oval, diamond | rhombus, star
+3: trapezoid | trapezium, parallelogram, heptagon | septagon, decagon, ellipse, semicircle | half circle, heart, crescent, polygon
+4: nonagon, kite, quadrilateral, dodecagon, cross, arrow, isosceles triangle, equilateral triangle, right triangle, scalene triangle, pentagram
+5: hendecagon | undecagon, annulus | ring, sector, icosagon, squircle, lune, arbelos, cardioid, hexagram, astroid, nephroid, limacon, lemniscate, deltoid, reuleaux triangle, chiliagon, stadium
+
+## A three-dimensional shape
+1: cube, sphere | ball, pyramid, cone, cylinder
+2: rectangular prism | cuboid, prism, triangular prism, box
+3: tetrahedron | triangular pyramid, hemisphere, octahedron, dodecahedron, hexagonal prism, donut | torus | doughnut, square pyramid
+4: icosahedron, pentagonal prism, ellipsoid, egg | ovoid, tube, polyhedron, octagonal prism, helix | spiral
+5: frustum, rhombohedron, parallelepiped, truncated icosahedron, cuboctahedron, antiprism, tesseract | hypercube, hyperboloid, paraboloid, mobius strip, klein bottle, hexahedron, spheroid, pentagonal pyramid, bipyramid, menger sponge, wedge
+
+## A prime number under 100
+1: 2 | two, 3 | three, 5 | five, 7 | seven
+2: 11 | eleven, 13 | thirteen, 17 | seventeen, 19 | nineteen
+3: 23, 29, 31, 37
+4: 41, 43, 47, 53, 59, 61, 97
+5: 67, 71, 73, 79, 83, 89
+
+## A square number (a whole number times itself)
+1: 4 | four, 9 | nine, 16 | sixteen, 25
+2: 1 | one, 36, 49, 64, 81, 100 | hundred
+3: 144, 121, 169, 225, 400, 0 | zero
+4: 196, 256, 289, 324, 361, 625, 900
+5: 441, 484, 529, 576, 676, 729, 784, 841, 961, 1024, 1600, 2500, 3600, 4096, 4900, 6400, 8100, 1225, 1296, 1444, 2025, 2401, 6561
+
+## A topic in math class
+1: algebra, geometry, fractions, multiplication | times tables, addition
+2: subtraction, division | long division, calculus, percentages | percent, decimals, trigonometry, statistics, probability, equations
+3: shapes, area, graphs | graphing, angles, exponents | powers, square roots, word problems, perimeter, pythagorean theorem | pythagoras, negative numbers | integers, ratios, volume, prime numbers, measurement, telling time | time, money
+4: polynomials, matrices, logarithms, place value, averages | mean median and mode, functions, inequalities, circles, sequences, factoring | factorising, symmetry, order of operations | pemdas | bodmas, sets | set theory, vectors, rounding, quadratic equations | quadratics, slope, coordinates
+5: complex numbers | imaginary numbers, derivatives | differentiation, integrals | integration, limits, differential equations, proofs, linear algebra, number theory, permutations | combinations, scientific notation, surds | radicals, transformations, topology, greatest common factor, least common multiple, tessellations, box plots, bearings, simultaneous equations | systems of equations, tangents
+
+## A math symbol, by name
+1: plus | plus sign | addition sign, minus | minus sign | subtraction sign, equals | equal sign, multiplication sign | times | times sign, division sign | divide
+2: pi, percent | percent sign, square root | radical, greater than, less than, infinity
+3: decimal point, parentheses | brackets, fraction bar | fraction line, exponent | caret, not equal to | not equal, approximately equal to | approximately, plus or minus | plus-minus, degree, angle
+4: sigma | summation | sum, theta, factorial | exclamation point, delta, integral | integral sign, absolute value, ratio | colon, greater than or equal to, less than or equal to, variable x | x, square bracket, curly braces | braces
+5: union, intersection, therefore, empty set | null set, element of | is an element of, for all, there exists, subset, congruent, similar | tilde, parallel, perpendicular, dot product, partial derivative, nabla | del, proportional to, because, logical and | and, logical or | or, lambda, phi, vinculum, ellipsis, prime, floor, ceiling
+
+## A tool or object used in math or measuring
+1: ruler, calculator, protractor, compass, pencil
+2: graph paper, abacus, scale | balance, tape measure | measuring tape, paper, meter stick | yardstick, computer
+3: set square | triangle, eraser, dice | die, whiteboard | chalkboard | blackboard, textbook, spreadsheet, clock | stopwatch, thermometer, number line, fraction tiles | fraction bars, measuring cup, graphing calculator
+4: slide rule, flash cards, counters | blocks | cubes, t-square, base ten blocks, coins, geoboard, notebook, tangrams, formula sheet, spinner, caliper
+5: cuisenaire rods, napiers bones, french curve, multiplication table | times table chart, unifix cubes, log tables | logarithm tables, planimeter, spirograph, micrometer, pantograph, astrolabe, theodolite, trundle wheel, sextant, pattern blocks, geometry software
+
+## A famous mathematician or person known for math
+1: pythagoras, albert einstein | einstein, isaac newton | newton, archimedes, euclid
+2: alan turing | turing, katherine johnson, rene descartes | descartes, fibonacci | leonardo of pisa, blaise pascal | pascal, ada lovelace, stephen hawking
+3: carl friedrich gauss | gauss, leonhard euler | euler, john nash | nash, pierre de fermat | fermat, srinivasa ramanujan | ramanujan, hypatia, gottfried leibniz | leibniz, galileo, eratosthenes
+4: bernhard riemann | riemann, georg cantor | cantor, kurt godel | godel, david hilbert | hilbert, emmy noether | noether, john von neumann | von neumann, al-khwarizmi, sophie germain, john venn | venn, george boole | boole, maryam mirzakhani, paul erdos | erdos, joseph fourier | fourier, dorothy vaughan, mary jackson, andrew wiles | wiles
+5: evariste galois | galois, niels henrik abel | abel, brahmagupta, aryabhata, augustin-louis cauchy | cauchy, pierre-simon laplace | laplace, joseph-louis lagrange | lagrange, sofia kovalevskaya | kovalevskaya, henri poincare | poincare, benoit mandelbrot | mandelbrot, grigori perelman | perelman, terence tao, john conway, jacob bernoulli | bernoulli, thales, diophantus, omar khayyam, girolamo cardano | cardano, john napier | napier, maria agnesi, thomas bayes | bayes, emilie du chatelet, bertrand russell, mary somerville, benjamin banneker, zu chongzhi, martin gardner, august mobius | mobius, felix klein, g h hardy, marjorie rice
+
+## A word for a part of a number, sum or calculation
+1: digit, sum | total, remainder, fraction, decimal
+2: numerator, denominator, product, difference, quotient, answer, equals
+3: factor, exponent | power | index, multiple, percentage | percent, divisor, square root, ones | units, tens, hundreds, variable, place value
+4: dividend, addend, coefficient, integer, term, constant, mixed number, base, decimal place, carry, reciprocal, average | mean, thousands, expression
+5: subtrahend, minuend, multiplicand, multiplier, mantissa, summand, radicand, augend, logarithm, operand, operator, improper fraction, tenths, hundredths, common denominator, vulgar fraction, exponential, significant figure
+
+## A type of number
+1: prime | prime number, even, odd, whole | whole number, negative
+2: positive, decimal, fraction, square | perfect square, integer, rational, irrational
+3: imaginary, real, natural | counting number, composite, complex, infinite | infinity, mixed | mixed number, round | round number, cardinal, ordinal, roman numeral, cube | cube number, binary
+4: perfect, triangular, fibonacci, lucky, phone | phone number, factorial, transcendental, palindromic | palindrome, random, consecutive, hexadecimal
+5: amicable, mersenne | mersenne prime, twin prime, abundant, deficient, happy, algebraic, surreal, catalan, bernoulli, armstrong | narcissistic, sphenic, transfinite, carmichael, octal, pentagonal, tetrahedral, semiprime, p-adic, quaternion, vampire, hyperreal
+
+## A unit for measuring length or distance
+1: inch, foot | feet, mile, meter | metre, centimeter | centimetre | cm
+2: yard, kilometer | kilometre | km, millimeter | millimetre | mm, light year
+3: nautical mile, fathom, furlong, league, nanometer | nanometre, micrometer | micron | micrometre, hand
+4: astronomical unit | au, parsec, cubit, chain, football field, angstrom, decimeter | decimetre, block | city block, span, rod | pole | perch
+5: pica, smoot, picometer, planck length, hectometer | hectometre, decameter | dekameter | decametre, barleycorn, ell, mil | thou, link, point, light second, light minute, li, verst, stadion | stadium | stade, cable length | cable, femtometer | fermi, megaparsec, pace, beard-second
+
+## A unit of volume, weight or cooking measure
+1: cup, gallon, pound | lb, teaspoon | tsp, tablespoon | tbsp
+2: liter | litre, ounce | oz, gram | g, kilogram | kilo | kg, pint, quart, ton | tonne
+3: milliliter | millilitre | ml, pinch, stone, milligram | mg, fluid ounce, dash, barrel, cubic meter | cubic metre, carat
+4: bushel, peck, dram, cubic centimeter | cc, stick of butter | stick, handful, grain, smidgen, shot, drop, cubic foot, microgram, dollop, jigger
+5: firkin, hogshead, gill, scruple, pennyweight, troy ounce, slug, hundredweight, centiliter | centilitre, keg, tun, cord, acre-foot, kilderkin, minim, newton, bale, pood, catty, tael, coomb, deciliter | decilitre, butt
+
+## Something that always comes in a set number, like a dozen eggs
+1: dozen eggs | eggs | dozen, pair of shoes | shoes, days of the week | seven days, fingers, deck of cards | cards
+2: months | twelve months, toes, twins, seasons | four seasons, trio | three musketeers, wheels on a car, planets, pair of socks | socks
+3: states | fifty states, triplets, continents, players on a team | baseball team, letters of the alphabet | alphabet, hours in a day, senses | five senses, minutes in an hour, seven dwarfs | seven dwarves, decade | ten years, olympic rings, oceans
+4: legs on a spider | spider legs, piano keys, bakers dozen | donuts, century, couple, primary colors, strings on a guitar, fortnight, zodiac signs, beatles, chess pieces, golf holes | holes on a golf course, wonders of the world, quartet | string quartet, great lakes
+5: ream of paper | ream, score, gross, octet, quintuplets, quintet, arms on a starfish, dominoes, blackbirds baked in a pie, cards in a suit, sides of a die, nine muses, bowling pins, six pack, cricket team, octave, ten commandments, deadly sins, days of christmas
+
+## Something you'd use math for in real life
+1: shopping | groceries, cooking | baking | recipes, money | budgeting | budget, taxes, building | construction
+2: tipping | tip | leaving a tip, telling time | time, banking | bank, measuring | measuring a room, paying bills | bills, sales | discounts, splitting the bill, science
+3: driving | speed, engineering, sports | keeping score | sports statistics, travel | trip planning, counting change | making change, video games | coding | programming, sewing | knitting, mortgage | loan, architecture, weather forecast, medicine | dosage, investing | stocks
+4: painting a room, carpentry | woodworking, music, astronomy, gas mileage | fuel economy, telling your age, gardening | landscaping, map reading | navigation, card games | board games | poker, currency exchange | exchange rates, exercise | counting calories, insurance, scheduling | calendar
+5: tiling a floor | tiling, cryptography | encryption, elections | voting, photography, designing clothes, tournament brackets, quilting, 3d printing, animation, seating plans, surveying, seating chart, population | census, salary | payroll, origami, time zones, unit prices | comparing prices, packing a suitcase, space travel | rocket launches
+
+## Something that comes in or is shaped like a sphere
+1: ball | basketball | soccer ball, planet | earth | globe, moon, marble, orange
+2: sun, bubble, bowling ball, snowball, pearl, golf ball, tennis ball, gumball
+3: eyeball | eye, baseball, disco ball, crystal ball, christmas ornament | ornament | bauble, meatball, grape, pea, blueberry, beach ball, jupiter, cherry
+4: ball bearing, cannonball, bead, pinball, ping pong ball, scoop of ice cream, melon | cantaloupe, wrecking ball, snow globe, cueball | pool ball, lollipop, death star, water balloon, head of lettuce | lettuce | cabbage
+5: water droplet | raindrop, spaceship earth, pom pom, bath bomb, jawbreaker, peppercorn, falafel, truffle, arancini, dandelion | dandelion clock, bb pellet | bb, tapioca pearl | boba, ball of yarn | yarn, fishbowl, atom, dung ball, hamster ball, malted milk ball, magic 8 ball
+
+## A type of average, chart, statistic or data word
+1: mean | average, median, mode, bar graph | bar chart, pie chart
+2: range, line graph | line chart, survey | poll, percentage | percent, probability, data, table
+3: histogram, pictograph | pictogram, scatter plot | scatter graph, sample, standard deviation, tally | tally chart, outlier, correlation, frequency, population, trend
+4: variance, bell curve | normal distribution, box plot | box and whisker plot, stem and leaf plot | stem and leaf, percentile, quartile, margin of error, venn diagram, random sample, bias, census, line of best fit | trend line | regression line, maximum, minimum
+5: regression, p-value, null hypothesis | hypothesis, confidence interval, skew | skewness, interquartile range | iqr, chi-square | chi squared, t-test, expected value, histogram bin, anova, z-score, heat map, causation, dot plot, standard error, kurtosis, geometric mean, harmonic mean, weighted average, bubble chart, poisson distribution, binomial distribution, radar chart, cumulative frequency
+
+## Something with exactly or usually four of something
+1: car | wheels on a car, square, dog | cat | cow | horse, seasons, table | table legs | chair
+2: rectangle, clover | four leaf clover, quarters | quarters in a dollar, beatles, suits in a deck of cards | card suits | suits, points of the compass | compass | directions, ghosts in pac-man | pac-man ghosts
+3: teletubbies, violin | violin strings, hogwarts houses, baseball diamond | bases, elephant, football downs | downs, ninja turtles, weeks in a month, golden girls, chambers of the heart | heart, quartet | string quartet, fantastic four, quadruplets
+4: gospels, leap year, horsemen of the apocalypse | four horsemen, ukulele | ukulele strings, grand slam tournaments | grand slams, quarts in a gallon, blood types, presidents on mount rushmore | mount rushmore, nucleotides | dna bases, basic operations, tetris block | tetromino | tetris pieces, square dance couples, wisdom teeth, tires
+5: elements | classical elements, noble truths, bass guitar | bass guitar strings, pevensie children | pevensies, ghostbusters, butterfly wings, stomach compartments of a cow | cow stomachs, galilean moons, inner planets | rocky planets, movements in a symphony | symphony, connect four, tetrahedron faces | tetrahedron, march sisters | little women, evangelists, estate railways | railroads in monopoly | monopoly railroads, candles on an advent wreath | advent candles
+
+## Something with exactly three of something
+1: triangle, tricycle, three little pigs | little pigs, three musketeers | musketeers, traffic light
+2: trio, triplets, three blind mice | blind mice, three wise men | wise men, clover | shamrock, primary colors | primary colours, goldilocks and the three bears | three bears | goldilocks, tripod, strikes in baseball | strikes
+3: medals | olympic medals, meals a day | meals, three stooges, bowling ball | bowling ball holes, hat-trick, genie wishes | wishes, trilogy | star wars trilogy, trident, branches of government, states of matter, feet in a yard, triathlon
+4: triceratops, balalaika | balalaika strings, piano pedals, teaspoons in a tablespoon, powerpuff girls, fates, cerberus | cerberus heads, billy goats gruff | three billy goats gruff, ship masts, triple jump, ring circus | three ring circus, neapolitan ice cream, insect body parts, outs in an inning, wheels on a tuk tuk | tuk tuk | rickshaw, act play
+5: triumvirate, tenors | three tenors, haiku lines | haiku, octopus hearts, tic tac toe | noughts and crosses, macbeth witches | witches in macbeth, semicolon, chipmunks | alvin and the chipmunks, bones in the ear | ear bones, trinity | holy trinity, triptych, bronte sisters, laws of motion | newtons laws, laws of robotics, waltz | waltz time, rock paper scissors, caballeros, huey dewey and louie, sloth toes | sloth, jonas brothers, bee gees, pyramids of giza
+
+## A math or logic puzzle, game or curiosity
+1: sudoku, rubiks cube, crossword | crossword puzzle, maze, tic tac toe | noughts and crosses
+2: chess, magic square, tetris, jigsaw | jigsaw puzzle, brain teaser, riddle, tangram, kenken
+3: tower of hanoi, nonogram | picross, 2048, minesweeper, connect four, dominoes, logic grid | logic puzzle | einsteins riddle, word problem, optical illusion, set, checkers, 24 | the 24 game, matchstick puzzle, connect the dots, battleship
+4: mobius strip, pascals triangle, fibonacci sequence | fibonacci, monty hall problem | monty hall, birthday paradox | birthday problem, pi, golden ratio, sliding puzzle | fifteen puzzle | 15 puzzle, mastermind, escape room, river crossing | river crossing puzzle | fox goose and corn, go, nim, prisoners dilemma, prime spiral
+5: kakuro, bridges of konigsberg | seven bridges of konigsberg | konigsberg bridges, travelling salesman | traveling salesman problem, klein bottle, game of life | conways game of life, collatz conjecture, fermats last theorem, four color theorem, penrose tiles | penrose tiling, eight queens | eight queens puzzle, knights tour, pentominoes, soma cube, hashi | hashiwokakero, infinite hotel | hilberts hotel, zenos paradox | achilles and the tortoise, sprouts, mandelbrot set, goldbach conjecture, trolley problem, cryptarithm | alphametic, menger sponge, koch snowflake, hex
+
+## Something with a price, code or number printed on it
+1: money | dollar bill | bank note | cash, phone, ticket, credit card | debit card, clock | watch
+2: house | mailbox, license plate | number plate | car, jersey | sports jersey, calendar, book, price tag, calculator, ruler, receipt
+3: lottery ticket, playing card | cards, passport, bus, dice, speed limit sign | speed sign, scale, keyboard, coin, cereal box | food package, stamp, remote control | remote, elevator buttons | elevator, measuring cup, thermometer
+4: pool ball | billiard ball, race bib | race car, shoe | shoe box, check | cheque, bingo card, birthday candle | birthday cake, id card | drivers license, dartboard, roulette wheel, clothing label | clothes tag, barcode, hotel room door | hotel key, oven, microwave, scoreboard, library book
+5: gas pump, egg | egg carton, pencil, battery, serial plate | laptop, fire engine | fire truck, light bulb, monopoly board, airplane | plane, prescription bottle | medicine bottle, safe | combination lock, parking meter, abacus, sundial, tax form, invoice, boxing scorecard, runway, golf ball, thermostat
+
+## A shape-related or geometry word
+1: angle, circle, side, corner, line
+2: area, perimeter, radius, diameter, triangle, square, edge, height | altitude, length | width
+3: circumference, volume, vertex | vertices, right angle, pi, parallel, face, point, symmetry, curve, base, degree, polygon, perpendicular
+4: hypotenuse, chord, arc, tangent, surface area, acute angle | acute, obtuse angle | obtuse, axis, plane, ray, diagonal, protractor, congruent, line segment | segment, reflection, rotation, quadrilateral
+5: apothem, bisector | angle bisector, secant, sector, reflex angle | reflex, polyhedron, coordinates, euclid, theorem, translation, dilation | enlargement, tessellation, centroid, circumcenter, incenter, orthocenter, midpoint, median, cosine, sine, supplementary | supplementary angles, complementary | complementary angles, golden ratio, axiom, locus, cross section
+
+# ---- Computers and technology ----
+
+## A computer pioneer, tech founder or famous programmer
+1: bill gates | gates, steve jobs | jobs, elon musk | musk, mark zuckerberg | zuckerberg, jeff bezos | bezos
+2: alan turing | turing, ada lovelace | lovelace, steve wozniak | wozniak, tim berners-lee | berners-lee, larry page, sergey brin
+3: charles babbage | babbage, grace hopper | hopper, linus torvalds | torvalds, katherine johnson, tim cook, bill hewlett, jack dorsey, paul allen, john von neumann | von neumann, satya nadella, sundar pichai, sam altman, jensen huang
+4: dennis ritchie, margaret hamilton, vint cerf, larry ellison, michael dell, gordon moore, claude shannon, ken thompson, guido van rossum, hedy lamarr, marissa mayer, reed hastings, sheryl sandberg, john mccarthy, shigeru miyamoto
+5: donald knuth, edsger dijkstra | dijkstra, bjarne stroustrup, james gosling, brian kernighan, douglas engelbart, konrad zuse, john backus, barbara liskov, marvin minsky, radia perlman, bob kahn, jack kilby, robert noyce, andy grove, geoffrey hinton, richard stallman, brendan eich, john atanasoff, joseph weizenbaum, niklaus wirth, susan kare, karen sparck jones, seymour cray, alan kay, ray tomlinson, larry wall, john carmack, tony hoare, gary kildall
+
+## A term programmers use
+1: code, bug, loop, function, variable
+2: debug | debugging, algorithm, array, string, class, compile | compiler
+3: if statement | if, else, integer, boolean, object, method, database, syntax, script, library, comment, server, api, recursion, crash, program, software
+4: git, commit, framework, parameter, argument, inheritance, binary, hash, stack, queue, null, pointer, merge, refactor, exception, while loop, for loop, constant, terminal, branch, open source, interface
+5: linked list, stack overflow, polymorphism, garbage collection, race condition, deadlock, lambda, closure, unit test, pull request, big o | big o notation, semaphore, hash table | hash map, binary tree, encapsulation, memory leak, concurrency, singleton, iterator, tuple, float, regex | regular expression, cache, thread, callback, kernel, namespace, enum, dependency injection, off by one error, spaghetti code, segmentation fault
+
+## Something you find on a computer desk
+1: monitor | screen, keyboard, mouse, computer, printer
+2: speakers, mouse pad, lamp | desk lamp, laptop, headphones | headset, pen, webcam | camera
+3: coffee | coffee mug | mug, notebook | notepad, phone, sticky notes | post-it notes, usb stick | flash drive | memory stick, cables | wires, paper, router, charger, books, stapler, pencil holder | pen holder, plant, water bottle, microphone
+4: calculator, scanner, hard drive | external hard drive, docking station, snacks | crumbs, power strip | surge protector, photo frame | picture, tablet, usb hub, calendar, monitor stand | laptop stand, clock, paper clips, tissues, dust
+5: wrist rest, stress ball, stylus | graphics tablet, rubber duck, fidget toy, coaster, in tray | inbox, game controller, desk fan | fan, blue light glasses | glasses, monitor arm, figurine | funko pop, label maker, compressed air, ring light, screwdriver, modem
+
+## A cyber security threat, online danger or way to stay safe online
+1: virus, hacker | hacking, password | strong password, spam, scam
+2: phishing, antivirus | antivirus software, identity theft, malware, firewall, cyberbullying
+3: trojan | trojan horse, two-factor authentication | 2fa, ransomware, spyware, worm, private browsing | incognito mode, updates | software updates, dont share personal information, fake news, vpn, pop-ups | pop up ads, data breach, encryption
+4: backup | backing up files, parental controls, fake website, keylogger, adware, catfish | catfishing, fingerprint | fingerprint scan, face id | face recognition, security questions, dont click links | suspicious links, cookies, trolls, credit card theft, captcha, password manager
+5: denial of service | ddos, botnet, rootkit, social engineering, zero day, man in the middle | man in the middle attack, brute force | brute force attack, sql injection, deepfake, doxxing, logic bomb, passkey, public wifi, skimming, whaling, cryptojacking, spoofing, backdoor, white hat hacker, https | padlock icon
+
+## Something you can do with a computer
+1: play games | games | gaming, email | send email, type | write | write essays, watch videos | youtube, homework
+2: shop | shop online | online shopping, browse the internet | surf the web | search the internet, social media | facebook, watch movies | netflix, listen to music | music, work, code | program | programming
+3: draw | digital art, video call | video chat | zoom, print | print documents, edit photos | photoshop, research, pay bills | online banking, read news | read the news, make a presentation | powerpoint, chat | message friends, spreadsheets | excel, learn | take classes, edit videos | video editing, book a trip | book flights
+4: design | graphic design, make music, download files, store photos, calculate | do math, blog, animate | animation, stream | livestream, play solitaire | solitaire, translate, make a website | build a website, read ebooks | read, find directions | maps, file taxes | do taxes, date | online dating
+5: mine bitcoin, 3d modeling | 3d design | cad, simulate | run simulations, hack, back up your phone, burn a cd, weather forecasting, trade stocks, podcast | record a podcast, genealogy | family tree, sequence dna, chess | play chess, train ai, encrypt files, scan documents, publish a book, print labels, control robots
+
+## A piece of old or retro technology
+1: floppy disk, cassette tape | cassette, vhs | vhs tape | vcr, typewriter, record player | turntable | phonograph
+2: walkman, pager | beeper, rotary phone, flip phone, cd player | cd, fax machine, payphone | phone booth, polaroid camera | polaroid, game boy, ipod, dvd player | dvd, boombox
+3: film camera | camera film, 8-track, overhead projector, black and white tv, telegraph, blackberry, dial-up internet | dial-up | modem, atari, answering machine, slide projector, nokia, tube tv | crt, tamagotchi, mp3 player, jukebox, radio
+4: palm pilot | pda, zip drive, slide rule, minidisc, laserdisc, betamax, nes | nintendo, walkie talkie, abacus, gramophone, camcorder, commodore 64, encyclopedia cd-rom | encarta, calculator watch, dot matrix printer, floppy drive, transistor radio, sega genesis | mega drive, discman, etch a sketch
+5: punch card, telex, mimeograph, view-master, apple ii, zune, trackball, eniac, zx spectrum, reel to reel, wax cylinder, speak and spell, teletype, microfilm | microfiche, vacuum tube, microfiche reader, pong console, amiga, word processor, adding machine, dictaphone, super 8 | super 8 camera, minitel, flashbulb, betacam, kinetoscope, pneumatic tube, hd dvd, answering service
+
+## A type of robot, or a job a robot or AI can do
+1: vacuum | robot vacuum | roomba, cleaning, build cars | factory robot | assembly line, cook | cooking, drive | self-driving car | driverless car
+2: drone, surgery | surgical robot, chatbot | answer questions | chat, voice assistant | alexa | siri, deliveries | deliver packages | delivery robot, mow the lawn | lawn mower
+3: mars rover | rover, bomb disposal, translate | translation, play chess | chess, write | write essays, make art | draw | art, android | humanoid, farming | pick fruit, security guard | security, warehouse robot | pack boxes, weather forecasting, waiter | serve food, customer service
+4: drive trucks, exoskeleton, pet robot | robot dog, search and rescue, recommend movies | recommend songs, spam filter, write code | coding, read x-rays | diagnose diseases, industrial arm | robotic arm, face recognition, cashier | self checkout, companion, make coffee | barista, milk cows, dishwasher | wash dishes
+5: nanobot | nanorobot, welding, painting, fold laundry, pool cleaner, window cleaner, undersea exploration | underwater robot, cyborg, bricklaying, soft robot, pipe inspection, stock trading, fraud detection, composing music | write music, proofreading, sorting mail | sort mail, tutoring | teach, legal research, animatronic, prosthetic hand | bionic arm, inspect bridges, swarm robot
+
+## A website, app or online service you'd use to get something done
+1: google, amazon, youtube, facebook, gmail
+2: google maps | maps, uber, netflix, instagram, wikipedia, spotify, paypal, whatsapp, ebay
+3: zoom, twitter | x, lyft, doordash, airbnb, venmo, google docs, chatgpt, linkedin, pinterest, reddit, dropbox, snapchat, tiktok, yelp, waze, outlook, bing, uber eats, etsy
+4: google translate, expedia, duolingo, craigslist, skype, twitch, yahoo, hulu, slack, shazam, imdb, webmd, instacart, zillow, canva, booking.com, indeed, khan academy, messenger, discord, grubhub, tripadvisor, claude
+5: github, stack overflow, trello, notion, evernote, wordpress, squarespace, eventbrite, ancestry, coursera, strava, kickstarter, ticketmaster, taskrabbit, docusign, mapquest, turbotax, goodreads, microsoft teams, nextdoor, opentable, soundcloud, weebly, quora, tinder, gofundme, wolfram alpha, internet archive | wayback machine, mint, calm, headspace, doodle
+
+# ---- Science, places and books ----
+
+## A thing you'd see on a science lab bench
+1: microscope, test tube, beaker, bunsen burner, goggles | safety goggles
+2: gloves, chemicals, flask | erlenmeyer flask | conical flask, scale | balance, thermometer, lab coat, petri dish
+3: pipette, funnel, magnet, tongs, ruler, slide | microscope slide, notebook | lab notebook, graduated cylinder | measuring cylinder, dropper | eye dropper, filter paper | filter, timer | stopwatch, magnifying glass, computer
+4: test tube rack, tweezers | forceps, syringe, scalpel, litmus paper | ph paper, stirring rod | glass rod, mortar and pestle, hot plate, wash bottle, centrifuge, fume hood, sink, fire extinguisher, periodic table, battery
+5: burette | buret, crucible, evaporating dish, watch glass, tripod, wire gauze, retort stand | clamp stand | ring stand, bell jar, incubator, desiccator, spatula, condenser, ph meter, cork | stopper | bung, separatory funnel, magnetic stirrer, inoculation loop | inoculating loop, multimeter | voltmeter, boiling tube, cuvette, volumetric flask, vortex mixer, eyewash station, prism
+
+## Something found in the ocean that isn't an animal
+1: water, sand, salt, seaweed | kelp, waves
+2: shipwreck | ships, treasure, plastic | trash | garbage | pollution, shells | seashells, rocks
+3: submarine, iceberg, coral reef | reef, currents, anchor, islands, trench | mariana trench, bubbles, algae, oil rig | oil, boat, cave, titanic
+4: buoy, fishing net | nets, volcano | volcanoes | underwater volcano, cables | internet cables | undersea cables, tide, driftwood, message in a bottle, scuba divers | divers, hydrothermal vent, sunken city | atlantis, mountains | mountain range, pearls, whirlpool
+5: seagrass, abyssal plain, sediment, lobster pot | lobster trap | crab pot, mid-ocean ridge | mid-atlantic ridge, blue hole, lighthouse, whale fall, manganese nodules, ambergris, plane wreck | airplane wreckage, black smoker, brine pool, continental shelf, guyot, foam, sonar buoy, sunken cannon | cannons, methane, oxygen, fossils
+
+## A character from a famous book or play
+1: harry potter, sherlock holmes, romeo, juliet, cinderella
+2: hamlet, frankenstein, dracula, alice, robin hood, winnie the pooh, peter pan, tom sawyer, scrooge | ebenezer scrooge
+3: macbeth, huckleberry finn, elizabeth bennet, mr darcy | darcy, oliver twist, captain ahab, atticus finch, katniss everdeen | katniss, jo march, willy wonka, matilda, bilbo baggins | bilbo, frodo | frodo baggins, gandalf, don quixote, captain nemo, tarzan, long john silver, mary poppins, james bond, percy jackson, hercule poirot, nancy drew
+4: jane eyre, heathcliff, lady macbeth, othello, holden caulfield, jay gatsby | gatsby, dorian gray, anne of green gables | anne shirley, scout finch, phileas fogg, hester prynne, pip, jean valjean, dr jekyll | mr hyde, robinson crusoe, gulliver, zorro, the hunchback of notre dame | quasimodo, paddington | paddington bear, pippi longstocking, black beauty, miss marple, anna karenina
+5: miss havisham, ishmael, bertie wooster, jeeves, yossarian, winston smith, boo radley, raskolnikov, falstaff, prospero, puck, uriah heep, madame bovary | emma bovary, emma woodhouse, tess of the durbervilles, sydney carton, big brother, ichabod crane, rip van winkle, fagin, philip marlowe, sam spade, inspector javert, dartagnan, eliza doolittle, beowulf, offred, hari seldon, paul atreides, lennie small
+
+## A Shakespeare character
+1: romeo, juliet, hamlet, macbeth, lady macbeth
+2: othello, king lear | lear, julius caesar | caesar, cleopatra, puck, ophelia
+3: mercutio, tybalt, brutus, mark antony | antony, iago, desdemona, prospero, bottom | nick bottom, portia, richard iii, shylock, banquo, henry v, three witches | the witches | weird sisters
+4: oberon, titania, ariel, caliban, falstaff, cordelia, beatrice, benedick, rosalind, viola, laertes, claudius, gertrude, polonius, horatio, miranda, friar laurence, petruchio, macduff, cassius, hermia, lysander, demetrius, helena, malvolio, regan, goneril, duncan, yorick, rosencrantz, guildenstern
+5: benvolio, count paris | paris, orsino, olivia, sebastian, sir toby belch | toby belch, dogberry, leontes, hermione, perdita, fleance, cassio, emilia, edmund, edgar, kent, gloucester, fortinbras, coriolanus, titus andronicus, timon, troilus, cressida, pericles, cymbeline, imogen, antonio, bassanio, touchstone, jaques, orlando, celia, hotspur, enobarbus, octavius, calpurnia, mistress quickly, ferdinand, hero, claudio, don john, peter quince, theseus, hippolyta, malcolm, hecate, feste, andrew aguecheek, bianca
+
+## A play by Shakespeare
+1: romeo and juliet, hamlet, macbeth
+2: a midsummer nights dream, othello, king lear, julius caesar
+3: the tempest, much ado about nothing, twelfth night, the merchant of venice, the taming of the shrew, richard iii, as you like it, henry v, antony and cleopatra
+4: henry iv | henry iv part 1, the comedy of errors, the winters tale, richard ii, coriolanus, henry viii, the merry wives of windsor, alls well that ends well, titus andronicus, henry vi
+5: measure for measure, loves labours lost, cymbeline, pericles, timon of athens, troilus and cressida, king john, the two gentlemen of verona, the two noble kinsmen
+
+## Something a famous inventor invented or worked on
+1: light bulb, kite | kite experiment, electricity, telephone, phonograph
+2: lightning rod, bifocals, motion picture camera | movie camera, airplane, telegraph
+3: battery, franklin stove, steam engine, radio, telescope, cotton gin, printing press, dynamite, car | automobile, sewing machine
+4: stock ticker, alternating current, assembly line, glass armonica, microphone, helicopter, parachute, morse code, vulcanized rubber, fluoroscope
+5: swim fins, odometer, talking doll, flexible catheter, tesla coil, electric pen, mimeograph, concrete houses, frequency hopping, windshield wiper, traffic signal, gas mask, mechanical reaper, kevlar
+
+## A Christmas or holiday character
+1: santa | santa claus, rudolph, elf | elves, grinch, frosty the snowman | frosty | snowman
+2: mrs claus, scrooge | ebenezer scrooge, easter bunny, reindeer, jack frost, tiny tim, angel
+3: gingerbread man, buddy the elf | buddy, kevin mccallister | kevin, cupid, father time, nutcracker, leprechaun, baby jesus, mary, joseph, three wise men | wise men, elf on the shelf, cindy lou who, jack skellington, tooth fairy, charlie brown, st nicholas | saint nicholas
+4: krampus, dasher, dancer, prancer, vixen, comet, blitzen, donner, bob cratchit, jacob marley | marley, ghost of christmas past, ghost of christmas present, ghost of christmas yet to come | ghost of christmas future, the sugar plum fairy, clara, uncle sam, great pumpkin, george bailey, little drummer boy, ralphie | ralphie parker, yukon cornelius, hermey
+5: befana | la befana, sinterklaas, ded moroz | grandfather frost, snegurochka, mouse king, burgermeister meisterburger, heat miser, snow miser, king moonracer, bumble | abominable snowman, clarence, fezziwig, good king wenceslas, belsnickel, yule cat, max the dog | max, hans gruber, cousin eddie, clark griswold, bernard the elf | bernard, baby new year, st valentine, tomten | tomte, st lucia | saint lucy
+
+## A famous landmark or building in the United States
+1: statue of liberty, white house, golden gate bridge, mount rushmore, empire state building
+2: grand canyon, lincoln memorial, washington monument, hollywood sign, disney world | disneyland, times square, space needle
+3: liberty bell, alcatraz, gateway arch | st louis arch, pentagon, brooklyn bridge, niagara falls, old faithful, hoover dam, us capitol | capitol building, alamo, central park, willis tower | sears tower, chrysler building, fenway park, las vegas strip
+4: devils tower, monticello, independence hall, jefferson memorial, mount vernon, graceland, ellis island, one world trade center | freedom tower, cloud gate | the bean, smithsonian, rockefeller center, lombard street, wrigley field, guggenheim museum, vietnam veterans memorial, grand central terminal | grand central station, plymouth rock, arlington national cemetery
+5: biltmore estate | biltmore, fallingwater, cinderella castle, hearst castle, crazy horse memorial, flatiron building, faneuil hall, corn palace, winchester mystery house, wall drug, cadillac ranch, mesa verde, carlsbad caverns, transamerica pyramid, french quarter, uss arizona memorial, pike place market, mackinac bridge, chimney rock, four corners, antelope canyon, delicate arch, martin luther king jr memorial, rock and roll hall of fame, unisphere
+
+## A country with a coast on the Mediterranean Sea
+1: italy, spain, france, greece
+2: egypt, turkey | turkiye, israel
+3: croatia, morocco, malta, cyprus, lebanon, algeria, tunisia, libya
+4: albania, montenegro, syria, monaco
+5: slovenia, bosnia and herzegovina | bosnia, gibraltar, palestine | gaza
+
+## A country where Spanish is an official language
+1: spain, mexico, argentina, colombia
+2: cuba, peru, chile, venezuela
+3: costa rica, dominican republic, ecuador, guatemala, puerto rico, panama
+4: honduras, bolivia, uruguay, el salvador, nicaragua, paraguay
+5: equatorial guinea
+
+## A country whose flag has a star or stars on it
+1: united states | usa | america, china, israel, australia
+2: turkey | turkiye, cuba, brazil, vietnam, new zealand, somalia, chile
+3: pakistan, puerto rico, north korea, morocco, ghana, venezuela, panama, singapore, philippines, honduras, syria
+4: jordan, ethiopia, malaysia, senegal, cameroon, tunisia, algeria, libya, samoa, papua new guinea, bosnia and herzegovina | bosnia, angola, azerbaijan, kosovo, uzbekistan
+5: burkina faso, suriname, togo, mozambique, mauritania, djibouti, nauru, tuvalu, micronesia, marshall islands, solomon islands, cape verde | cabo verde, comoros, myanmar | burma, timor-leste | east timor, south sudan, sao tome and principe, central african republic, guinea-bissau, zimbabwe, turkmenistan, tajikistan, dominica, saint kitts and nevis | st kitts and nevis, liberia, dr congo | democratic republic of the congo, burundi, grenada, slovenia, equatorial guinea, paraguay, republic of the congo | congo, curacao, aruba
+
+## A capital city in Europe
+1: paris, london, rome, madrid, berlin
+2: athens, dublin, amsterdam, vienna, lisbon, moscow, brussels
+3: stockholm, oslo, copenhagen, prague, budapest, warsaw, helsinki, edinburgh, kyiv | kiev, reykjavik
+4: bern | berne, belgrade, zagreb, bucharest, sofia, cardiff, belfast, luxembourg | luxembourg city, monaco, vatican city, minsk, sarajevo, bratislava, riga, tallinn, vilnius
+5: ljubljana, tirana, skopje, podgorica, valletta, nicosia, chisinau, pristina, andorra la vella, san marino, vaduz, tbilisi, yerevan, baku, torshavn, douglas, st peter port, gibraltar
+
+## A capital city in Asia
+1: tokyo, beijing, seoul, new delhi | delhi, bangkok
+2: jerusalem, baghdad, kabul, manila, hanoi, singapore, tehran, jakarta
+3: kuala lumpur, islamabad, riyadh, damascus, beirut, pyongyang, kathmandu, taipei, dhaka, doha, ankara, abu dhabi
+4: amman, phnom penh, ulaanbaatar, muscat, kuwait city, colombo, sanaa, manama, tashkent, vientiane, tbilisi, baku, yerevan
+5: thimphu, male, bishkek, dushanbe, ashgabat, astana, naypyidaw | naypyitaw, dili, bandar seri begawan, sri jayawardenepura kotte | kotte
+
+## A capital city in Africa
+1: cairo, nairobi, pretoria, cape town
+2: accra, algiers, tunis, tripoli, addis ababa, mogadishu
+3: khartoum, dakar, kinshasa, kampala, harare, rabat, kigali, abuja, bloemfontein, lusaka
+4: luanda, bamako, windhoek, monrovia, freetown, maputo, antananarivo, djibouti, gaborone, dodoma, yaounde, brazzaville
+5: ouagadougou, niamey, ndjamena, lome, porto-novo, asmara, bujumbura, gitega, lilongwe, maseru, mbabane, nouakchott, conakry, bissau, banjul, libreville, malabo, moroni, port louis, praia, victoria, juba, bangui, sao tome, yamoussoukro
+
+## A country in the Caribbean or an island there
+1: jamaica, cuba, haiti, dominican republic, bahamas
+2: puerto rico, barbados, trinidad and tobago | trinidad, aruba
+3: st lucia | saint lucia, cayman islands | grand cayman, antigua and barbuda | antigua, grenada, curacao, virgin islands | us virgin islands | st thomas
+4: dominica, st kitts and nevis | st kitts | saint kitts and nevis, turks and caicos, st martin | st maarten | saint martin, guadeloupe, martinique, bonaire, british virgin islands, st vincent and the grenadines | st vincent
+5: anguilla, montserrat, saba, sint eustatius | st eustatius, st barts | saint barthelemy | st barthelemy, tobago, tortuga, vieques, mustique, nevis, barbuda, st croix, st john, hispaniola, tortola, virgin gorda, culebra, carriacou
+
+## A currency used somewhere in the world
+1: dollar | us dollar, euro, pound | british pound | pound sterling, yen, peso
+2: rupee, won, franc | swiss franc, ruble | rouble, yuan | renminbi, krona | krone
+3: shekel, real, rand, dinar, lira, dirham, baht, riyal | rial, zloty, bitcoin
+4: ringgit, shilling, dong, forint, koruna, rupiah, naira, taka, birr, cedi, quetzal, sol, lempira, colon, bolivar, guarani, hryvnia
+5: kwacha, pula, ngultrum, kyat, tugrik, lek, lev, leu, dalasi, lari, dram, manat, som, tenge, kip, riel, rufiyaa, pataca, loti, lilangeni, metical, kwanza, ariary, gourde, cordoba, balboa, nakfa, leone, vatu, tala, paanga, kina, denar, ouguiya, afghani, somoni, boliviano, florin
+
+## A part of a plant or animal cell, or something in biology class
+1: nucleus, dna, cell, mitochondria, cell wall
+2: cell membrane | membrane, chloroplast, bacteria, plants, animals, evolution, photosynthesis, genes
+3: ribosome, cytoplasm, vacuole, chromosome, protein, enzyme, dissection | dissecting a frog | frog, ecosystem, food chain, mitosis, meiosis, rna, natural selection, microscope, virus | viruses, chlorophyll
+4: golgi apparatus | golgi body | golgi, endoplasmic reticulum, lysosome, mutation, osmosis, diffusion, respiration | cellular respiration, heredity, punnett square, homeostasis, species, tissue, organism, atp, nucleolus, amoeba, dominant trait | dominant, recessive trait | recessive, taxonomy
+5: centriole, cytoskeleton, flagellum | flagella, cilia, nuclear envelope | nuclear membrane, stomata, xylem, phloem, plasmid, capsid, prokaryote, eukaryote, codon, allele, phenotype, genotype, peroxisome, microtubule, krebs cycle, transcription, translation, binomial nomenclature, symbiosis, cristae, thylakoid, paramecium, helicase, zygote, gamete
+
+## A theory, law or big idea in science
+1: gravity | law of gravity, evolution | theory of evolution, big bang | big bang theory, relativity | theory of relativity | e=mc2, natural selection
+2: electricity, photosynthesis, black holes, global warming | climate change | greenhouse effect, plate tectonics | continental drift, laws of motion | newtons laws, atomic theory | atoms
+3: germ theory, magnetism, scientific method, quantum mechanics | quantum theory | quantum physics, thermodynamics, string theory, genetics | heredity, water cycle, conservation of energy, chaos theory | butterfly effect, dna | double helix, heliocentrism | the earth goes around the sun
+4: conservation of mass, inertia, entropy, periodic law | periodic table, dark matter, dark energy, buoyancy | archimedes principle, uncertainty principle, doppler effect, placebo effect, radioactivity | radioactive decay, game theory, cell theory, electromagnetism, survival of the fittest, food chain
+5: ohms law, boyles law, hookes law, bernoullis principle, moores law, keplers laws, pavlovs dogs | classical conditioning, schrodingers cat, murphys law, charles law, multiverse | many worlds, standard model, wave particle duality, mendels laws, occams razor, endosymbiosis, gaia hypothesis, coriolis effect, hubbles law, le chateliers principle, quantum entanglement | entanglement, supersymmetry, simulation theory
+
+## An animal known for being clever, sneaky or strong
+1: fox, elephant, monkey, lion, dolphin
+2: gorilla, bear, chimpanzee | chimp, cat, octopus, snake, tiger, dog, owl
+3: raven, crow, ox | bull, horse, ant, wolf, rat, parrot, raccoon, orangutan, rhino | rhinoceros, coyote, crocodile
+4: pig, dung beetle, eagle, hippo | hippopotamus, mouse, weasel, magpie, leopard, otter, beaver, orca | killer whale, elk, squirrel, donkey, python, jaguar
+5: honey badger, mantis shrimp, anaconda, african grey parrot, musk ox, bonobo, cuttlefish, jackdaw, wolverine, stoat, border collie, kea, rhinoceros beetle, leafcutter ant, cuckoo, mongoose, portia spider, bison, pigeon, bee
+
+## Something from a fairy tale
+1: princess, prince, dragon, witch, castle
+2: glass slipper, magic wand | wand, fairy godmother | fairy, poison apple | apple, wolf | big bad wolf, king, queen, frog | frog prince, giant, magic beans | beans | beanstalk, happily ever after
+3: spinning wheel, tower, dwarfs | dwarves | seven dwarfs, magic mirror, pumpkin | pumpkin carriage, gingerbread house, evil stepmother | stepmother | wicked stepmother, knight, three bears | bears, three little pigs | pigs, porridge, unicorn, magic carpet | flying carpet, genie | magic lamp, red hood | red cape, spell | curse, long hair, breadcrumbs, forest | enchanted forest, stepsisters | ugly stepsisters, crown, ogre, troll | bridge troll
+4: golden goose | golden egg, mermaid, elves | elf, woodcutter | huntsman, straw into gold | gold, goblin, talking animals, magic ring, rose, kiss | true loves kiss, cauldron, ball, wishing well, three wishes | wishes, pea, harp | golden harp, broomstick, cinders
+5: seven league boots, cloak of invisibility, ugly duckling, tinderbox, nightingale, red shoes, tin soldier, golden ball, magic porridge pot, candle, rumpelstiltskin, imp, changeling, white horse, bluebeards key, thimble, twelve dancing princesses, matchsticks, magic tablecloth, emperors new clothes, iron shoes
+
+## A thing that comes in different sizes, or a word for a size
+1: small, medium, large, extra large | xl, shoes
+2: clothes | shirts | t-shirts, pizza, drinks | soda, bed, hats, rings, pants | jeans, tiny, big, coffee
+3: grande, tall, venti, king | king size, queen | queen size, twin, full, petite, eggs, cars, diapers, dogs, tvs | televisions, gloves, paper, batteries, extra small | xs, plus size | plus, jumbo, giant, mini, fries
+4: socks, bras, boxes, screws | nails, tires | wheels, bicycles | bikes, pots | pans, needles, family size, travel size, one size fits all, single, double, super size, legal, letter, envelopes, a4, bottles, bandages, belts, houses, balls, dress, regular, short, long
+5: magnum, jeroboam, california king, demi, trenta, quarter pint, paint brushes, footlong, knitting needles, drill bits, tabloid, foolscap, colossal, toy poodle | toy, standard, junior, pocket size, bite size | fun size, half pint, crochet hooks, life size, saxophones, shot glasses, violins, surfboards, helmets, skis
+
+## Something that happens only once in a while
+1: birthday, christmas, leap year | leap day, eclipse | solar eclipse, olympics
+2: wedding, blue moon, new year | new years eve, world cup, full moon, election | presidential election, graduation, vacation | holiday, thanksgiving, halloween, comet
+3: anniversary, winning the lottery | lottery, funeral, rainbow, snow day, super bowl, harvest, family reunion, baby being born | having a baby, easter, moving house | moving, earthquake, tax day | taxes, car inspection, northern lights | aurora
+4: halleys comet, dentist visit | dentist, haircut, hurricane, class reunion | high school reunion, coronation, volcano erupting | volcanic eruption, power outage, census, lunar eclipse, first day of school, parade, meteor shower, buying a house, friday the 13th, storm, state fair, spring cleaning, losing a tooth, retirement
+5: century | turn of the century | millennium, planetary alignment, transit of venus, jubilee, cicadas emerging | cicadas, supermoon, tornado, corpse flower blooming | corpse flower, papal conclave | new pope, daylight saving time | clocks changing, driving test, hole in one, royal wedding, bar mitzvah | bat mitzvah, jury duty, equinox, solstice, finding a four leaf clover, high school prom | prom, baptism, triple crown
+
+# ---- Pop culture ----
+
+## A Taylor Swift song or album
+1: shake it off, love story, 1989, anti-hero, blank space, red
+2: you belong with me, bad blood, fearless, lover, midnights, folklore, cruel summer, style, reputation
+3: look what you made me do, cardigan, evermore, wildest dreams, all too well, the tortured poets department, i knew you were trouble, we are never ever getting back together, 22, mean, our song, speak now, karma, willow, fortnight, the life of a showgirl
+4: teardrops on my guitar, enchanted, fifteen, tim mcgraw, august, you need to calm down, delicate, ready for it, bejeweled, lavender haze, mine, back to december, betty, exile, me, the man, out of the woods, begin again, champagne problems, dont blame me, getaway car, the fate of ophelia, opalite
+5: white horse, picture to burn, ours, should've said no, the archer, dear john, vigilante, mastermind, snow on the beach, is it over now, dorothea, mirrorball, ivy, death by a thousand cuts, new romantics, clean, seven, epiphany, marjorie, no body no crime, down bad, elizabeth taylor, cornelia street, paper rings, long live, maroon
+
+## A Michael Jackson, Elvis or other classic pop or rock hit
+1: thriller, billie jean, beat it, hound dog, bohemian rhapsody
+2: jailhouse rock, smooth criminal, dont stop believin | dont stop believing, we will rock you, dancing queen, hotel california, stairway to heaven, imagine, hey jude, i will survive
+3: blue suede shoes, bad, black or white, man in the mirror, heartbreak hotel, livin on a prayer | living on a prayer, eye of the tiger, like a virgin, sweet child o mine, let it be, stayin alive | staying alive, respect, purple rain, wonderwall, born to run, sweet caroline, piano man, we are the champions, africa, smells like teen spirit, i want to hold your hand, suspicious minds, cant help falling in love, abc
+4: johnny b goode, uptown girl, superstition, mamma mia, my girl, brown eyed girl, september, every breath you take, take on me, rocket man, satisfaction | i cant get no satisfaction, another brick in the wall, love me tender, girls just want to have fun, sweet dreams, under pressure, space oddity, like a rolling stone, bridge over troubled water, good vibrations, american pie, back in black, yesterday, material girl, dont stop til you get enough, waterloo, footloose, free bird, tiny dancer
+5: rock around the clock, layla, more than a feeling, walk this way, come together, karma chameleon, proud mary, stand by me, hallelujah, kashmir, mr blue sky, go your own way, dreams, losing my religion, blue monday, heroes, whole lotta love, paint it black, mrs robinson, fortunate son, burning love, in the ghetto, never gonna give you up, tainted love, faith, sultans of swing, bad moon rising, roxanne, louie louie, you really got me, la bamba, great balls of fire, peggy sue, purple haze, lets dance, wannabe
+
+## A Marvel or DC movie
+1: avengers, iron man, spider-man, batman, superman, black panther, wonder woman
+2: thor, captain america | captain america the first avenger, guardians of the galaxy, avengers endgame | endgame, the dark knight, avengers infinity war | infinity war, justice league, aquaman, deadpool, joker, x-men
+3: doctor strange, ant-man, captain marvel, suicide squad, venom, fantastic four, the incredible hulk | hulk, batman begins, man of steel, batman v superman, thor ragnarok, captain america civil war | civil war, spider-man no way home | no way home, logan, shazam, eternals, black widow, spider-man into the spider-verse | into the spider-verse, green lantern, the flash
+4: spider-man homecoming | homecoming, spider-man far from home | far from home, captain america the winter soldier | winter soldier, the dark knight rises, avengers age of ultron | age of ultron, shang-chi | shang-chi and the legend of the ten rings, black adam, batman returns, batman forever, batman and robin, catwoman, x2, the wolverine, daredevil, ghost rider, blade, thor love and thunder | love and thunder, birds of prey, deadpool and wolverine, iron man 2, iron man 3, blue beetle, spider-man across the spider-verse | across the spider-verse
+5: black panther wakanda forever | wakanda forever, days of future past | x-men days of future past, the marvels, madame web, morbius, kraven the hunter, elektra, the punisher, constantine, watchmen, v for vendetta, thunderbolts, captain america brave new world | brave new world, x-men first class | first class, dark phoenix, x-men apocalypse, howard the duck, supergirl, thor the dark world | the dark world, ant-man and the wasp, steel, the new mutants, swamp thing, the fantastic four first steps, joker folie a deux, the lego batman movie, jonah hex
+
+## A classic or popular TV show, past or present
+1: friends, the simpsons, the office, seinfeld, game of thrones
+2: breaking bad, stranger things, the big bang theory, greys anatomy, sesame street, spongebob squarepants | spongebob, lost, i love lucy, saturday night live | snl, jeopardy, wheel of fortune
+3: the crown, bridgerton, the walking dead, modern family, parks and recreation | parks and rec, ncis, law and order, family feud, full house, cheers, frasier, survivor, american idol, dancing with the stars, doctor who, star trek, the mandalorian, scooby-doo, downton abbey, ted lasso, squid game, the price is right, er, house, csi, happy days, the brady bunch, mash
+4: the sopranos, the fresh prince of bel-air | fresh prince, the wire, mad men, gilligans island, the golden girls, home improvement, the x-files, bluey, bobs burgers, avatar the last airbender, wednesday, brooklyn nine-nine, schitts creek, gilmore girls, how i met your mother, new girl, the voice, the bachelor, the twilight zone, little house on the prairie, bewitched, the flintstones, the jetsons, 24, heroes, glee, the good place, yellowstone, abbott elementary, succession, sherlock, suits, monk, psych
+5: the andy griffith show | andy griffith, mister rogers neighborhood | mr rogers, columbo, murder she wrote, magnum pi, the a-team | a-team, knight rider, macgyver, twin peaks, alf, perfect strangers, taxi, dallas, bonanza, gunsmoke, leave it to beaver, the addams family, the munsters, get smart, i dream of jeannie, the love boat, the bear, severance, only murders in the building, call the midwife, all creatures great and small, fawlty towers, monty pythons flying circus | monty python, blackadder, quantum leap, battlestar galactica, firefly, arrested development, 30 rock, community, veep, the great british bake off | great british baking show, the west wing, silo, the muppet show
+
+## A song people sing at karaoke or a party
+1: bohemian rhapsody, sweet caroline, dont stop believin | dont stop believing, i will survive, dancing queen
+2: livin on a prayer | living on a prayer, mamma mia, happy birthday, ymca, i want it that way, wannabe, girls just want to have fun, macarena, let it go
+3: my way, summer nights, total eclipse of the heart, uptown girl, i will always love you, friends in low places, sweet child o mine, my heart will go on, shake it off, love shack, we are the champions, wonderwall, mr brightside, man i feel like a woman, uptown funk, cha cha slide, electric slide, cupid shuffle, hey ya, twist and shout, rolling in the deep
+4: baby one more time | hit me baby one more time, i wanna dance with somebody, before he cheats, dont stop me now, footloose, eye of the tiger, stand by me, ice ice baby, conga, celebration, respect, dont you want me, youre the one that i want, la bamba, la vie en rose, copacabana, brown eyed girl, piano man, gangnam style, hokey pokey, chicken dance, old town road, jolene, valerie, firework, single ladies
+5: islands in the stream, proud mary, 9 to 5, baby got back, unwritten, take me home country roads | country roads, black velvet, creep, zombie, pink pony club, alone, ring of fire, a whole new world, sweet home alabama, under the sea, pour some sugar on me, bust a move, picture, dont go breaking my heart, i got you babe, time after time, delilah, breaking free, complicated, thriller, tubthumping, all star, take on me, stacys mom
+
+## A celebrity known by one name
+1: beyonce, madonna, cher, adele, rihanna, prince
+2: oprah, elvis, shakira, drake, pink, eminem, usher, bono, sting, zendaya
+3: lizzo, lorde, pele, sia, seal, kesha, ludacris, enya, bjork, selena, ronaldo, neymar, ronaldinho, slash, houdini, moby, dido, ciara, brandy, snoop, twiggy, liberace, fergie, common, plato
+4: aaliyah, yanni, halsey, dua, nelly, coolio, ashanti, monica, aristotle, michelangelo, raphael, donatello, rembrandt, voltaire, banksy, mya, hozier, eusebio, kaka, marta, feist, duffy, ne-yo, t-pain, flea, beck, estelle, morrissey, teller, socrates, homer, akon, tiesto, avicii, zedd, marshmello
+5: evita, caravaggio, titian, canaletto, moliere, colette, cantinflas, sade, nena, limahl, basshunter, falco, charo, capucine, iman, verushka, vangelis, donovan, melanie, odetta, lulu, topol, sabu, raekwon, zico, garrincha, xavi, el greco, giotto, rasputin, cascada, robyn, tinashe, kimbra, normani
+
+## A Muppet, puppet, mascot or cereal box character
+1: tony the tiger, kermit | kermit the frog, elmo, big bird, ronald mcdonald, mickey mouse
+2: miss piggy, cookie monster, toucan sam, pillsbury doughboy, trix rabbit, fozzie bear | fozzie, oscar the grouch, lucky the leprechaun | lucky charms leprechaun, snap crackle and pop | snap | crackle | pop, energizer bunny
+3: pinocchio, bert, ernie, grover, animal, gonzo, count von count | the count, mr peanut, michelin man, kool-aid man, jolly green giant | green giant, capn crunch, chester cheetah, geico gecko | the gecko, punch, judy, lamb chop, aflac duck, colonel sanders, smokey bear | smokey the bear, count chocula, phillie phanatic, the swedish chef
+4: julius pringle | pringles man | mr pringle, m&ms | red m&m, charlie the tuna, burger king, wendy, chuck e cheese, mcgruff the crime dog | mcgruff, statler, waldorf, rowlf, beaker, bunsen honeydew, snuffleupagus | mr snuffleupagus, rosita, abby cadabby, zoe, mr met, san diego chicken, mr clean, nesquik bunny | quicky, coco the monkey, frankenberry, jack in the box | jack, hamburglar, grimace, gritty, flat eric, howdy doody, sooty, basil brush
+5: sonny the cuckoo bird | cocoa puffs bird, cornelius the rooster | cornelius, buzz the bee | honey nut cheerios bee, sugar bear, dig em frog, boo berry, the noid, mayor mccheese, birdie the early bird, vlasic stork, starkist tuna, topo gigio, triumph the insult comic dog, lady elaine fairchilde, king friday, daniel tiger | daniel striped tiger, benny the bull, wally the green monster, bibendum, charlie mccarthy, sweetums, camilla the chicken, pepe the king prawn, scooter, janice, zoot, sam eagle | sam the eagle, prairie dawn, telly | telly monster, snap turtle, duo the owl | duolingo owl
+
+## A video game you can play with friends or family
+1: mario kart, minecraft, fortnite, super mario bros | mario, wii sports
+2: super smash bros | smash bros, mario party, rock band, guitar hero, just dance, roblox, among us, call of duty, fifa, halo, pac-man
+3: tetris, animal crossing, rocket league, pong, street fighter, mortal kombat, madden, overcooked, nba 2k, donkey kong, sonic the hedgehog | sonic, crash bandicoot | crash team racing, fall guys, apex legends, wii bowling, jackbox | jackbox party pack, stardew valley, goldeneye | goldeneye 007, words with friends, dance dance revolution | ddr
+4: tekken, overwatch, counter-strike, world of warcraft, valorant, gran turismo, left 4 dead, splatoon, lego star wars, terraria, bomberman, lego city, it takes two, cuphead, kirby, portal 2, diddy kong racing, borderlands, nintendo switch sports, soulcalibur, league of legends, dota 2, singstar, starcraft, age of empires, garrys mod, sea of thieves, phasmophobia, gears of war, destiny, unravel two, new super mario bros
+5: joust, contra, double dragon, gauntlet, toejam and earl, nba jam, micro machines, worms, puyo puyo, bubble bobble, castle crashers, human fall flat, towerfall, spelunky, battletoads, nidhogg, lethal company, keep talking and nobody explodes, moving out, helldivers 2, snipperclips, duck game, gang beasts, untitled goose game, fibbage, quiplash, dont starve together, valheim, monster hunter, ice climber, boomerang fu, unrailed, trackmania, you dont know jack
+
+## A classic toy, craze or fad
+1: yo-yo, barbie, lego, slinky, rubiks cube, hula hoop
+2: pokemon cards | pokemon, beanie babies, fidget spinner, tamagotchi, silly putty, slime, play-doh, teddy bear, frisbee, furby, mr potato head
+3: etch a sketch, cabbage patch kids | cabbage patch dolls, pogs, hot wheels, nerf | nerf gun, my little pony, transformers, marbles, jacks, troll dolls | trolls, lite-brite, silly bandz | silly bands, squishmallows, easy bake oven, gi joe, care bears, tickle me elmo, polly pocket, lava lamp, pet rock, pop it | pop its, super soaker, skateboard, scooter | razor scooter, spirograph, magic 8 ball | magic eight ball
+4: bratz | bratz dolls, stretch armstrong, chia pet, lincoln logs, view-master, teddy ruxpin, rock em sock em robots, power rangers | power rangers toys, rainbow loom, webkinz, bop it, american girl doll | american girl, labubu | labubus, loom bands, simon, operation, speak and spell, water balloons, pogo stick, bottle flipping, friendship bracelets, slap bracelet, planking, ice bucket challenge, sea-monkeys, bakugan, beyblade, wooly willy, skip it, jenga, floss dance | flossing
+5: koosh ball, garbage pail kids, moon shoes, clackers, rainbow brite, strawberry shortcake, gak, pound puppies, he-man, micro machines, shrinky dinks, jelly shoes, ant farm, moon boots, scrunchies, mood ring, magic eye, hacky sack, sock em bopper, zhu zhu pets, pogo ball, phone booth stuffing, flagpole sitting, coonskin cap | davy crockett hat, tinkertoys, erector set | meccano, raccoon coat, dance marathon, playmobil, stickle bricks, fuzzy dice, mahjong, sylvanian families | calico critters, my buddy, hatchimals
+
+## A movie based on a book, or a book that became a movie
+1: harry potter, the lord of the rings, the hunger games, twilight, jurassic park
+2: the wizard of oz, the hobbit, charlie and the chocolate factory | willy wonka and the chocolate factory, jaws, the notebook, forrest gump, matilda, percy jackson | the lightning thief, pride and prejudice, wicked
+3: the godfather, gone with the wind, the great gatsby, the chronicles of narnia | narnia | the lion the witch and the wardrobe, little women, to kill a mockingbird, the shawshank redemption, how to train your dragon, dune, the martian, life of pi, the da vinci code, divergent, holes, shrek, mary poppins, peter pan, alice in wonderland, the jungle book, the help, the fault in our stars, how the grinch stole christmas | the grinch, the princess bride, coraline, diary of a wimpy kid, the cat in the hat
+4: the green mile, sense and sensibility, bfg, stuart little, charlottes web, james and the giant peach, fantastic mr fox, wonder, the maze runner, ready player one, the polar express, a wrinkle in time, the outsiders, war horse, the secret garden, the bourne identity, a series of unfortunate events, eragon, inkheart, hidden figures, the color purple, the devil wears prada, moneyball, apollo 13, emma, jumanji, babe, stardust, hugo, where the wild things are, cloudy with a chance of meatballs, 101 dalmatians, bambi, oliver twist
+5: the count of monte cristo, crazy rich asians, howls moving castle, the iron giant, die hard, mrs doubtfire, the talented mr ripley, atonement, the kite runner, chocolat, room, brooklyn, the prestige, 2001 a space odyssey, enders game, the time travelers wife, the giver, seabiscuit, a little princess, the neverending story, clueless, the parent trap, the invention of hugo cabret, chitty chitty bang bang, bedknobs and broomsticks, ben-hur, doctor zhivago, breakfast at tiffanys, all quiet on the western front, the boy in the striped pajamas, project hail mary, rebecca, legally blonde, nanny mcphee, killers of the flower moon, children of men, the wild robot
+
+## A famous YouTuber, streamer, internet star or meme
+1: mrbeast, pewdiepie, grumpy cat, doge, rickroll | rickrolling
+2: logan paul, jake paul, keyboard cat, baby yoda, success kid, distracted boyfriend, markiplier, ryans world | ryan, dude perfect, ninja, charlie bit my finger
+3: pepe the frog | pepe, nyan cat, this is fine dog | this is fine, woman yelling at a cat | woman yelling at cat, khaby lame, charli damelio, jacksepticeye, smosh, bad luck brian, disaster girl, hide the pain harold, justin bieber, emma chamberlain, ksi, drake meme | drake hotline bling, double rainbow, gangnam style, hampster dance | hamster dance, skibidi toilet, addison rae, dream, ice bucket challenge
+4: pokimane, scumbag steve, overly attached girlfriend, philosoraptor, trollface, rage comics, lilly singh, casey neistat, mark rober, marques brownlee | mkbhd, vsauce, liza koshy, jenna marbles, david dobrik, bella poarch, ishowspeed, kai cenat, ludwig, dantdm, caseoh, hank green, john green, salt bae, side eyeing chloe, evil kermit, spongebob mocking meme | mocking spongebob, change my mind, 6 7 | six seven, very demure
+5: tay zonday | chocolate rain, star wars kid, numa numa, david after dentist, dramatic chipmunk | dramatic hamster, badger badger badger, all your base are belong to us, dancing baby, ermahgerd girl | ermahgerd, technoblade, ryan higa | nigahiga, tom scott, cgp grey, veritasium, rhett and link, philip defranco, good mythical morning, epic rap battles of history, homestar runner, leeroy jenkins, dat boi, loss, big chungus, corn kid, moo deng, simons cat, crying jordan, big buck bunny, cinnamon toast ken, arthurs fist
+
+## An award, prize or trophy
+1: oscar | academy award, gold medal, nobel prize, grammy, trophy
+2: emmy, tony | tony award, silver medal, bronze medal, blue ribbon, heisman trophy | heisman, stanley cup, golden globe, world cup, medal of honor, purple heart
+3: pulitzer prize | pulitzer, ballon dor, vince lombardi trophy | lombardi trophy, mvp | most valuable player, green jacket, claret jug, employee of the month, peoples choice award, brit award, mtv video music award | vma | moon man, bafta, ryder cup, kids choice award, americas cup, nobel peace prize, davis cup, cy young award | cy young, valedictorian, certificate
+4: booker prize | man booker prize, palme dor, golden glove, golden boot, newbery medal | newbery, caldecott medal | caldecott, turner prize, fields medal, victoria cross, triple crown, presidential medal of freedom, cma award, bet award, larry obrien trophy, hugo award, nebula award, golden raspberry | razzie, golden buzzer, teen choice award, fa cup, champions league trophy, yellow jersey, silver star, borg-warner trophy, billboard music award, bronze star
+5: pritzker prize, turing award, webby award | webby, drama desk award, obie award, darwin award, james beard award, michelin star, edgar award, national book award, knighthood, croix de guerre, legion of honour | legion of honor, peabody award | peabody, george cross, abel prize, lady byng trophy, vezina trophy, webb ellis cup, the ashes, best in show, iron cross, wolf prize, critics choice award, coretta scott king award, jules rimet trophy, wooden spoon, ig nobel prize, calder trophy, kennedy center honors, golden bear, golden lion
+
+## Something from the world of Harry Potter, Star Wars or Lord of the Rings world
+1: wand, lightsaber, ring, wizard, magic
+2: hogwarts, hobbit, the force, broom | broomstick, owl, dragon, elf | elves, jedi, spells, death star, orc, droid
+3: horcrux, quidditch, sorting hat, potions, dwarf | dwarves, millennium falcon, stormtrooper, mordor, gollum, invisibility cloak, dementor, wookiee | wookie, blaster, house elf | house elves, golden snitch, death eaters, sith, staff, sword, ent, the shire, spaceship, goblins, chocolate frogs, diagon alley
+4: butterbeer, marauders map, basilisk, hippogriff, x-wing, tie fighter, balrog, nazgul | ringwraith, tatooine, ewok, kyber crystal, mirror of erised, floo powder, platform nine and three quarters, howler, polyjuice potion, elder wand, philosophers stone | sorcerers stone, at-at, tusken raiders | sand people, hutt | jabba the hutt, lembas | lembas bread, mithril, palantir, rivendell, mount doom, podracer, troll, phoenix, bounty hunter, portkey, snitch, second breakfast, pensieve, whomping willow, every flavor beans | bertie botts every flavour beans
+5: carbonite, thestral, boggart, time turner, remembrall, gillyweed, mandrake, deluminator, sneakoscope, bantha, tauntaun, midichlorians, sarlacc, porg, beskar, protocol droid, warg, uruk-hai, pipe-weed, athelas, silmaril, eagles, oliphaunt | mumakil, minas tirith, isengard, bowtruckle, niffler, veela, pukwudgie, kessel run, holocron, blue milk, landspeeder, rancor, shelob, evenstar, entwash, felix felicis, omnioculars

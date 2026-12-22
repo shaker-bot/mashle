@@ -659,6 +659,1141 @@ elflock | noun | A tangled lock of hair, as if knotted by elves.
 cowlick | noun | A tuft of hair that sticks up and won't lie flat.
 sphenopalatine ganglioneuralgia | noun | Brain freeze: a sharp headache from eating something very cold.
 didoes | noun | Mischievous tricks or pranks.
+hemostat | noun | A clamp surgeons use to pinch a vessel shut and stop bleeding.
+sphygmomanometer | noun | The device with an inflatable cuff used to measure pressure in the arteries.
+otoscope | noun | The lighted tool a doctor uses to look inside your ears.
+ophthalmoscope | noun | An instrument for looking at the back of the eye.
+rongeur | noun | A strong surgical tool with a scooped tip for nipping away bone.
+curette | noun | A small scoop-shaped surgical tool for scraping tissue.
+trephine | noun | A small crown saw surgeons use to cut out a circle of bone.
+bougie | noun | A thin flexible rod doctors use to widen a passage in the body.
+nosology | noun | The branch of medicine that classifies diseases.
+sequela | noun | A condition left behind by an earlier illness or injury.
+prodrome | noun | An early symptom warning that an illness is on its way.
+nostrum | noun | A quack medicine or pet cure-all of doubtful value.
+panacea | noun | A supposed remedy for every disease or problem.
+physic | noun | An old word for medicine or the art of healing.
+leechcraft | noun | An old word for the art of healing.
+cicatrix | noun | The scar left by a healed wound.
+bunion | noun | A bony bump at the base of the big toe.
+chilblain | noun | An itchy red swelling on toes or fingers caused by cold.
+whitlow | noun | A painful infection near a fingernail or toenail.
+hangnail | noun | A bit of torn skin at the side of a fingernail.
+wen | noun | A harmless cyst on the skin, usually on the scalp.
+stye | noun | A red, sore lump on the edge of the eyelid.
+chalazion | noun | A small painless lump in the eyelid caused by a blocked oil gland.
+ptosis | noun | The drooping of an upper eyelid.
+strabismus | noun | A condition where the two eyes don't line up when looking at something.
+nystagmus | noun | Rapid, involuntary movement of the eyes.
+presbyopia | noun | The loss of close-up focus that makes older people need reading glasses.
+anosmia | noun | The loss of the sense of smell.
+ageusia | noun | The loss of the sense of taste.
+prosopagnosia | noun | An inability to recognise faces, even familiar ones.
+synesthesia | noun | A blending of the senses, such as seeing colours when hearing music.
+aphasia | noun | Loss of the ability to use or understand speech after an injury to the brain.
+bruxism | noun | Habitual grinding of the teeth, especially during sleep.
+trismus | noun | Lockjaw: a spasm that keeps the mouth from opening.
+sialorrhea | noun | Excessive drooling.
+xerostomia | noun | Dryness of the mouth from too little saliva.
+bromodosis | noun | Smelly feet.
+deglutition | noun | The act of swallowing.
+mastication | noun | The act of chewing.
+micturition | noun | The act of passing urine.
+rhinorrhea | noun | A runny nose.
+emesis | noun | The act of being sick to your stomach and throwing up.
+pyrosis | noun | Heartburn.
+dyspepsia | noun | Indigestion.
+pyrexia | noun | A fever.
+diaphoresis | noun | Heavy sweating.
+urticaria | noun | Hives: an itchy, raised rash.
+pruritus | noun | Severe itching of the skin.
+ecchymosis | noun | The medical word for a bruise.
+petechia | noun | A tiny red or purple dot on the skin caused by a broken capillary.
+syncope | noun | Fainting; also the dropping of sounds from the middle of a word.
+hirsutism | noun | Unusually heavy growth of body hair.
+canities | noun | Greying or whitening of the hair.
+torticollis | noun | A stiff, twisted neck that tilts the head to one side.
+kyphosis | noun | An excessive outward curve of the upper back.
+lordosis | noun | An inward curve of the lower spine.
+syndactyly | noun | Having webbed or joined fingers or toes.
+polydactyly | noun | Having extra fingers or toes.
+xiphoid | adjective | Shaped like a sword, as in the lowest tip of the breastbone.
+acetabulum | noun | The cup-shaped socket of the hip joint.
+olecranon | noun | The bony point of the elbow.
+malleolus | noun | The bony knob on either side of the ankle.
+manubrium | noun | The broad upper part of the breastbone.
+fontanelle | noun | The soft spot on a baby's skull.
+frenulum | noun | The little fold of tissue that anchors the underside of the tongue.
+vomer | noun | The thin bone that divides the nostrils.
+nares | noun | The nostrils.
+tympanum | noun | The eardrum.
+cerumen | noun | Earwax.
+vibrissae | noun | Whiskers; also the stiff hairs inside the nose.
+rheum | noun | Watery discharge from the eyes or nose.
+gowpen | noun | Two hands cupped together, or the amount they can hold.
+lanugo | noun | The fine, downy hair that covers a baby before birth.
+vernix | noun | The waxy white coating on a newborn baby's skin.
+meconium | noun | A newborn baby's very first poo.
+colostrum | noun | The first milk a mother produces after giving birth.
+puerperal | adjective | Relating to the time just after childbirth.
+gravid | adjective | Pregnant.
+parturition | noun | The act of giving birth.
+occiput | noun | The back of the head.
+sinciput | noun | The front half of the skull, including the forehead.
+vertex | noun | The highest point; the crown of the head.
+oxter | noun | A Scottish and Irish word for the armpit.
+thenar | noun | The fleshy mound at the base of the thumb.
+anconeus | noun | A small muscle at the back of the elbow.
+sartorius | noun | The longest muscle in the body, running from the hip to the inner knee.
+masseter | noun | The powerful jaw muscle used for chewing.
+risorius | noun | A facial muscle that pulls the corners of the mouth sideways into a grin.
+hallux valgus | noun | The medical name for a big toe that angles inward, forming a bunion.
+psittacosis | noun | A lung infection caught from parrots and other birds.
+trachoma | noun | A contagious eye infection that can cause blindness.
+yaws | noun | A tropical skin disease that causes raspberry-like bumps.
+ague | noun | An old word for a fever with shivering fits, often malaria.
+dropsy | noun | An old word for swelling caused by fluid building up in the body.
+quinsy | noun | An abscess that forms beside a tonsil.
+scrofula | noun | Tuberculosis of the neck glands, once called the king's evil.
+catarrh | noun | A build-up of mucus in the nose or throat.
+grippe | noun | An old word for influenza.
+glanders | noun | A serious contagious disease of horses.
+murrain | noun | A plague affecting cattle, like the fifth plague of Egypt.
+poultice | noun | A soft, moist mass of herbs or bread pressed onto sore skin.
+tisane | noun | A herbal tea, once taken as medicine.
+electuary | noun | A medicine mixed with honey or syrup.
+linctus | noun | A thick, syrupy cough medicine.
+embrocation | noun | A liquid rubbed on the body to ease muscle pain.
+unguent | noun | A soothing ointment.
+vulnerary | adjective | Useful for healing wounds.
+febrifuge | noun | A medicine that brings down a fever.
+emetic | noun | Something swallowed to make you throw up.
+styptic | adjective | Able to stop bleeding by tightening the tissue.
+errhine | noun | A medicine sniffed up the nose to cause sneezing.
+theriac | noun | An ancient remedy with dozens of ingredients, once thought to cure poison.
+iatrogenic | adjective | (of an illness) Caused by medical treatment itself.
+idiopathic | adjective | (of a disease) With no known cause.
+valetudinarian | noun | A person who worries too much about their health.
+apothecary | noun | An old word for someone who prepared and sold medicines.
+sawbones | noun | A slang word for a surgeon.
+algophobia | noun | An abnormal fear of pain.
+trypophobia | noun | A strong dislike of clusters of small holes.
+arachibutyrophobia | noun | The fear of peanut butter sticking to the roof of your mouth.
+nomophobia | noun | The fear of being without your mobile phone.
+coulrophobia | noun | An abnormal fear of clowns.
+pogonophobia | noun | An abnormal fear of beards.
+gephyrophobia | noun | An abnormal fear of crossing bridges.
+globophobia | noun | An abnormal fear of balloons.
+ablutophobia | noun | An abnormal fear of washing or bathing.
+hippopotomonstrosesquippedaliophobia | noun | A jokingly long name for the fear of long words.
+vinculum | noun | The horizontal line drawn between the top and bottom of a fraction.
+subtrahend | noun | The number being taken away in a subtraction.
+minuend | noun | The number you take something away from in a subtraction.
+augend | noun | The first number in an addition, to which another is added.
+multiplicand | noun | The number that gets multiplied by another.
+radicand | noun | The number under a square root sign.
+googolplex | noun | The number 1 followed by a googol of zeros.
+myriad | noun | Originally ten thousand; now any countless number.
+gross | noun | Twelve dozen; 144.
+apothem | noun | The line from the centre of a regular polygon to the middle of a side.
+torus | noun | A doughnut-shaped solid.
+frustum | noun | What's left of a cone or pyramid when its top is sliced off.
+annulus | noun | The flat ring shape between two circles with the same centre.
+lemniscate | noun | A curve shaped like a figure eight or infinity sign.
+cardioid | noun | A heart-shaped curve traced by a point on one circle rolling around another.
+catenary | noun | The curve a chain makes when it hangs between two points.
+cycloid | noun | The curve traced by a point on the rim of a rolling wheel.
+brachistochrone | noun | The curve down which a sliding bead reaches the bottom in the least time.
+asymptote | noun | A line that a curve gets closer and closer to but never meets.
+rhombus | noun | A four-sided shape with equal sides but not necessarily equal angles.
+quincunx | noun | Five things arranged like the five on a dice.
+icosahedron | noun | A solid with twenty faces.
+dodecahedron | noun | A solid with twelve faces.
+tesseract | noun | A four-dimensional version of a cube.
+polyomino | noun | A shape made of equal squares joined edge to edge, like a Tetris piece.
+chiliagon | noun | A polygon with one thousand sides.
+hendecagon | noun | A polygon with eleven sides.
+enneagon | noun | A polygon with nine sides.
+abscissa | noun | The horizontal, or x, coordinate of a point on a graph.
+ordinate | noun | The vertical, or y, value of a point on a graph.
+algorism | noun | Arithmetic using the numerals 0 to 9.
+lemma | noun | A small proven result used as a stepping stone to a bigger proof.
+corollary | noun | A result that follows easily from something already proved.
+surd | noun | A root that can't be written as an exact fraction, like the square root of 2.
+mantissa | noun | The part of a logarithm after the decimal point.
+factorial | noun | A whole number multiplied by every whole number below it, down to one.
+repunit | noun | A number made only of ones, like 1111.
+repdigit | noun | A number made of one figure over and over, like 7777.
+cryptarithm | noun | A sum puzzle in which letters stand for the numerals.
+nomogram | noun | A chart you lay a ruler across to read off the answer to a calculation.
+planimeter | noun | An instrument for measuring the area of a shape by tracing its outline.
+pantograph | noun | A jointed frame for copying a drawing at a larger or smaller size.
+theodolite | noun | An instrument surveyors use to measure angles.
+alidade | noun | The sighting device on a surveying or star-measuring instrument.
+isopleth | noun | A line on a map joining places with the same value of something.
+sexagesimal | adjective | Based on the number sixty, like minutes and seconds.
+vigesimal | adjective | Based on the number twenty.
+duodecimal | adjective | Based on the number twelve.
+bijection | noun | A perfect pairing of two sets, with nothing left over on either side.
+manifold | noun | In maths, a space that looks flat when you zoom in close enough.
+stochastic | adjective | Involving chance or randomness.
+heuristic | noun | A rule of thumb that usually gives a good enough answer.
+tessellate | verb | To fit together in a repeating pattern with no gaps.
+amicable | adjective | In maths, describes two numbers whose proper divisors add up to each other.
+nybble | noun | Half a byte; four bits.
+kludge | noun | A clumsy fix that works but isn't pretty.
+grok | verb | To understand something completely and intuitively.
+daemon | noun | A computer program that runs quietly in the background.
+cruft | noun | Badly designed or leftover code that piles up in old software.
+heisenbug | noun | A software fault that vanishes when you try to study it.
+bogosort | noun | A joke way of ordering a list: shuffle it until it happens to be right.
+quine | noun | A computer program that prints out its own source code.
+idempotent | adjective | Having the same effect whether you do it once or many times.
+memoize | verb | To store the results of a calculation so it needn't be repeated.
+mutex | noun | A lock that lets only one part of a program use something at a time.
+semaphore | noun | Signalling with flags; also a counter that controls access in software.
+checksum | noun | A number used to check that data hasn't been changed or garbled.
+endianness | noun | The order in which a computer stores the bytes of a number.
+polymorphism | noun | In programming, letting one name or interface work with many types of thing.
+concatenate | verb | To join things together end to end, such as strings of text.
+steganography | noun | Hiding a secret message inside something ordinary, like a picture.
+glyph | noun | A single carved or printed symbol or character.
+ligature | noun | Two or more letters joined into one printed character.
+kerning | noun | Adjusting the space between pairs of letters in printing.
+leading | noun | In typesetting, the space between lines of text.
+serif | noun | The small stroke at the end of a letter in some typefaces.
+dogfooding | noun | Using your own company's product before selling it to others.
+bikeshedding | noun | Wasting time debating trivial details while ignoring big issues.
+yak shaving | noun | Doing a string of small unrelated tasks before you can do the one you meant to.
+vaporware | noun | Software or gadgets that are announced but never appear.
+foobar | noun | A made-up placeholder name used by programmers.
+tarball | noun | A bundle of computer files packed together into one archive.
+bitrot | noun | The gradual decay of stored data or neglected software.
+rubberducking | noun | Solving a programming problem by explaining it aloud to a bath toy.
+thunk | noun | A small piece of code wrapped up to be run later; also a dull thud.
+skeuomorph | noun | A design that copies the look of an older object, like a floppy disk "save" icon.
+mojibake | noun | Garbled text that appears when a computer uses the wrong character set.
+greeking | noun | Filling a page design with nonsense text to show how it will look.
+lorem ipsum | noun | Scrambled Latin used as dummy text in page designs.
+ephod | noun | A decorated garment worn by the high priest of ancient Israel.
+phylactery | noun | A small leather box holding scripture, worn by Jewish men during prayer.
+shofar | noun | A ram's horn blown on Jewish holy days.
+shekel | noun | An ancient Hebrew unit of weight and silver coin.
+omer | noun | An ancient Hebrew dry measure; the Israelites gathered one of manna each per day.
+ephah | noun | An ancient Hebrew dry measure equal to ten omers.
+behemoth | noun | A huge beast described in the Book of Job.
+leviathan | noun | A giant sea monster mentioned in the Bible.
+nethinim | noun | Servants who worked in the ancient temple in Jerusalem.
+seraph | noun | An angel described in Isaiah as having six wings.
+selah | noun | A mysterious word in the Psalms, possibly telling musicians to pause.
+sackbut | noun | An early kind of trombone.
+timbrel | noun | A small hand drum like a tambourine, played by Miriam in the Bible.
+hosanna | noun | A shout of praise, called out as Jesus rode into Jerusalem.
+tithe | noun | A tenth of your income given to the church.
+gleaning | noun | Gathering grain left behind by harvesters, as Ruth did.
+winnow | verb | To blow the chaff away from grain.
+chaff | noun | The dry husks separated from grain during threshing.
+tares | noun | Weeds growing among wheat in one of Jesus's parables.
+publican | noun | A tax collector in the Bible; in Britain, someone who runs a pub.
+tetrarch | noun | A ruler of one quarter of a province, such as Herod Antipas.
+sanhedrin | noun | The highest court of the ancient Jews.
+pharisee | noun | A member of a strict ancient Jewish group; also a self-righteous person.
+septuagint | noun | The ancient Greek translation of the Hebrew scriptures.
+vulgate | noun | The Latin version of the Bible made mainly by Saint Jerome.
+apocrypha | noun | Writings left out of some versions of the Bible.
+pentateuch | noun | The first five books of the Bible.
+epistle | noun | A letter, especially one in the New Testament.
+exegesis | noun | Careful explanation of a text, especially scripture.
+hermeneutics | noun | The study of how to interpret texts, especially the Bible.
+beatitude | noun | A state of great joy; also one of Jesus's "blessed are" sayings.
+doxology | noun | A short hymn of praise to God.
+antiphon | noun | A short verse sung by alternating groups in church.
+canticle | noun | A hymn or chant with words taken from the Bible.
+psalter | noun | A book containing the Psalms.
+lectern | noun | A tall stand for holding a book while someone reads aloud.
+lectionary | noun | A book or list of Bible passages to be read on particular days.
+nave | noun | The long central part of a church where people sit.
+transept | noun | The part of a church that sticks out sideways, making a cross shape.
+apse | noun | The rounded end of a church, behind the altar.
+chancel | noun | The part of a church near the altar, for the clergy and choir.
+reredos | noun | A decorated screen behind an altar.
+rood screen | noun | A carved partition between the main hall of a church and the choir.
+aumbry | noun | A small cupboard in the wall of a church.
+piscina | noun | A stone basin near a church altar for draining away water.
+pyx | noun | A small box used to carry the communion bread to the sick.
+ciborium | noun | A lidded cup for holding communion bread.
+paten | noun | A small plate for communion bread.
+thurible | noun | A metal incense burner swung on chains in church.
+aspergillum | noun | A brush or perforated ball for sprinkling holy water.
+crosier | noun | The hooked staff carried by a bishop.
+mitre | noun | The tall, pointed hat worn by a bishop.
+zucchetto | noun | The small round skullcap worn by the Pope and other clergy.
+biretta | noun | A square cap with ridges on top, worn by some clergy.
+surplice | noun | A loose white gown worn by church choirs and clergy.
+cassock | noun | A long, close-fitting robe worn by clergy.
+chasuble | noun | A sleeveless outer robe worn by a priest at Mass.
+cope | noun | A long, cloak-like garment worn by clergy in processions.
+maniple | noun | A strip of cloth once worn on the left arm by a priest.
+verger | noun | A church caretaker who also leads processions.
+sexton | noun | A person who looks after a church, rings its bell and digs its graves.
+beadle | noun | A minor parish officer who once kept order in church.
+prebendary | noun | A senior clergyman paid from a cathedral's funds.
+prelate | noun | A high-ranking member of the clergy.
+anchorite | noun | A religious hermit who lived walled up in a small room.
+stylite | noun | A holy hermit who lived on top of a pillar.
+cenobite | noun | A member of a religious community, such as a monk in a monastery.
+novitiate | noun | The training period for a new monk or nun.
+matins | noun | A church service held in the early morning or at night.
+compline | noun | The last church service of the day.
+vespers | noun | An evening church service.
+tenebrae | noun | A Holy Week service in which candles are put out one by one.
+shrove tuesday | noun | The day before Lent begins, when people eat pancakes.
+martinmas | noun | The feast of a soldier saint, held on 11 November.
+michaelmas | noun | The feast of an archangel, held on 29 September.
+lammas | noun | A harvest festival held on 1 August, when bread was blessed.
+candlemas | noun | A Christian festival held on 2 February.
+whitsun | noun | The seventh Sunday after Easter; Pentecost.
+simony | noun | The buying or selling of church jobs or holy favours.
+glebe | noun | Land that once provided income for a parish priest.
+advowson | noun | In English law, the right to choose a parish's priest.
+beadsman | noun | A person paid to pray for someone else.
+palmer | noun | A pilgrim who carried a leaf to show they had been to the Holy Land.
+jeremiad | noun | A long, mournful complaint.
+jezebel | noun | A shamelessly scheming woman, named after a queen in the Bible.
+maudlin | adjective | Tearfully sentimental, from a form of the name Magdalene.
+golgotha | noun | A place of burial or suffering, from the hill where Jesus was crucified.
+gehenna | noun | A place of torment, named after a valley outside Jerusalem.
+methuselah | noun | A very large bottle, or a very old man, named after a Bible character.
+jeroboam | noun | An oversized bottle holding four ordinary ones, named after a Bible king.
+nebuchadnezzar | noun | A giant bottle holding twenty ordinary ones, named after a king of Babylon.
+nimrod | noun | A skilled hunter in the Bible; in American slang, a silly person.
+trireme | noun | An ancient Greek warship with three rows of oars on each side.
+hoplite | noun | A heavily armed foot soldier of ancient Greece.
+helot | noun | A serf owned by the state in ancient Sparta.
+satrap | noun | A provincial governor in ancient Persia.
+archon | noun | A chief magistrate in ancient Athens.
+lictor | noun | A Roman attendant who carried the fasces before a magistrate.
+fasces | noun | A bundle of rods around an axe, a symbol of power in ancient Rome.
+quaestor | noun | A Roman official in charge of money.
+aedile | noun | A Roman official who looked after public buildings and games.
+retiarius | noun | A gladiator who fought with a net and trident.
+secutor | noun | A gladiator trained to fight the net-man.
+hypocaust | noun | A Roman underfloor heating system.
+strigil | noun | A curved scraper Romans used to clean oil and dirt off the skin.
+garum | noun | A strong fermented fish sauce loved by the ancient Romans.
+triclinium | noun | A Roman dining room with couches on three sides.
+vomitorium | noun | A passage that let crowds pour out of a Roman amphitheatre.
+velarium | noun | The huge awning that shaded spectators in the Colosseum.
+caldarium | noun | The hot room in a Roman bathhouse.
+fibula | noun | A Roman brooch like a safety pin; also a bone in the lower leg.
+amphora | noun | A tall two-handled jar used by the Greeks and Romans.
+rhyton | noun | An ancient drinking cup shaped like a horn or an animal's head.
+krater | noun | A large ancient Greek bowl for mixing drinks with water.
+ostracon | noun | A broken piece of pottery with writing on it.
+ostracize | verb | To shut someone out of a group; originally, to banish by vote on pottery.
+stele | noun | An upright stone slab carved with writing or pictures.
+cartouche | noun | An oval frame around a pharaoh's name in hieroglyphs.
+canopic jar | noun | A container for a mummy's organs in ancient Egypt.
+shabti | noun | A small figure placed in an Egyptian tomb to work for the dead.
+mastaba | noun | A flat-topped, bench-shaped tomb from ancient Egypt.
+sistrum | noun | A sacred metal rattle of ancient Egypt.
+ziggurat | noun | A stepped temple tower of ancient Mesopotamia.
+cuneiform | noun | Ancient wedge-shaped writing pressed into clay.
+quipu | noun | Knotted cords the Inca used to keep records.
+atlatl | noun | A stick used to throw a spear farther, known to the Aztecs.
+chinampa | noun | A floating-style garden plot built in shallow lakes by the Aztecs.
+menhir | noun | A tall standing stone put up in prehistoric times.
+dolmen | noun | A prehistoric tomb made of upright stones with a flat stone on top.
+cromlech | noun | A prehistoric circle of standing stones, or a stone tomb.
+broch | noun | A round stone tower built in Iron Age Scotland.
+crannog | noun | An ancient dwelling built on an artificial island in a lake.
+barrow | noun | A mound of earth built over an ancient grave.
+midden | noun | An ancient rubbish heap studied by archaeologists.
+torc | noun | A twisted metal neck ring worn by the ancient Celts.
+runestone | noun | A boulder carved with old Norse writing.
+skald | noun | A Viking court poet.
+jarl | noun | A Norse or Danish chief.
+danegeld | noun | A tax raised in England to pay off Viking raiders.
+weregild | noun | Money paid to the family of someone who had been slain.
+witenagemot | noun | The council that advised Anglo-Saxon kings.
+thane | noun | A man who held land from an Anglo-Saxon king in return for service.
+ceorl | noun | A free peasant in Anglo-Saxon England.
+reeve | noun | A local official who managed a medieval manor.
+villein | noun | A medieval peasant bound to a lord's land.
+franklin | noun | A medieval English landowner who was free but not noble.
+seneschal | noun | The steward who ran a medieval lord's household.
+castellan | noun | The governor of a castle.
+chamberlain | noun | An officer who managed a king's household.
+pursuivant | noun | A junior officer below a herald.
+varlet | noun | A knight's attendant; later, a rascal.
+churl | noun | A rude, ill-mannered person; once, a peasant.
+trencher | noun | A slab of stale bread or wood used as a plate in the Middle Ages.
+garderobe | noun | A medieval castle toilet, or a room for storing clothes.
+solar | noun | The private upstairs living room of a medieval house.
+buttery | noun | A storeroom for barrels and drinks in a medieval house.
+undercroft | noun | A vaulted cellar beneath a church or castle.
+bailey | noun | The open courtyard inside a castle's walls.
+arrowslit | noun | A narrow vertical gap in a castle wall for archers.
+mangonel | noun | A medieval machine for hurling stones at castle walls.
+ballista | noun | An ancient weapon like a giant crossbow.
+caltrop | noun | A spiked device that always lands point up, used to stop horses.
+glaive | noun | A long pole with a sword-like blade on the end.
+halberd | noun | A weapon that is a spear and battle-axe combined.
+partisan | noun | A long-handled spear with side blades; also a loyal supporter.
+falchion | noun | A short, broad, slightly curved medieval sword.
+misericorde | noun | A thin dagger used by medieval knights.
+poniard | noun | A small, slim dagger.
+arquebus | noun | An early long firearm, forerunner of the musket.
+petard | noun | A small explosive device once used to blow in a door.
+hauberk | noun | A long shirt of chain mail.
+gorget | noun | A piece of armour protecting the throat.
+greave | noun | A piece of armour for the shin.
+sabaton | noun | A piece of armour for the foot.
+vambrace | noun | A piece of armour for the forearm.
+pauldron | noun | A piece of armour for the shoulder.
+cuirass | noun | Armour covering the chest and back.
+morion | noun | An open helmet with a curved brim, worn by Spanish conquistadors.
+gambeson | noun | A padded jacket worn under armour.
+surcoat | noun | A loose robe worn over armour, often showing a coat of arms.
+caparison | noun | A decorative cloth covering for a horse.
+destrier | noun | A medieval knight's warhorse.
+palfrey | noun | A calm saddle horse for everyday riding in the Middle Ages.
+quintain | noun | A post with a target for knights to practise jousting.
+tabard | noun | A short, sleeveless coat worn by a herald or knight.
+houppelande | noun | A full, flowing gown with huge sleeves, worn in the late Middle Ages.
+hennin | noun | The tall cone-shaped hat worn by medieval ladies.
+liripipe | noun | The long dangling tail of a medieval hood.
+poulaine | noun | A medieval shoe with an extremely long pointed toe.
+chopine | noun | A very high platform shoe worn in Renaissance Venice.
+partlet | noun | A Tudor garment that filled in a low neckline.
+stomacher | noun | A stiff, decorated panel worn on the front of a dress.
+panniers | noun | Hoops worn at the hips to hold out a wide skirt; also bike bags.
+crinoline | noun | A stiff, hooped petticoat worn under Victorian skirts.
+periwig | noun | An old word for a wig worn by gentlemen.
+fontange | noun | A towering headdress of lace and wire, fashionable around 1700.
+incroyable | noun | A dandy in France after the Revolution.
+tricoteuse | noun | A woman who sat knitting beside the guillotine.
+tumbrel | noun | An open cart, like those that took prisoners to the guillotine.
+sansculotte | noun | A working-class radical in the French Revolution.
+corvee | noun | Unpaid labour owed to a lord or the state.
+gabelle | noun | The hated tax on salt in France before the Revolution.
+scutage | noun | Money a knight paid to avoid military service.
+heriot | noun | A payment due to a lord when a tenant died.
+tallage | noun | A tax medieval kings and lords charged towns and tenants.
+groat | noun | An old English silver coin worth four pence.
+farthing | noun | An old British coin worth a quarter of a penny.
+florin | noun | An old British two-shilling coin, or a gold coin of Florence.
+doubloon | noun | An old Spanish gold coin.
+ducat | noun | A gold coin once used in many European countries.
+thaler | noun | An old German silver coin that gave the dollar its name.
+wampum | noun | Shell beads used by Native Americans as records, gifts and money.
+potlatch | noun | A gift-giving feast held by peoples of the Pacific Northwest.
+travois | noun | A sled of two trailing poles pulled by a dog or horse.
+calumet | noun | A ceremonial pipe smoked by Native Americans.
+sutler | noun | A person who followed an army to sell it food and supplies.
+vivandiere | noun | A woman who sold food and drink to French soldiers.
+dragoon | noun | A soldier who rode to battle but fought on foot.
+fusilier | noun | A soldier once armed with a light musket.
+grenadier | noun | Originally a soldier who threw small hand-held explosives.
+hussar | noun | A light cavalry soldier in a showy uniform.
+janissary | noun | An elite soldier of the Ottoman sultan.
+mameluke | noun | A member of the slave-soldier class that ruled Egypt.
+samizdat | noun | Banned writing secretly copied and passed around in the Soviet Union.
+troika | noun | A Russian carriage pulled by three horses, or a group of three leaders.
+kulak | noun | A relatively wealthy peasant in Russia.
+boyar | noun | A member of the old Russian nobility.
+tsarevich | noun | The son of a Russian emperor.
+infanta | noun | A daughter of the king or queen of Spain.
+dauphin | noun | The eldest son of the king of France.
+margrave | noun | A German nobleman who ruled a border territory.
+landgrave | noun | A German count with authority over a large territory.
+vidame | noun | A minor French nobleman who managed a bishop's lands.
+doge | noun | The chief magistrate of old Venice.
+gonfalon | noun | A banner with streamers hung from a crossbar.
+condottiere | noun | A leader of hired soldiers in Renaissance Italy.
+antipope | noun | A rival to the officially elected head of the Catholic Church.
+interregnum | noun | The gap between one ruler and the next.
+gerrymander | verb | To redraw voting districts to favour one party.
+filibuster | noun | A very long speech meant to delay a vote.
+carpetbagger | noun | An outsider who seeks votes in a place where they don't live.
+mugwump | noun | A person who stays independent in politics.
+sooner | noun | A settler who claimed land in Oklahoma before it was legal.
+forty-niner | noun | A person who rushed to California to look for gold.
+doughboy | noun | An American soldier in World War I.
+jitney | noun | A small bus that carries passengers for a low fare.
+speakeasy | noun | A secret bar during Prohibition.
+hooverville | noun | A shanty town built by homeless people in the Great Depression.
+conestoga | noun | A large covered wagon used by American pioneers.
+flatboat | noun | A square-ended craft for floating cargo down rivers.
+prairie schooner | noun | A covered wagon that looked like a ship from far away.
+phaeton | noun | A light, open four-wheeled horse-drawn carriage.
+brougham | noun | A closed horse-drawn carriage with the driver outside in front.
+landau | noun | A horse-drawn carriage with a folding top in two halves.
+barouche | noun | A fancy carriage with facing seats and a folding hood at the back.
+curricle | noun | A light, open two-wheeled carriage pulled by a pair of horses.
+hansom | noun | A two-wheeled cab with the driver sitting high up at the back.
+palanquin | noun | A covered litter carried on poles, once used in Asia.
+velocipede | noun | An early form of bicycle.
+link-boy | noun | A youth hired to carry a torch to light people through dark streets.
+night-soil | noun | Human waste collected from cesspits after dark.
+rag-and-bone man | noun | A person who travelled the streets collecting junk to sell.
+fuller | noun | A person who cleaned and thickened cloth.
+tanner | noun | A person who turns animal hides into leather.
+currier | noun | A person who dresses and colours leather.
+sawyer | noun | A person who cuts timber for a living.
+collier | noun | A coal miner, or a ship that carries coal.
+limner | noun | A painter of portraits or miniatures.
+fishwife | noun | A woman who sold seafood, famous for her loud voice.
+ragpicker | noun | A person who made a living collecting scraps of cloth.
+gandy dancer | noun | A slang name for a railroad track worker.
+pinsetter | noun | A person or machine that stands up the skittles in bowling.
+powder monkey | noun | A boy who carried explosives to the cannons on a warship.
+aardwolf | noun | A small striped African relative of the hyena that eats termites.
+axolotl | noun | A Mexican salamander that keeps its feathery gills all its life.
+bandicoot | noun | A small, long-nosed Australian marsupial that digs for insects.
+bongo | noun | A striped forest antelope of Africa; also one of a pair of small drums.
+cassowary | noun | A large flightless bird with a bony crest and a blue neck.
+civet | noun | A cat-like animal whose musk was once used in perfume.
+coati | noun | A raccoon-like animal of the Americas with a long, bendy snout.
+colugo | noun | A gliding mammal of Southeast Asian forests, sometimes called a flying lemur.
+dik-dik | noun | A tiny African antelope named after its alarm call.
+echidna | noun | A spiny, egg-laying mammal from Australia and New Guinea.
+eland | noun | The largest kind of antelope, with spiral horns.
+fennec | noun | A tiny desert fox with enormous ears.
+gaur | noun | A massive wild ox of South and Southeast Asia.
+guanaco | noun | A wild South American relative of the llama.
+hyrax | noun | A small, furry African animal whose close relatives include elephants.
+indri | noun | A large black-and-white lemur known for its wailing song.
+klipspringer | noun | A small African antelope that hops about on rocks.
+kudu | noun | An African antelope with long corkscrew horns.
+margay | noun | A small spotted wild cat that is a superb tree climber.
+markhor | noun | A wild goat of Central Asia with corkscrew horns.
+muntjac | noun | A small deer known for its barking call.
+nilgai | noun | A large Indian antelope whose name means "blue bull".
+ocelot | noun | A medium-sized spotted wild cat of the Americas.
+pangolin | noun | An ant-eating mammal covered in overlapping scales.
+peccary | noun | A pig-like animal of the Americas that lives in herds.
+quokka | noun | A small Australian wallaby famous for looking like it's smiling.
+saiga | noun | A Central Asian antelope with a large, droopy nose.
+serval | noun | A long-legged African wild cat with big ears.
+sifaka | noun | A lemur that moves across the ground by leaping sideways.
+springhare | noun | A hopping African rodent that looks like a tiny kangaroo.
+takin | noun | A stocky goat-antelope that is the national animal of Bhutan.
+tapir | noun | A pig-shaped animal with a short, flexible trunk.
+tarsier | noun | A tiny primate with gigantic eyes.
+tenrec | noun | A small, often spiny insect-eater from Madagascar.
+vicuna | noun | A wild relative of the llama with extremely fine wool.
+zorilla | noun | An African animal that looks and smells rather like a skunk.
+zebu | noun | A humped breed of cattle from South Asia.
+liger | noun | The offspring of a male lion and a female tiger.
+hinny | noun | The offspring of a male horse and a female donkey.
+jenny | noun | A female donkey.
+hob | noun | A male ferret.
+kit | noun | A young fox, beaver or ferret.
+cygnet | noun | A young swan.
+puggle | noun | A baby echidna or platypus.
+cria | noun | A baby llama or alpaca.
+shoat | noun | A young pig that has just been weaned.
+gilt | noun | A young female pig.
+farrow | noun | A litter of pigs.
+polliwog | noun | A tadpole.
+alevin | noun | A newly hatched fish that still carries its yolk sac.
+skein | noun | A flock of geese in flight, or a loosely coiled length of yarn.
+charm | noun | A group of goldfinches.
+exaltation | noun | A group of larks.
+wisdom | noun | A group of wombats.
+crash | noun | A group of rhinoceroses.
+parliament | noun | A group of owls.
+shrewdness | noun | A group of apes.
+skulk | noun | A group of foxes.
+sounder | noun | A herd of wild pigs.
+bask | noun | A group of crocodiles on land.
+ostentation | noun | Showy display; also a group of peacocks.
+knot | noun | A group of toads.
+siege | noun | A group of herons.
+avocet | noun | A long-legged wading bird with a thin, upturned beak.
+bufflehead | noun | A small, big-headed North American diving duck.
+capercaillie | noun | A turkey-sized grouse of northern European pine forests.
+chiffchaff | noun | A small warbler named after its two-note song.
+chough | noun | A black bird of the crow family with red legs.
+corncrake | noun | A shy grassland bird with a rasping call.
+dabchick | noun | Another name for the little grebe, a small diving bird.
+dipper | noun | A small bird that walks underwater along streambeds.
+drongo | noun | A black tropical bird with a forked tail; also Australian slang for a fool.
+fieldfare | noun | A large grey-headed thrush that visits Britain in winter.
+frigatebird | noun | A tropical seabird whose males puff up a red throat pouch.
+gannet | noun | A white seabird that plunges into the sea to fish; also a greedy person.
+goatsucker | noun | An old name for the nightjar.
+goosander | noun | A diving duck with a saw-edged bill.
+grackle | noun | An American blackbird with shiny, colourful-looking feathers.
+guillemot | noun | A black-and-white seabird that nests on cliff ledges.
+hoopoe | noun | A pinkish bird with a fan-shaped crest and a call like its name.
+jabiru | noun | A very large stork of Central and South America.
+jacana | noun | A long-toed bird that walks on lily pads.
+kakapo | noun | A flightless, night-active parrot from New Zealand.
+kea | noun | A cheeky mountain parrot of New Zealand known for damaging cars.
+killdeer | noun | An American bird that fakes a broken wing to protect its nest.
+lammergeier | noun | A bearded vulture that drops bones onto rocks to break them.
+lapwing | noun | A crested farmland bird, also called a peewit.
+limpkin | noun | A wailing wading bird of Florida and tropical America that eats snails.
+loon | noun | A northern diving bird with an eerie, laughing call.
+lyrebird | noun | An Australian bird that can copy almost any sound, even chainsaws.
+merganser | noun | A fish-eating duck with a long, toothed bill.
+mollymawk | noun | A smaller kind of albatross.
+nuthatch | noun | A small bird that can climb down tree trunks headfirst.
+oystercatcher | noun | A black-and-white shorebird with a long orange bill.
+petrel | noun | A seabird that flies far from land.
+phalarope | noun | A small wading bird that spins in circles on the water to stir up food.
+pipit | noun | A small, streaky brown songbird of open country.
+ptarmigan | noun | A grouse that turns white in winter.
+quetzal | noun | A brilliant green bird with a very long tail, sacred to the Maya.
+redstart | noun | A small songbird that constantly flicks its reddish tail.
+secretary bird | noun | A long-legged African bird of prey that stamps on snakes.
+shoebill | noun | A tall grey African bird with an enormous clog-like beak.
+siskin | noun | A small yellowish finch.
+snipe | noun | A long-billed marsh bird that zigzags when it flies.
+tawny frogmouth | noun | An Australian night bird that looks like a broken branch.
+turaco | noun | A colourful, fruit-eating African bird with a crest.
+wheatear | noun | A small migrating songbird that flashes a white rump.
+whimbrel | noun | A wading bird with a long, down-curved bill.
+yellowhammer | noun | A European bunting said to sing "a little bit of bread and no cheese".
+anole | noun | A small American lizard with a colourful throat fan.
+basilisk | noun | A mythical serpent with a deadly stare; also a lizard that runs on water.
+gharial | noun | A crocodile relative with a very long, thin snout.
+goanna | noun | A large Australian monitor lizard.
+mata mata | noun | A South American turtle that looks like a pile of dead leaves.
+skink | noun | A smooth, shiny lizard with short legs.
+slow-worm | noun | A legless lizard that looks like a small snake.
+terrapin | noun | A small turtle that lives in fresh or slightly salty water.
+tuatara | noun | A lizard-like reptile from New Zealand with ancient ancestors.
+natterjack | noun | A European toad with a yellow stripe down its back.
+eft | noun | A newt in its land-living stage.
+taipan | noun | A highly venomous Australian snake.
+angler | noun | A person who fishes; also a deep-sea fish with a glowing lure.
+blenny | noun | A small, scaleless fish often found in rock pools.
+gurnard | noun | A spiny fish that seems to walk along the sea floor.
+lamprey | noun | An eel-like fish with a round, sucking mouth full of teeth.
+mudskipper | noun | A small fish that can hop about on land.
+opah | noun | A large, round, colourful fish also called the moonfish.
+oarfish | noun | A ribbon-like deep-sea fish, the longest bony fish of all.
+pilchard | noun | A small, oily fish; a full-grown sardine.
+sculpin | noun | A small, spiny fish with a big head and wide mouth.
+stickleback | noun | A tiny fish with spines along its back; the males build nests.
+tench | noun | A greenish, slimy European freshwater fish.
+wobbegong | noun | A carpet shark with a frilly, camouflaged body.
+wrasse | noun | A bright, thick-lipped sea fish, some of which clean other fish.
+bivalve | noun | An animal with a hinged two-part shell, such as a clam.
+chiton | noun | A sea creature with eight shell plates; also an ancient Greek tunic.
+copepod | noun | A tiny crustacean that drifts in water.
+cowrie | noun | A glossy sea-snail shell once used as money.
+isopod | noun | A many-legged crustacean such as a woodlouse.
+langoustine | noun | A slim orange relative of the lobster.
+limpet | noun | A cone-shaped sea snail that clings tightly to rocks.
+periwinkle | noun | A small sea snail; also a trailing plant with blue flowers.
+siphonophore | noun | A drifting colony of tiny sea animals that acts like one creature.
+whelk | noun | A large sea snail eaten as a seaside snack in Britain.
+cochineal | noun | A scale insect crushed to make a bright red dye.
+earwig | noun | An insect with a pair of pincers on its rear end.
+firebrat | noun | A small wingless insect that likes hot places such as bakeries.
+froghopper | noun | A leaping insect whose young hide in foamy "cuckoo spit".
+gadfly | noun | A biting fly that pesters cattle; also an annoyingly critical person.
+harvestman | noun | A spider-like creature with very long legs, also called daddy longlegs.
+instar | noun | A stage in an insect's life between two moults.
+exuviae | noun | The cast-off skins or shells of insects and other animals.
+frass | noun | The droppings of insects.
+imago | noun | The final, adult stage of an insect.
+springtail | noun | A tiny soil creature that flips itself through the air.
+woodlouse | noun | A small grey crustacean that lives under logs, also called a roly-poly.
+vinegaroon | noun | A large scorpion-like creature that sprays an acid from its tail end.
+propolis | noun | A sticky resin bees use to seal gaps in the hive.
+skep | noun | An old-fashioned beehive made of coiled straw.
+apiary | noun | A place where bees are kept.
+aerie | noun | The high nest of an eagle or other bird of prey.
+rookery | noun | A colony of nesting crows, seals or penguins.
+warren | noun | A network of rabbit burrows.
+holdfast | noun | The root-like part that anchors seaweed to a rock.
+couchant | adjective | (in heraldry) Lying down with the head raised.
+ruminant | noun | An animal that chews the cud, like a cow.
+gizzard | noun | A bird's muscular second stomach that grinds food.
+bristlecone | noun | A pine tree that can live for thousands of years.
+ginkgo | noun | An ancient kind of tree with fan-shaped leaves.
+larch | noun | A cone-bearing tree that loses its needles in winter.
+rowan | noun | A small tree with bright red berries, also called mountain ash.
+tamarack | noun | A North American larch tree that grows in swamps.
+whitebeam | noun | A tree with leaves that have pale, hairy undersides.
+baobab | noun | An African tree with a hugely thick trunk that stores water.
+banyan | noun | An Indian fig tree whose hanging roots become extra trunks.
+kapok | noun | A tropical tree whose fluffy seed fibre is used to stuff cushions.
+monkey puzzle | noun | A spiky evergreen tree from Chile.
+bladderwrack | noun | A brown seaweed with air-filled bumps.
+agrimony | noun | A plant with spikes of small yellow flowers, once used in healing.
+bugloss | noun | A bristly wild plant with bright blue flowers.
+campion | noun | A wild plant with pink or white notched petals.
+celandine | noun | A small yellow flower that blooms in early spring.
+cowslip | noun | A wild spring plant with drooping yellow flowers.
+eglantine | noun | A wild rose with sweet-smelling leaves.
+eyebright | noun | A tiny meadow plant once used to treat sore eyes.
+feverfew | noun | A daisy-like herb long used for headaches.
+gorse | noun | A spiny shrub with yellow, coconut-scented flowers.
+heartsease | noun | A wild pansy.
+houseleek | noun | A succulent plant once grown on roofs to ward off lightning.
+liverwort | noun | A small, flat, moss-like plant found in damp places.
+lungwort | noun | A spring plant with white-spotted leaves.
+mugwort | noun | A silvery, bitter-smelling wild herb.
+pennyroyal | noun | A strong-smelling kind of mint.
+pimpernel | noun | A small wildflower that closes up when bad weather is coming.
+ragwort | noun | A yellow-flowered weed that is poisonous to horses.
+soapwort | noun | A pink-flowered plant whose crushed leaves lather in water.
+stinkhorn | noun | A foul-smelling fungus that attracts flies.
+earthstar | noun | A fungus whose outer layer splits open into pointed rays.
+toadflax | noun | A wild plant with yellow, snapdragon-like flowers.
+vetch | noun | A climbing plant of the pea family grown to feed animals.
+yarrow | noun | A feathery-leaved wild herb with flat clusters of white flowers.
+woodruff | noun | A small woodland plant that smells of fresh hay when dried.
+kohlrabi | noun | A cabbage relative with a swollen, turnip-like stem.
+romanesco | noun | A pale green vegetable with spiralling, pointed florets.
+celeriac | noun | A knobbly root vegetable that tastes of celery.
+salsola | noun | The group of plants that includes the tumbleweed.
+mast | noun | The nuts of beech, oak and other trees that fall to the forest floor.
+burr | noun | A prickly seed case that sticks to clothes and fur.
+catkin | noun | A dangling, fluffy cluster of tiny flowers, as on a willow.
+corymb | noun | A flat-topped cluster of flowers.
+umbel | noun | A flower cluster whose stalks spread from one point like umbrella ribs.
+pinnate | adjective | Having leaflets in rows on either side of a stem, like a feather.
+frond | noun | The large, divided leaf of a fern or palm.
+duff | noun | Decaying leaves and twigs on a forest floor.
+loam | noun | Rich soil made of sand, silt, clay and decayed plants.
+marl | noun | A crumbly, lime-rich clay used to improve soil.
+antitwilight | noun | The pinkish glow in the sky opposite the setting sun.
+petrichor | noun | The pleasant smell of rain on dry ground.
+alpenglow | noun | A rosy light on mountaintops at sunrise or sunset.
+derecho | noun | A long line of fast-moving thunderstorms with fierce straight-line winds.
+haboob | noun | A huge, violent dust storm.
+chinook | noun | A warm, dry wind that blows down the eastern side of the Rockies.
+mistral | noun | A cold, dry north wind that blows across southern France.
+foehn | noun | A warm, dry wind that blows down the side of a mountain.
+zephyr | noun | A soft, gentle breeze.
+simoom | noun | A hot, dry, dust-filled desert wind.
+squall | noun | A sudden, violent gust of wind, often with rain or snow.
+cumulonimbus | noun | A towering storm cloud that brings thunder and lightning.
+mammatus | noun | Clouds with rounded pouches hanging from underneath.
+lenticular | adjective | Shaped like a lens, as some UFO-like clouds are.
+hoarfrost | noun | White, feathery ice crystals that form on cold, clear nights.
+rime | noun | Frost formed when freezing fog hits a cold surface.
+verglas | noun | A thin, clear coat of ice on rock.
+brinicle | noun | An icicle of freezing salt water that grows down under sea ice.
+penitentes | noun | Tall, thin blades of hardened snow found on high mountains.
+serac | noun | A tower of ice on a glacier.
+bergschrund | noun | A deep crack where a glacier pulls away from the mountain.
+nunatak | noun | A mountain peak poking up through a glacier.
+polynya | noun | A patch of open water surrounded by sea ice.
+growler | noun | A small chunk of floating ice that can damage ships.
+calving | noun | The breaking off of icebergs from a glacier.
+arete | noun | A sharp mountain ridge carved by glaciers.
+tombolo | noun | A sandbar that joins an island to the mainland.
+oxbow | noun | A curved lake formed when a river cuts off one of its bends.
+eyot | noun | A small island in a river.
+skerry | noun | A small rocky island in the sea.
+guyot | noun | A flat-topped mountain under the sea.
+bayou | noun | A slow, marshy stream in the southern United States.
+wadi | noun | A desert valley that is dry except after rain.
+arroyo | noun | A steep-sided dry gully that floods in heavy rain.
+playa | noun | A flat, dry desert basin that sometimes becomes a shallow lake.
+butte | noun | A steep, isolated, flat-topped hill, smaller than a mesa.
+hoodoo | noun | A tall, thin spire of weathered rock.
+inselberg | noun | An isolated hill rising sharply from a plain.
+karst | noun | A limestone landscape full of caves and sinkholes.
+cenote | noun | A water-filled sinkhole, common in the Yucatan.
+speleothem | noun | Any mineral deposit formed in a cave.
+fumarole | noun | A vent in volcanic ground that lets out steam and gases.
+caldera | noun | A huge crater left when a volcano collapses.
+tephra | noun | Ash and rock thrown out by an erupting volcano.
+lahar | noun | A fast, destructive mudflow on the slopes of a volcano.
+pahoehoe | noun | Smooth, ropy lava.
+aa | noun | Rough, jagged lava, from a Hawaiian word.
+fulgurite | noun | A glassy tube formed when lightning strikes sand.
+tektite | noun | A glassy pebble formed by a meteorite impact.
+geode | noun | A plain-looking rock with a hollow, crystal-lined centre.
+varve | noun | A yearly layer of sediment laid down in a lake.
+loess | noun | Fine, fertile, wind-blown soil.
+regolith | noun | The loose dust and rock covering solid bedrock, as on the Moon.
+erratic | noun | A boulder carried far from home by a glacier.
+moulin | noun | A shaft in a glacier through which meltwater pours.
+analemma | noun | The figure-eight the sun traces if photographed at the same time all year.
+penumbra | noun | The lighter outer part of a shadow, as in an eclipse.
+umbra | noun | The darkest part of a shadow.
+albedo | noun | How much light a surface reflects, as measured for planets.
+apogee | noun | The point where the Moon is farthest from Earth; also a high point.
+perigee | noun | The point where the Moon is closest to Earth.
+bolide | noun | A very bright meteor that explodes in the air.
+quasar | noun | An extremely bright and distant object powered by a black hole.
+magnetar | noun | A neutron star with a tremendously powerful magnetic pull.
+zodiacal | adjective | Relating to the twelve star signs.
+spaghettification | noun | The stretching of an object as it falls into a black hole.
+seiche | noun | A slow sloshing of water back and forth in a lake.
+bore | noun | A tidal wave that rushes up a narrow river.
+maelstrom | noun | A powerful whirlpool; also a state of confusion.
+spindrift | noun | Spray blown off the tops of waves, or fine blowing snow.
+flotsam | noun | Floating wreckage from a ship.
+jetsam | noun | Cargo thrown overboard to lighten a ship.
+wrack | noun | Seaweed and debris washed up on the shore.
+swash | noun | The rush of water up a beach after a wave breaks.
+aquafaba | noun | The liquid from a can of chickpeas, whipped up as an egg white substitute.
+bouquet garni | noun | A tied bundle of herbs used to flavour soups and stews.
+bubble and squeak | noun | A British dish of fried leftover potatoes and cabbage.
+chiffonade | noun | Leafy herbs or vegetables cut into thin ribbons.
+clafoutis | noun | A baked French dessert of cherries in batter.
+cockaigne | noun | An imaginary land of luxury, ease and endless food.
+cobbler | noun | A person who mends shoes; also a baked fruit dessert.
+colcannon | noun | An Irish dish of mashed potatoes with cabbage or kale.
+cassoulet | noun | A slow-cooked French stew of beans and meat.
+coddle | verb | To cook an egg gently in water below boiling, or to pamper.
+croquembouche | noun | A tall French cone of cream puffs held together with caramel.
+crudites | noun | Raw vegetable sticks served with a dip.
+dariole | noun | A small flowerpot-shaped mould for cooking puddings.
+dredge | verb | To coat food lightly with flour or sugar.
+entremets | noun | A layered dessert, or a small dish served between courses.
+frangipane | noun | A sweet almond filling used in tarts.
+ganache | noun | A smooth mixture of melted chocolate and cream.
+gremolata | noun | A chopped mix of lemon zest, garlic and parsley.
+jambalaya | noun | A spicy Louisiana rice dish with meat and seafood.
+julienne | verb | To cut vegetables into thin matchsticks.
+kugelhopf | noun | A ring-shaped cake from Austria and Alsace.
+laverbread | noun | A Welsh dish made from boiled seaweed.
+limburger | noun | A soft cheese famous for its terrible smell.
+lardon | noun | A small strip or cube of bacon used in cooking.
+macerate | verb | To soften food by soaking it in liquid.
+mirepoix | noun | A mix of chopped onion, carrot and celery used as a base for sauces.
+nonpareils | noun | Tiny sugar balls used to decorate cakes.
+orzo | noun | Tiny pasta shaped like grains of rice.
+panettone | noun | A tall, sweet Italian bread with dried fruit, eaten at Christmas.
+parbaked | adjective | Partly cooked in the oven, to be finished later.
+pemmican | noun | A long-lasting food of dried meat, fat and berries.
+petit four | noun | A tiny fancy cake or biscuit.
+pfeffernusse | noun | A small, spicy German Christmas biscuit.
+piccalilli | noun | A bright yellow relish of chopped pickled vegetables.
+praline | noun | A sweet made of nuts cooked in sugar.
+rarebit | noun | A Welsh dish of melted cheese on toast.
+remoulade | noun | A herby, mayonnaise-based sauce often served with seafood.
+roux | noun | Flour and fat cooked together to thicken a sauce.
+rumbledethumps | noun | A Scottish dish of potato, cabbage and onion baked with cheese.
+rusk | noun | A twice-baked, dry biscuit often given to babies.
+scrapple | noun | A Pennsylvania loaf of pork scraps and cornmeal, sliced and fried.
+shoofly pie | noun | A molasses dessert from Pennsylvania Dutch country.
+simnel | noun | A fruit cake with marzipan, eaten in Britain around Easter.
+singing hinny | noun | A griddle cake from northern England that sizzles as it cooks.
+slumgullion | noun | A cheap, watery stew.
+speculoos | noun | A thin, spiced, caramel-flavoured biscuit from Belgium.
+stargazy pie | noun | A Cornish dish with fish heads poking up through the crust.
+streusel | noun | A crumbly topping of butter, flour and sugar.
+succotash | noun | A dish of corn and lima beans cooked together.
+syllabub | noun | An old English dessert of whipped cream and sweet cider.
+tapenade | noun | A paste of olives, capers and anchovies.
+turducken | noun | A chicken inside a duck inside a turkey.
+velouté | noun | A smooth white sauce made with light stock.
+verjuice | noun | The sour juice of unripe grapes, used in cooking.
+vol-au-vent | noun | A small, light puff pastry case with a savoury filling.
+zabaglione | noun | A frothy Italian dessert of whipped egg yolks and sugar.
+zester | noun | A tool for scraping fine strips of peel from citrus fruit.
+tastevin | noun | A small, shallow silver cup used by a sommelier.
+tagine | noun | A Moroccan stew, or the cone-lidded pot it's cooked in.
+tortiere | noun | A French-Canadian meat pie.
+gastrique | noun | A sweet-and-sour sauce of caramelised sugar and vinegar.
+beurre noisette | noun | Butter cooked until it's nutty and brown.
+sippet | noun | A small piece of toast for dipping in soup.
+rasher | noun | A thin slice of bacon.
+elevenses | noun | A mid-morning snack.
+amuse-bouche | noun | A tiny free appetizer served before a meal.
+arpeggio | noun | A chord whose notes are played one after another.
+acciaccatura | noun | A very quick grace note crushed in just before the main one.
+allargando | adverb | In music, getting slower and broader.
+appoggiatura | noun | A leaning note that delays the main note of a melody.
+barcarole | noun | A song in the style of Venetian gondoliers.
+berceuse | noun | A lullaby.
+bombarde | noun | A loud old reed instrument, or a powerful organ stop.
+bouzouki | noun | A long-necked Greek stringed instrument.
+bodhran | noun | A shallow Irish drum played with a short stick.
+cabasa | noun | A shaker wrapped in loops of steel beads.
+carillon | noun | A set of tower bells played from a keyboard.
+clavichord | noun | A soft-sounding early keyboard instrument.
+coda | noun | The closing section of a piece of music.
+contrafactum | noun | An old song given new words.
+cor anglais | noun | A woodwind instrument like a larger, deeper oboe.
+crotchet | noun | The British name for a quarter note.
+dirge | noun | A slow, sad song for a funeral.
+dulcimer | noun | A stringed instrument struck with small hammers or plucked.
+embouchure | noun | The way a player shapes their lips on a wind instrument.
+euphonium | noun | A brass instrument like a small tuba.
+fermata | noun | A symbol telling a musician to hold a note longer.
+fugue | noun | A piece where a melody is taken up by one part after another.
+gamelan | noun | An Indonesian orchestra of gongs and metal chimes.
+glissando | noun | A slide from one note to another.
+glockenspiel | noun | An instrument of tuned metal bars struck with small hammers.
+guiro | noun | A notched gourd scraped with a stick to make rhythm.
+hemidemisemiquaver | noun | The British name for a sixty-fourth note.
+leitmotif | noun | A tune linked to one character or idea in an opera or film.
+libretto | noun | The words of an opera or musical.
+madrigal | noun | An unaccompanied song for several voices, popular in the Renaissance.
+mbira | noun | An African instrument with metal strips plucked by the thumbs.
+melisma | noun | Many notes sung on a single syllable.
+minim | noun | The British name for a half note.
+mridangam | noun | A two-headed drum used in South Indian music.
+nocturne | noun | A dreamy piece of music suggesting the night.
+obbligato | noun | An instrumental part that must not be left out.
+ocarina | noun | A small, egg-shaped wind instrument with finger holes.
+oratorio | noun | A large musical work, usually on a Bible story, sung without acting.
+ostinato | noun | A short musical pattern repeated over and over.
+pizzicato | adverb | Plucking the strings of a violin instead of bowing.
+plectrum | noun | A small, flat tool for plucking guitar strings.
+quodlibet | noun | A light musical mix of well-known tunes.
+rebec | noun | A pear-shaped medieval fiddle.
+rubato | noun | Speeding up and slowing down in music for expression.
+scherzo | noun | A lively, playful piece of music.
+semibreve | noun | The British name for a whole note.
+serpent | noun | An old bass wind instrument shaped in curves like a snake.
+sforzando | adverb | In music, with sudden strong emphasis.
+sousaphone | noun | A large tuba that wraps around the player's body, used in marching bands.
+tessitura | noun | The range where most of the notes in a song fall.
+timbre | noun | The special quality that makes two voices sound different.
+tremolo | noun | A trembling or quivering effect in music.
+vibraslap | noun | A percussion instrument that makes a rattling sound when struck.
+zither | noun | A flat, many-stringed instrument laid on a table and plucked.
+arabesque | noun | A ballet pose on one leg with the other stretched out behind.
+entrechat | noun | A ballet leap in which the feet cross several times in the air.
+farandole | noun | A lively chain dance from southern France.
+gavotte | noun | An old French dance with a skipping step.
+jete | noun | A ballet leap from one foot to the other.
+mazurka | noun | A lively Polish dance.
+pas de deux | noun | A dance for two people, especially in ballet.
+plie | noun | A ballet knee bend.
+quadrille | noun | A square dance for four couples.
+sarabande | noun | A slow, stately Spanish dance.
+terpsichorean | adjective | Relating to dancing.
+commedia dell'arte | noun | Old Italian comic theatre with masks and stock characters.
+deus ex machina | noun | An unlikely event that suddenly solves everything in a story.
+dramaturge | noun | A theatre's literary adviser, who helps shape plays.
+foley | noun | The making of everyday sound effects for films.
+gaffer | noun | The chief electrician on a film set.
+key grip | noun | The person in charge of camera-supporting equipment on a film set.
+best boy | noun | The chief assistant to the head electrician or grip on a film.
+macguffin | noun | An object everyone in a film wants, though it hardly matters what it is.
+proscenium | noun | The arch that frames a theatre stage.
+soliloquy | noun | A speech an actor gives while alone on stage.
+thespian | noun | An actor.
+claque | noun | A group of people hired to applaud a performance.
+groundling | noun | A person who paid a penny to stand in front of Shakespeare's stage.
+bricolage | noun | Something made from whatever materials happen to be handy.
+chiaroscuro | noun | Strong contrast between light and dark in a painting.
+cloisonne | noun | Enamel work in which thin wires separate the colours.
+craquelure | noun | The network of fine cracks on an old painting.
+diptych | noun | A picture made of two hinged panels.
+triptych | noun | A picture made of three panels.
+encaustic | noun | Painting done with hot coloured wax.
+gesso | noun | A white primer used to prepare a surface for painting.
+grisaille | noun | A painting done entirely in shades of grey.
+gouache | noun | A thick, non-see-through kind of watercolour.
+impasto | noun | Paint laid on so thickly it stands up from the canvas.
+intaglio | noun | A design cut into a surface, the opposite of a raised one.
+kintsugi | noun | The Japanese art of mending broken pottery with gold.
+maquette | noun | A sculptor's small rough model.
+pentimento | noun | A trace of an earlier painting showing through the top layer.
+pointillism | noun | Painting with tiny dots of colour.
+putto | noun | A chubby winged child in Renaissance art.
+sfumato | noun | Soft, smoky blending of edges in a painting, as in the Mona Lisa.
+sgraffito | noun | A design made by scratching through a surface to show another colour.
+tempera | noun | Paint made by mixing pigment with egg yolk.
+trompe l'oeil | noun | A painting so realistic it tricks you into thinking it's real.
+vignette | noun | A short scene, or a picture that fades out at the edges.
+kirigami | noun | The Japanese art of folding and cutting paper.
+ikebana | noun | The Japanese art of flower arranging.
+macrame | noun | The craft of making things from knotted cord.
+batik | noun | A way of decorating cloth using wax and dye.
+crewel | noun | Embroidery done with loosely twisted wool.
+petit point | noun | Fine needlework done with small, slanting stitches.
+toile | noun | A fabric printed with scenes in a single colour.
+gingham | noun | Cotton cloth with a checked pattern.
+seersucker | noun | A light, puckered cotton fabric used for summer suits.
+grosgrain | noun | A heavy, ribbed ribbon or fabric.
+dimity | noun | A thin cotton fabric with raised stripes or checks.
+bombazine | noun | A twilled fabric once dyed black for mourning clothes.
+calico | noun | Plain or printed cotton cloth; also a cat with patches of three colours.
+shoddy | noun | Cheap cloth made from recycled wool rags.
+tarlatan | noun | A thin, stiff open-weave muslin used for ball gowns.
+organza | noun | A thin, stiff, see-through dress fabric.
+fichu | noun | A small triangular shawl worn round the shoulders.
+jabot | noun | A frill of lace or cloth at the neck of a shirt.
+bolero | noun | A short open jacket; also a Spanish dance.
+cummerbund | noun | A wide sash worn around the waist with a tuxedo.
+dirndl | noun | A traditional Alpine dress with a full skirt and tight bodice.
+espadrille | noun | A light canvas shoe with a rope sole.
+winklepicker | noun | A shoe with a long, sharply pointed toe.
+plus fours | noun | Baggy trousers gathered below the knee, once popular with golfers.
+jodhpurs | noun | Trousers for horse riding that fit tightly below the knee.
+deerstalker | noun | A cap with peaks front and back, linked with Sherlock Holmes.
+fascinator | noun | A small decorative headpiece worn at weddings and races.
+babushka | noun | A headscarf tied under the chin; also a Russian grandmother.
+acnestis | noun | The part of the back you can't reach to scratch.
+agnomen | noun | An extra name given to an ancient Roman to honour an achievement.
+akimbo | adverb | With hands on hips and elbows turned out.
+anemometer | noun | An instrument that measures wind speed.
+anagnorisis | noun | The moment in a play when a character discovers the truth.
+antepenultimate | adjective | Third from last.
+aposiopesis | noun | Breaking off suddenly in the middle of a sentence.
+argot | noun | The secret slang of a particular group.
+armillary | adjective | Made of rings, like the globe-shaped models of the heavens.
+astrolabe | noun | An old instrument for finding the positions of the stars.
+bafflegab | noun | Confusing jargon meant to impress.
+ballyhoo | noun | Noisy fuss or exaggerated publicity.
+batten | noun | A strip of wood used to hold something in place.
+befuddle | verb | To make someone unable to think clearly.
+berm | noun | A raised bank or ledge of earth.
+blarney | noun | Charming, flattering talk, named after an Irish castle.
+blunderbuss | noun | An old short firearm with a wide, trumpet-like mouth.
+bodacious | adjective | Remarkable or excellent.
+boilerplate | noun | Standard wording reused in document after document.
+boustrophedon | adverb | Written left to right and right to left on alternate lines.
+buncombe | noun | Insincere talk by a politician, named after a North Carolina county.
+cachepot | noun | A decorative holder that hides a plain flowerpot.
+caduceus | noun | A winged staff with two snakes wound around it.
+canoodle | verb | To cuddle lovingly.
+chockablock | adjective | Completely full.
+churlish | adjective | Rude in a bad-tempered way.
+claptrap | noun | Foolish or empty talk.
+cockamamie | adjective | Ridiculous or crazy.
+codswallop | noun | British slang for nonsense.
+contretemps | noun | A small, awkward disagreement.
+copacetic | adjective | Completely satisfactory.
+defenestrate | verb | To throw someone or something out of a window.
+diaphanous | adjective | So light and thin you can almost see through it.
+dilly-dally | verb | To waste time through slowness or indecision.
+discombobulate | verb | To confuse or upset someone.
+doldrums | noun | A calm part of the ocean near the equator; also a gloomy mood.
+doohickey | noun | A small object or gadget whose name you can't recall.
+druthers | noun | Your own way or preference.
+dundrearies | noun | Long, bushy sideburns worn with a clean-shaven chin.
+ersatz | adjective | Fake; used as a poor substitute.
+fard | verb | To paint the face with make-up.
+festooned | adjective | Decorated with hanging chains of flowers or ribbons.
+fiddle-faddle | noun | Trivial nonsense.
+finagle | verb | To get something by clever or dishonest means.
+flimflam | noun | A trick or swindle; nonsense.
+flummox | verb | To confuse someone completely.
+folderol | noun | A showy but useless item, or foolish fuss.
+foofaraw | noun | A lot of fuss about something unimportant.
+fuddy-duddy | noun | A fussy, old-fashioned person.
+gobbledygook | noun | Complicated, hard-to-understand official language.
+googly | noun | In cricket, a tricky ball that spins the unexpected way.
+grawlix | noun | A string of symbols like @#$%! standing for swearing in comics.
+griffonage | noun | Messy, illegible handwriting.
+grognard | noun | An old, grumbling soldier; also a veteran war-game player.
+gubbins | noun | Odds and ends; bits and pieces.
+haberdashery | noun | A shop selling buttons, ribbons and thread.
+hapax legomenon | noun | A word that appears only once in a body of writing.
+haruspex | noun | A Roman who told the future by studying animal insides.
+heebie-jeebies | noun | A nervous, creepy feeling.
+higgledy-piggledy | adverb | In a jumbled mess.
+hoi polloi | noun | The common people.
+hoosegow | noun | Old American slang for a jail.
+horsefeathers | noun | Old American slang for nonsense.
+humdinger | noun | A remarkable or excellent person or thing.
+imbroglio | noun | A complicated or embarrassing situation.
+inkhorn | noun | A small container once used to carry a writer's dark fluid.
+jabberwocky | noun | Playful nonsense language, from a poem by Lewis Carroll.
+jamboree | noun | A large party or a gathering of scouts.
+jiggery-pokery | noun | Dishonest or suspicious goings-on.
+katzenjammer | noun | A loud, confused noise or uproar.
+kerfuffle | noun | A commotion or fuss.
+kismet | noun | Fate or destiny.
+knick-knack | noun | A small, worthless ornament.
+kowtow | verb | To act too eager to please someone powerful.
+lickety-split | adverb | As fast as possible.
+limerence | noun | The dizzy state of being infatuated with someone.
+litotes | noun | Understatement using a negative, like "not bad" for "good".
+lollapalooza | noun | An extraordinary person, thing or event.
+lummox | noun | A big, clumsy person.
+malapropism | noun | Comically using the wrong word that sounds like the right one.
+malarkey | noun | Meaningless talk; nonsense.
+mollycoddle | verb | To be far too protective of someone.
+moxie | noun | Courage and determination.
+namby-pamby | adjective | Weak, feeble or overly sentimental.
+noggin | noun | An informal word for the head.
+nonplussed | adjective | So surprised that you don't know how to react.
+panjandrum | noun | A self-important person with a lot of influence.
+persnickety | adjective | Fussy about small details.
+phantasmagoria | noun | A shifting series of dreamlike images.
+pizzazz | noun | Exciting energy and style.
+pleonasm | noun | Using more words than you need, as in "free gift".
+portmanteau | noun | A large suitcase; also a word blended from two others, like "brunch".
+quincentenary | noun | A 500th anniversary.
+sesquicentennial | noun | A 150th anniversary.
+quisling | noun | A traitor who helps an enemy occupying their country.
+rapscallion | noun | A mischievous person.
+razzmatazz | noun | Showy, noisy activity meant to impress.
+rigmarole | noun | A long, complicated and annoying process.
+scofflaw | noun | A person who ignores the rules.
+scuttlebutt | noun | Gossip; originally a ship's drinking-water cask.
+sesquipedalian | adjective | Fond of using very long words.
+skullduggery | noun | Sneaky, dishonest behaviour.
+smithereens | noun | Tiny broken pieces.
+snickersnee | noun | A large knife.
+spiffy | adjective | Smart and stylish.
+swashbuckler | noun | A daring, sword-fighting adventurer.
+tittle | noun | The dot over the letter i.
+titivate | verb | To make small improvements to how something looks.
+truculent | adjective | Quick to argue or fight.
+vamoose | verb | To leave in a hurry.
+verisimilitude | noun | The appearance of being true or real.
+wherewithal | noun | The money or means needed to do something.
+whippersnapper | noun | A young person who is too sure of themselves.
+wishy-washy | adjective | Weak, vague or undecided.
+wunderkind | noun | A person who achieves great success when young.
+yegg | noun | Old slang for a burglar who cracks safes.
+zeitgeist | noun | The spirit or mood of a particular time.
+zoanthropy | noun | The delusion of having turned into an animal.
+ferroequinologist | noun | A jokey word for a train enthusiast.
+numismatist | noun | A person who studies or collects coins.
+philatelist | noun | A person who studies or collects stamps.
+tegestologist | noun | A person who collects coasters.
+oologist | noun | A person who studies or collects birds' eggs.
+cruciverbalist | noun | A person who makes or solves crossword puzzles.
+bibliophile | noun | A person who loves or collects books.
+turophile | noun | A person who loves cheese.
+cynophile | noun | A person who loves dogs.
+pluviophile | noun | A person who loves rain.
+selenophile | noun | A person who loves the Moon.
+lepidopterist | noun | A person who studies or collects butterflies and moths.
+herpetologist | noun | A scientist who studies reptiles and amphibians.
+ichthyologist | noun | A scientist who studies fish.
+mycologist | noun | A scientist who studies mushrooms and other fungi.
+myrmecologist | noun | A scientist who studies ants.
+speleologist | noun | A scientist who studies caves.
+limnologist | noun | A scientist who studies lakes.
+nephologist | noun | A scientist who studies clouds.
+palynologist | noun | A scientist who studies pollen.
+pomologist | noun | A scientist who studies fruit growing.
+bryologist | noun | A scientist who studies mosses.
+osteologist | noun | A scientist who studies bones.
+trichologist | noun | A specialist in hair and scalp problems.
+graphologist | noun | A person who studies handwriting.
+lexicographer | noun | A person who writes dictionaries.
+luthier | noun | A person who makes or repairs guitars and violins.
+cobber | noun | An Australian word for a friend.
+billycan | noun | A tin pot for boiling water over a campfire.
+larrikin | noun | An Australian word for a mischievous, rowdy young person.
+swagman | noun | An Australian drifter who carries his belongings in a bundle.
+dag | noun | Australian slang for an unfashionable but likeable person.
+bogan | noun | Australian slang for an uncultured person.
+tuque | noun | A Canadian word for a knitted winter hat.
+hygge | noun | A Danish word for a feeling of cosy contentment.
+schadenfreude | noun | Pleasure at someone else's bad luck.
+flaneur | noun | A person who strolls about idly observing city life.
+esprit de l'escalier | noun | Thinking of the perfect reply only after it's too late.
+ombudsman | noun | An official who investigates complaints against organisations.
+tsundoku | noun | A Japanese word for buying books and letting them pile up unread.
+schlemiel | noun | A Yiddish word for a clumsy, unlucky person.
+schmaltz | noun | Rendered chicken fat; also excessive sentimentality.
+chutzpah | noun | Shocking boldness or cheek.
+nudnik | noun | A Yiddish word for a boring pest.
 """
 
 # Never in this pack: anything that looks rude or adult, even when the real meaning is innocent.

@@ -5,7 +5,8 @@ ladder (one letter changed per step, every step a real word) is 3 to 6 steps thr
 Inputs (all treated as data):
   --scowl DIR   the wordlist-english npm package (SCOWL word lists split by size level: 10, 20, 35, 40, 50, ...)
   --freq FILE   a word frequency list, one "word count" per line, most frequent first
-                (FrequencyWords en_50k.txt from github.com/hermitdave/FrequencyWords, built from film subtitles)
+                (FrequencyWords en_50k.txt from github.com/hermitdave/FrequencyWords, or the top 50,000 words of the
+                wordfreq Python package written out in the same format)
   --block FILE  the naughty-words npm package's en.json (a list of rude words to leave out)
   --glove FILE  optional: GloVe vectors (glove-wiki-gigaword-300, gzipped text). Used only to prefer start/end pairs
                 that are related in meaning (cold/warm, seed/tree); without it pairs are ranked on frequency alone.
@@ -19,6 +20,9 @@ Word lists:
 
 A pair is kept when its shortest ladder is MIN_PAR to MAX_PAR steps through common words AND no shorter ladder
 exists through the accepted words, so "par" is always the true shortest (nobody can beat it).
+
+Pairs already in the output file are kept as they are (the site tracks used questions by id); new ones are added until
+the pack reaches TARGET.
 
 Output: data/packs/ladder.json
   {"id": "_dict", "words": {"3": "ace act ...", "4": ..., "5": ...}}       the accepted list, for the server
@@ -42,11 +46,13 @@ COMMON_RANK = 20000
 END_LEVEL = 20
 END_RANK = 12000
 MIN_PAR, MAX_PAR = 3, 6
-TARGET = 340
+TARGET = 1500
 # Share of each word length among the pairs.
 LENGTH_MIX = {3: 0.22, 4: 0.48, 5: 0.30}
 # How many times one word may be a start or an end word across the whole pack.
-MAX_USES = 2
+MAX_USES = 6
+# Least related in meaning (cosine of word vectors) two words picked by the script may be.
+MIN_SIM = 0.12
 
 # Rude, unkind or grown-up words the naughty-words list misses. Never accepted as a step.
 EXTRA_BLOCK = set("""
@@ -290,6 +296,11 @@ def main():
         if len(ws) == 2:
             nice.append(tuple(ws))
 
+    existing = []
+    if os.path.exists(args.out):
+        with open(args.out, encoding="utf8") as f:
+            existing = [x for x in json.load(f) if x["id"] != "_dict"]
+
     items = [
         {
             "id": "_dict",
@@ -326,7 +337,7 @@ def main():
                 if valid(a, b):
                     # Related words first, then familiar words; a little noise keeps it from being too samey.
                     s = sim(a, b) - 0.00002 * (rank.get(a, 0) + rank.get(b, 0)) + rng.random() * 0.05
-                    if sim(a, b) >= 0.25 or not vecs:
+                    if sim(a, b) >= MIN_SIM or not vecs:
                         cands.append((s, a, b))
         cands.sort(reverse=True)
 
@@ -334,11 +345,15 @@ def main():
         pars = Counter()
         par_cap = {3: 0.32, 4: 0.34, 5: 0.24, 6: 0.14}
         uses = Counter()
-        chosen = []
+        chosen = [x for x in existing if len(x["start"]) == n]
+        taken = {frozenset((x["start"], x["end"])) for x in chosen}
+        for x in chosen:
+            pars[x["par"]] += 1
+            uses.update((x["start"], x["end"]))
         for s, a, b in cands:
             if len(chosen) >= want:
                 break
-            if uses[a] >= MAX_USES or uses[b] >= MAX_USES or {a, b} in [{x["start"], x["end"]} for x in chosen]:
+            if uses[a] >= MAX_USES or uses[b] >= MAX_USES or frozenset((a, b)) in taken:
                 continue
             par = valid(a, b)
             if s < 10 and pars[par] >= par_cap[par] * want + 1:
@@ -351,6 +366,7 @@ def main():
             ways = count_paths(nb_com, a, b, dist_end)
             uses[a] += 1
             uses[b] += 1
+            taken.add(frozenset((a, b)))
             pars[par] += 1
             chosen.append(
                 {
@@ -369,7 +385,7 @@ def main():
 
     if os.environ.get("LADDER_DEBUG"):
         for it in items[1:]:
-            print(it["sim"], it["start"], it["end"], it["par"], " ".join(it["path"][1:-1]))
+            print(it.get("sim", "kept"), it["start"], it["end"], it["par"], " ".join(it["path"][1:-1]))
     for it in items[1:]:
         it.pop("sim", None)
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)

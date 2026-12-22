@@ -3892,5 +3892,6815 @@
   "word": "didoes",
   "pos": "noun",
   "definition": "Mischievous tricks or pranks."
+ },
+ {
+  "id": "hemostat",
+  "word": "hemostat",
+  "pos": "noun",
+  "definition": "A clamp surgeons use to pinch a vessel shut and stop bleeding."
+ },
+ {
+  "id": "sphygmomanometer",
+  "word": "sphygmomanometer",
+  "pos": "noun",
+  "definition": "The device with an inflatable cuff used to measure pressure in the arteries."
+ },
+ {
+  "id": "otoscope",
+  "word": "otoscope",
+  "pos": "noun",
+  "definition": "The lighted tool a doctor uses to look inside your ears."
+ },
+ {
+  "id": "ophthalmoscope",
+  "word": "ophthalmoscope",
+  "pos": "noun",
+  "definition": "An instrument for looking at the back of the eye."
+ },
+ {
+  "id": "rongeur",
+  "word": "rongeur",
+  "pos": "noun",
+  "definition": "A strong surgical tool with a scooped tip for nipping away bone."
+ },
+ {
+  "id": "curette",
+  "word": "curette",
+  "pos": "noun",
+  "definition": "A small scoop-shaped surgical tool for scraping tissue."
+ },
+ {
+  "id": "trephine",
+  "word": "trephine",
+  "pos": "noun",
+  "definition": "A small crown saw surgeons use to cut out a circle of bone."
+ },
+ {
+  "id": "bougie",
+  "word": "bougie",
+  "pos": "noun",
+  "definition": "A thin flexible rod doctors use to widen a passage in the body."
+ },
+ {
+  "id": "nosology",
+  "word": "nosology",
+  "pos": "noun",
+  "definition": "The branch of medicine that classifies diseases."
+ },
+ {
+  "id": "sequela",
+  "word": "sequela",
+  "pos": "noun",
+  "definition": "A condition left behind by an earlier illness or injury."
+ },
+ {
+  "id": "prodrome",
+  "word": "prodrome",
+  "pos": "noun",
+  "definition": "An early symptom warning that an illness is on its way."
+ },
+ {
+  "id": "nostrum",
+  "word": "nostrum",
+  "pos": "noun",
+  "definition": "A quack medicine or pet cure-all of doubtful value."
+ },
+ {
+  "id": "panacea",
+  "word": "panacea",
+  "pos": "noun",
+  "definition": "A supposed remedy for every disease or problem."
+ },
+ {
+  "id": "physic",
+  "word": "physic",
+  "pos": "noun",
+  "definition": "An old word for medicine or the art of healing."
+ },
+ {
+  "id": "leechcraft",
+  "word": "leechcraft",
+  "pos": "noun",
+  "definition": "An old word for the art of healing."
+ },
+ {
+  "id": "cicatrix",
+  "word": "cicatrix",
+  "pos": "noun",
+  "definition": "The scar left by a healed wound."
+ },
+ {
+  "id": "bunion",
+  "word": "bunion",
+  "pos": "noun",
+  "definition": "A bony bump at the base of the big toe."
+ },
+ {
+  "id": "chilblain",
+  "word": "chilblain",
+  "pos": "noun",
+  "definition": "An itchy red swelling on toes or fingers caused by cold."
+ },
+ {
+  "id": "whitlow",
+  "word": "whitlow",
+  "pos": "noun",
+  "definition": "A painful infection near a fingernail or toenail."
+ },
+ {
+  "id": "hangnail",
+  "word": "hangnail",
+  "pos": "noun",
+  "definition": "A bit of torn skin at the side of a fingernail."
+ },
+ {
+  "id": "wen",
+  "word": "wen",
+  "pos": "noun",
+  "definition": "A harmless cyst on the skin, usually on the scalp."
+ },
+ {
+  "id": "stye",
+  "word": "stye",
+  "pos": "noun",
+  "definition": "A red, sore lump on the edge of the eyelid."
+ },
+ {
+  "id": "chalazion",
+  "word": "chalazion",
+  "pos": "noun",
+  "definition": "A small painless lump in the eyelid caused by a blocked oil gland."
+ },
+ {
+  "id": "ptosis",
+  "word": "ptosis",
+  "pos": "noun",
+  "definition": "The drooping of an upper eyelid."
+ },
+ {
+  "id": "strabismus",
+  "word": "strabismus",
+  "pos": "noun",
+  "definition": "A condition where the two eyes don't line up when looking at something."
+ },
+ {
+  "id": "nystagmus",
+  "word": "nystagmus",
+  "pos": "noun",
+  "definition": "Rapid, involuntary movement of the eyes."
+ },
+ {
+  "id": "presbyopia",
+  "word": "presbyopia",
+  "pos": "noun",
+  "definition": "The loss of close-up focus that makes older people need reading glasses."
+ },
+ {
+  "id": "anosmia",
+  "word": "anosmia",
+  "pos": "noun",
+  "definition": "The loss of the sense of smell."
+ },
+ {
+  "id": "ageusia",
+  "word": "ageusia",
+  "pos": "noun",
+  "definition": "The loss of the sense of taste."
+ },
+ {
+  "id": "prosopagnosia",
+  "word": "prosopagnosia",
+  "pos": "noun",
+  "definition": "An inability to recognise faces, even familiar ones."
+ },
+ {
+  "id": "synesthesia",
+  "word": "synesthesia",
+  "pos": "noun",
+  "definition": "A blending of the senses, such as seeing colours when hearing music."
+ },
+ {
+  "id": "aphasia",
+  "word": "aphasia",
+  "pos": "noun",
+  "definition": "Loss of the ability to use or understand speech after an injury to the brain."
+ },
+ {
+  "id": "bruxism",
+  "word": "bruxism",
+  "pos": "noun",
+  "definition": "Habitual grinding of the teeth, especially during sleep."
+ },
+ {
+  "id": "trismus",
+  "word": "trismus",
+  "pos": "noun",
+  "definition": "Lockjaw: a spasm that keeps the mouth from opening."
+ },
+ {
+  "id": "sialorrhea",
+  "word": "sialorrhea",
+  "pos": "noun",
+  "definition": "Excessive drooling."
+ },
+ {
+  "id": "xerostomia",
+  "word": "xerostomia",
+  "pos": "noun",
+  "definition": "Dryness of the mouth from too little saliva."
+ },
+ {
+  "id": "bromodosis",
+  "word": "bromodosis",
+  "pos": "noun",
+  "definition": "Smelly feet."
+ },
+ {
+  "id": "deglutition",
+  "word": "deglutition",
+  "pos": "noun",
+  "definition": "The act of swallowing."
+ },
+ {
+  "id": "mastication",
+  "word": "mastication",
+  "pos": "noun",
+  "definition": "The act of chewing."
+ },
+ {
+  "id": "micturition",
+  "word": "micturition",
+  "pos": "noun",
+  "definition": "The act of passing urine."
+ },
+ {
+  "id": "rhinorrhea",
+  "word": "rhinorrhea",
+  "pos": "noun",
+  "definition": "A runny nose."
+ },
+ {
+  "id": "emesis",
+  "word": "emesis",
+  "pos": "noun",
+  "definition": "The act of being sick to your stomach and throwing up."
+ },
+ {
+  "id": "pyrosis",
+  "word": "pyrosis",
+  "pos": "noun",
+  "definition": "Heartburn."
+ },
+ {
+  "id": "dyspepsia",
+  "word": "dyspepsia",
+  "pos": "noun",
+  "definition": "Indigestion."
+ },
+ {
+  "id": "pyrexia",
+  "word": "pyrexia",
+  "pos": "noun",
+  "definition": "A fever."
+ },
+ {
+  "id": "diaphoresis",
+  "word": "diaphoresis",
+  "pos": "noun",
+  "definition": "Heavy sweating."
+ },
+ {
+  "id": "urticaria",
+  "word": "urticaria",
+  "pos": "noun",
+  "definition": "Hives: an itchy, raised rash."
+ },
+ {
+  "id": "pruritus",
+  "word": "pruritus",
+  "pos": "noun",
+  "definition": "Severe itching of the skin."
+ },
+ {
+  "id": "ecchymosis",
+  "word": "ecchymosis",
+  "pos": "noun",
+  "definition": "The medical word for a bruise."
+ },
+ {
+  "id": "petechia",
+  "word": "petechia",
+  "pos": "noun",
+  "definition": "A tiny red or purple dot on the skin caused by a broken capillary."
+ },
+ {
+  "id": "syncope",
+  "word": "syncope",
+  "pos": "noun",
+  "definition": "Fainting; also the dropping of sounds from the middle of a word."
+ },
+ {
+  "id": "hirsutism",
+  "word": "hirsutism",
+  "pos": "noun",
+  "definition": "Unusually heavy growth of body hair."
+ },
+ {
+  "id": "canities",
+  "word": "canities",
+  "pos": "noun",
+  "definition": "Greying or whitening of the hair."
+ },
+ {
+  "id": "torticollis",
+  "word": "torticollis",
+  "pos": "noun",
+  "definition": "A stiff, twisted neck that tilts the head to one side."
+ },
+ {
+  "id": "kyphosis",
+  "word": "kyphosis",
+  "pos": "noun",
+  "definition": "An excessive outward curve of the upper back."
+ },
+ {
+  "id": "lordosis",
+  "word": "lordosis",
+  "pos": "noun",
+  "definition": "An inward curve of the lower spine."
+ },
+ {
+  "id": "syndactyly",
+  "word": "syndactyly",
+  "pos": "noun",
+  "definition": "Having webbed or joined fingers or toes."
+ },
+ {
+  "id": "polydactyly",
+  "word": "polydactyly",
+  "pos": "noun",
+  "definition": "Having extra fingers or toes."
+ },
+ {
+  "id": "xiphoid",
+  "word": "xiphoid",
+  "pos": "adjective",
+  "definition": "Shaped like a sword, as in the lowest tip of the breastbone."
+ },
+ {
+  "id": "acetabulum",
+  "word": "acetabulum",
+  "pos": "noun",
+  "definition": "The cup-shaped socket of the hip joint."
+ },
+ {
+  "id": "olecranon",
+  "word": "olecranon",
+  "pos": "noun",
+  "definition": "The bony point of the elbow."
+ },
+ {
+  "id": "malleolus",
+  "word": "malleolus",
+  "pos": "noun",
+  "definition": "The bony knob on either side of the ankle."
+ },
+ {
+  "id": "manubrium",
+  "word": "manubrium",
+  "pos": "noun",
+  "definition": "The broad upper part of the breastbone."
+ },
+ {
+  "id": "fontanelle",
+  "word": "fontanelle",
+  "pos": "noun",
+  "definition": "The soft spot on a baby's skull."
+ },
+ {
+  "id": "frenulum",
+  "word": "frenulum",
+  "pos": "noun",
+  "definition": "The little fold of tissue that anchors the underside of the tongue."
+ },
+ {
+  "id": "vomer",
+  "word": "vomer",
+  "pos": "noun",
+  "definition": "The thin bone that divides the nostrils."
+ },
+ {
+  "id": "nares",
+  "word": "nares",
+  "pos": "noun",
+  "definition": "The nostrils."
+ },
+ {
+  "id": "tympanum",
+  "word": "tympanum",
+  "pos": "noun",
+  "definition": "The eardrum."
+ },
+ {
+  "id": "cerumen",
+  "word": "cerumen",
+  "pos": "noun",
+  "definition": "Earwax."
+ },
+ {
+  "id": "vibrissae",
+  "word": "vibrissae",
+  "pos": "noun",
+  "definition": "Whiskers; also the stiff hairs inside the nose."
+ },
+ {
+  "id": "rheum",
+  "word": "rheum",
+  "pos": "noun",
+  "definition": "Watery discharge from the eyes or nose."
+ },
+ {
+  "id": "gowpen",
+  "word": "gowpen",
+  "pos": "noun",
+  "definition": "Two hands cupped together, or the amount they can hold."
+ },
+ {
+  "id": "lanugo",
+  "word": "lanugo",
+  "pos": "noun",
+  "definition": "The fine, downy hair that covers a baby before birth."
+ },
+ {
+  "id": "vernix",
+  "word": "vernix",
+  "pos": "noun",
+  "definition": "The waxy white coating on a newborn baby's skin."
+ },
+ {
+  "id": "meconium",
+  "word": "meconium",
+  "pos": "noun",
+  "definition": "A newborn baby's very first poo."
+ },
+ {
+  "id": "colostrum",
+  "word": "colostrum",
+  "pos": "noun",
+  "definition": "The first milk a mother produces after giving birth."
+ },
+ {
+  "id": "puerperal",
+  "word": "puerperal",
+  "pos": "adjective",
+  "definition": "Relating to the time just after childbirth."
+ },
+ {
+  "id": "gravid",
+  "word": "gravid",
+  "pos": "adjective",
+  "definition": "Pregnant."
+ },
+ {
+  "id": "parturition",
+  "word": "parturition",
+  "pos": "noun",
+  "definition": "The act of giving birth."
+ },
+ {
+  "id": "occiput",
+  "word": "occiput",
+  "pos": "noun",
+  "definition": "The back of the head."
+ },
+ {
+  "id": "sinciput",
+  "word": "sinciput",
+  "pos": "noun",
+  "definition": "The front half of the skull, including the forehead."
+ },
+ {
+  "id": "vertex",
+  "word": "vertex",
+  "pos": "noun",
+  "definition": "The highest point; the crown of the head."
+ },
+ {
+  "id": "oxter",
+  "word": "oxter",
+  "pos": "noun",
+  "definition": "A Scottish and Irish word for the armpit."
+ },
+ {
+  "id": "thenar",
+  "word": "thenar",
+  "pos": "noun",
+  "definition": "The fleshy mound at the base of the thumb."
+ },
+ {
+  "id": "anconeus",
+  "word": "anconeus",
+  "pos": "noun",
+  "definition": "A small muscle at the back of the elbow."
+ },
+ {
+  "id": "sartorius",
+  "word": "sartorius",
+  "pos": "noun",
+  "definition": "The longest muscle in the body, running from the hip to the inner knee."
+ },
+ {
+  "id": "masseter",
+  "word": "masseter",
+  "pos": "noun",
+  "definition": "The powerful jaw muscle used for chewing."
+ },
+ {
+  "id": "risorius",
+  "word": "risorius",
+  "pos": "noun",
+  "definition": "A facial muscle that pulls the corners of the mouth sideways into a grin."
+ },
+ {
+  "id": "hallux-valgus",
+  "word": "hallux valgus",
+  "pos": "noun",
+  "definition": "The medical name for a big toe that angles inward, forming a bunion."
+ },
+ {
+  "id": "psittacosis",
+  "word": "psittacosis",
+  "pos": "noun",
+  "definition": "A lung infection caught from parrots and other birds."
+ },
+ {
+  "id": "trachoma",
+  "word": "trachoma",
+  "pos": "noun",
+  "definition": "A contagious eye infection that can cause blindness."
+ },
+ {
+  "id": "yaws",
+  "word": "yaws",
+  "pos": "noun",
+  "definition": "A tropical skin disease that causes raspberry-like bumps."
+ },
+ {
+  "id": "ague",
+  "word": "ague",
+  "pos": "noun",
+  "definition": "An old word for a fever with shivering fits, often malaria."
+ },
+ {
+  "id": "dropsy",
+  "word": "dropsy",
+  "pos": "noun",
+  "definition": "An old word for swelling caused by fluid building up in the body."
+ },
+ {
+  "id": "quinsy",
+  "word": "quinsy",
+  "pos": "noun",
+  "definition": "An abscess that forms beside a tonsil."
+ },
+ {
+  "id": "scrofula",
+  "word": "scrofula",
+  "pos": "noun",
+  "definition": "Tuberculosis of the neck glands, once called the king's evil."
+ },
+ {
+  "id": "catarrh",
+  "word": "catarrh",
+  "pos": "noun",
+  "definition": "A build-up of mucus in the nose or throat."
+ },
+ {
+  "id": "grippe",
+  "word": "grippe",
+  "pos": "noun",
+  "definition": "An old word for influenza."
+ },
+ {
+  "id": "glanders",
+  "word": "glanders",
+  "pos": "noun",
+  "definition": "A serious contagious disease of horses."
+ },
+ {
+  "id": "murrain",
+  "word": "murrain",
+  "pos": "noun",
+  "definition": "A plague affecting cattle, like the fifth plague of Egypt."
+ },
+ {
+  "id": "poultice",
+  "word": "poultice",
+  "pos": "noun",
+  "definition": "A soft, moist mass of herbs or bread pressed onto sore skin."
+ },
+ {
+  "id": "tisane",
+  "word": "tisane",
+  "pos": "noun",
+  "definition": "A herbal tea, once taken as medicine."
+ },
+ {
+  "id": "electuary",
+  "word": "electuary",
+  "pos": "noun",
+  "definition": "A medicine mixed with honey or syrup."
+ },
+ {
+  "id": "linctus",
+  "word": "linctus",
+  "pos": "noun",
+  "definition": "A thick, syrupy cough medicine."
+ },
+ {
+  "id": "embrocation",
+  "word": "embrocation",
+  "pos": "noun",
+  "definition": "A liquid rubbed on the body to ease muscle pain."
+ },
+ {
+  "id": "unguent",
+  "word": "unguent",
+  "pos": "noun",
+  "definition": "A soothing ointment."
+ },
+ {
+  "id": "vulnerary",
+  "word": "vulnerary",
+  "pos": "adjective",
+  "definition": "Useful for healing wounds."
+ },
+ {
+  "id": "febrifuge",
+  "word": "febrifuge",
+  "pos": "noun",
+  "definition": "A medicine that brings down a fever."
+ },
+ {
+  "id": "emetic",
+  "word": "emetic",
+  "pos": "noun",
+  "definition": "Something swallowed to make you throw up."
+ },
+ {
+  "id": "styptic",
+  "word": "styptic",
+  "pos": "adjective",
+  "definition": "Able to stop bleeding by tightening the tissue."
+ },
+ {
+  "id": "errhine",
+  "word": "errhine",
+  "pos": "noun",
+  "definition": "A medicine sniffed up the nose to cause sneezing."
+ },
+ {
+  "id": "theriac",
+  "word": "theriac",
+  "pos": "noun",
+  "definition": "An ancient remedy with dozens of ingredients, once thought to cure poison."
+ },
+ {
+  "id": "iatrogenic",
+  "word": "iatrogenic",
+  "pos": "adjective",
+  "definition": "(of an illness) Caused by medical treatment itself."
+ },
+ {
+  "id": "idiopathic",
+  "word": "idiopathic",
+  "pos": "adjective",
+  "definition": "(of a disease) With no known cause."
+ },
+ {
+  "id": "valetudinarian",
+  "word": "valetudinarian",
+  "pos": "noun",
+  "definition": "A person who worries too much about their health."
+ },
+ {
+  "id": "apothecary",
+  "word": "apothecary",
+  "pos": "noun",
+  "definition": "An old word for someone who prepared and sold medicines."
+ },
+ {
+  "id": "sawbones",
+  "word": "sawbones",
+  "pos": "noun",
+  "definition": "A slang word for a surgeon."
+ },
+ {
+  "id": "algophobia",
+  "word": "algophobia",
+  "pos": "noun",
+  "definition": "An abnormal fear of pain."
+ },
+ {
+  "id": "trypophobia",
+  "word": "trypophobia",
+  "pos": "noun",
+  "definition": "A strong dislike of clusters of small holes."
+ },
+ {
+  "id": "arachibutyrophobia",
+  "word": "arachibutyrophobia",
+  "pos": "noun",
+  "definition": "The fear of peanut butter sticking to the roof of your mouth."
+ },
+ {
+  "id": "nomophobia",
+  "word": "nomophobia",
+  "pos": "noun",
+  "definition": "The fear of being without your mobile phone."
+ },
+ {
+  "id": "coulrophobia",
+  "word": "coulrophobia",
+  "pos": "noun",
+  "definition": "An abnormal fear of clowns."
+ },
+ {
+  "id": "pogonophobia",
+  "word": "pogonophobia",
+  "pos": "noun",
+  "definition": "An abnormal fear of beards."
+ },
+ {
+  "id": "gephyrophobia",
+  "word": "gephyrophobia",
+  "pos": "noun",
+  "definition": "An abnormal fear of crossing bridges."
+ },
+ {
+  "id": "globophobia",
+  "word": "globophobia",
+  "pos": "noun",
+  "definition": "An abnormal fear of balloons."
+ },
+ {
+  "id": "ablutophobia",
+  "word": "ablutophobia",
+  "pos": "noun",
+  "definition": "An abnormal fear of washing or bathing."
+ },
+ {
+  "id": "hippopotomonstrosesquippedaliophobia",
+  "word": "hippopotomonstrosesquippedaliophobia",
+  "pos": "noun",
+  "definition": "A jokingly long name for the fear of long words."
+ },
+ {
+  "id": "vinculum",
+  "word": "vinculum",
+  "pos": "noun",
+  "definition": "The horizontal line drawn between the top and bottom of a fraction."
+ },
+ {
+  "id": "subtrahend",
+  "word": "subtrahend",
+  "pos": "noun",
+  "definition": "The number being taken away in a subtraction."
+ },
+ {
+  "id": "minuend",
+  "word": "minuend",
+  "pos": "noun",
+  "definition": "The number you take something away from in a subtraction."
+ },
+ {
+  "id": "augend",
+  "word": "augend",
+  "pos": "noun",
+  "definition": "The first number in an addition, to which another is added."
+ },
+ {
+  "id": "multiplicand",
+  "word": "multiplicand",
+  "pos": "noun",
+  "definition": "The number that gets multiplied by another."
+ },
+ {
+  "id": "radicand",
+  "word": "radicand",
+  "pos": "noun",
+  "definition": "The number under a square root sign."
+ },
+ {
+  "id": "googolplex",
+  "word": "googolplex",
+  "pos": "noun",
+  "definition": "The number 1 followed by a googol of zeros."
+ },
+ {
+  "id": "myriad",
+  "word": "myriad",
+  "pos": "noun",
+  "definition": "Originally ten thousand; now any countless number."
+ },
+ {
+  "id": "gross",
+  "word": "gross",
+  "pos": "noun",
+  "definition": "Twelve dozen; 144."
+ },
+ {
+  "id": "apothem",
+  "word": "apothem",
+  "pos": "noun",
+  "definition": "The line from the centre of a regular polygon to the middle of a side."
+ },
+ {
+  "id": "torus",
+  "word": "torus",
+  "pos": "noun",
+  "definition": "A doughnut-shaped solid."
+ },
+ {
+  "id": "frustum",
+  "word": "frustum",
+  "pos": "noun",
+  "definition": "What's left of a cone or pyramid when its top is sliced off."
+ },
+ {
+  "id": "annulus",
+  "word": "annulus",
+  "pos": "noun",
+  "definition": "The flat ring shape between two circles with the same centre."
+ },
+ {
+  "id": "lemniscate",
+  "word": "lemniscate",
+  "pos": "noun",
+  "definition": "A curve shaped like a figure eight or infinity sign."
+ },
+ {
+  "id": "cardioid",
+  "word": "cardioid",
+  "pos": "noun",
+  "definition": "A heart-shaped curve traced by a point on one circle rolling around another."
+ },
+ {
+  "id": "catenary",
+  "word": "catenary",
+  "pos": "noun",
+  "definition": "The curve a chain makes when it hangs between two points."
+ },
+ {
+  "id": "cycloid",
+  "word": "cycloid",
+  "pos": "noun",
+  "definition": "The curve traced by a point on the rim of a rolling wheel."
+ },
+ {
+  "id": "brachistochrone",
+  "word": "brachistochrone",
+  "pos": "noun",
+  "definition": "The curve down which a sliding bead reaches the bottom in the least time."
+ },
+ {
+  "id": "asymptote",
+  "word": "asymptote",
+  "pos": "noun",
+  "definition": "A line that a curve gets closer and closer to but never meets."
+ },
+ {
+  "id": "rhombus",
+  "word": "rhombus",
+  "pos": "noun",
+  "definition": "A four-sided shape with equal sides but not necessarily equal angles."
+ },
+ {
+  "id": "quincunx",
+  "word": "quincunx",
+  "pos": "noun",
+  "definition": "Five things arranged like the five on a dice."
+ },
+ {
+  "id": "icosahedron",
+  "word": "icosahedron",
+  "pos": "noun",
+  "definition": "A solid with twenty faces."
+ },
+ {
+  "id": "dodecahedron",
+  "word": "dodecahedron",
+  "pos": "noun",
+  "definition": "A solid with twelve faces."
+ },
+ {
+  "id": "tesseract",
+  "word": "tesseract",
+  "pos": "noun",
+  "definition": "A four-dimensional version of a cube."
+ },
+ {
+  "id": "polyomino",
+  "word": "polyomino",
+  "pos": "noun",
+  "definition": "A shape made of equal squares joined edge to edge, like a Tetris piece."
+ },
+ {
+  "id": "chiliagon",
+  "word": "chiliagon",
+  "pos": "noun",
+  "definition": "A polygon with one thousand sides."
+ },
+ {
+  "id": "hendecagon",
+  "word": "hendecagon",
+  "pos": "noun",
+  "definition": "A polygon with eleven sides."
+ },
+ {
+  "id": "enneagon",
+  "word": "enneagon",
+  "pos": "noun",
+  "definition": "A polygon with nine sides."
+ },
+ {
+  "id": "abscissa",
+  "word": "abscissa",
+  "pos": "noun",
+  "definition": "The horizontal, or x, coordinate of a point on a graph."
+ },
+ {
+  "id": "ordinate",
+  "word": "ordinate",
+  "pos": "noun",
+  "definition": "The vertical, or y, value of a point on a graph."
+ },
+ {
+  "id": "algorism",
+  "word": "algorism",
+  "pos": "noun",
+  "definition": "Arithmetic using the numerals 0 to 9."
+ },
+ {
+  "id": "lemma",
+  "word": "lemma",
+  "pos": "noun",
+  "definition": "A small proven result used as a stepping stone to a bigger proof."
+ },
+ {
+  "id": "corollary",
+  "word": "corollary",
+  "pos": "noun",
+  "definition": "A result that follows easily from something already proved."
+ },
+ {
+  "id": "surd",
+  "word": "surd",
+  "pos": "noun",
+  "definition": "A root that can't be written as an exact fraction, like the square root of 2."
+ },
+ {
+  "id": "mantissa",
+  "word": "mantissa",
+  "pos": "noun",
+  "definition": "The part of a logarithm after the decimal point."
+ },
+ {
+  "id": "factorial",
+  "word": "factorial",
+  "pos": "noun",
+  "definition": "A whole number multiplied by every whole number below it, down to one."
+ },
+ {
+  "id": "repunit",
+  "word": "repunit",
+  "pos": "noun",
+  "definition": "A number made only of ones, like 1111."
+ },
+ {
+  "id": "repdigit",
+  "word": "repdigit",
+  "pos": "noun",
+  "definition": "A number made of one figure over and over, like 7777."
+ },
+ {
+  "id": "cryptarithm",
+  "word": "cryptarithm",
+  "pos": "noun",
+  "definition": "A sum puzzle in which letters stand for the numerals."
+ },
+ {
+  "id": "nomogram",
+  "word": "nomogram",
+  "pos": "noun",
+  "definition": "A chart you lay a ruler across to read off the answer to a calculation."
+ },
+ {
+  "id": "planimeter",
+  "word": "planimeter",
+  "pos": "noun",
+  "definition": "An instrument for measuring the area of a shape by tracing its outline."
+ },
+ {
+  "id": "pantograph",
+  "word": "pantograph",
+  "pos": "noun",
+  "definition": "A jointed frame for copying a drawing at a larger or smaller size."
+ },
+ {
+  "id": "theodolite",
+  "word": "theodolite",
+  "pos": "noun",
+  "definition": "An instrument surveyors use to measure angles."
+ },
+ {
+  "id": "alidade",
+  "word": "alidade",
+  "pos": "noun",
+  "definition": "The sighting device on a surveying or star-measuring instrument."
+ },
+ {
+  "id": "isopleth",
+  "word": "isopleth",
+  "pos": "noun",
+  "definition": "A line on a map joining places with the same value of something."
+ },
+ {
+  "id": "sexagesimal",
+  "word": "sexagesimal",
+  "pos": "adjective",
+  "definition": "Based on the number sixty, like minutes and seconds."
+ },
+ {
+  "id": "vigesimal",
+  "word": "vigesimal",
+  "pos": "adjective",
+  "definition": "Based on the number twenty."
+ },
+ {
+  "id": "duodecimal",
+  "word": "duodecimal",
+  "pos": "adjective",
+  "definition": "Based on the number twelve."
+ },
+ {
+  "id": "bijection",
+  "word": "bijection",
+  "pos": "noun",
+  "definition": "A perfect pairing of two sets, with nothing left over on either side."
+ },
+ {
+  "id": "manifold",
+  "word": "manifold",
+  "pos": "noun",
+  "definition": "In maths, a space that looks flat when you zoom in close enough."
+ },
+ {
+  "id": "stochastic",
+  "word": "stochastic",
+  "pos": "adjective",
+  "definition": "Involving chance or randomness."
+ },
+ {
+  "id": "heuristic",
+  "word": "heuristic",
+  "pos": "noun",
+  "definition": "A rule of thumb that usually gives a good enough answer."
+ },
+ {
+  "id": "tessellate",
+  "word": "tessellate",
+  "pos": "verb",
+  "definition": "To fit together in a repeating pattern with no gaps."
+ },
+ {
+  "id": "amicable",
+  "word": "amicable",
+  "pos": "adjective",
+  "definition": "In maths, describes two numbers whose proper divisors add up to each other."
+ },
+ {
+  "id": "nybble",
+  "word": "nybble",
+  "pos": "noun",
+  "definition": "Half a byte; four bits."
+ },
+ {
+  "id": "kludge",
+  "word": "kludge",
+  "pos": "noun",
+  "definition": "A clumsy fix that works but isn't pretty."
+ },
+ {
+  "id": "grok",
+  "word": "grok",
+  "pos": "verb",
+  "definition": "To understand something completely and intuitively."
+ },
+ {
+  "id": "daemon",
+  "word": "daemon",
+  "pos": "noun",
+  "definition": "A computer program that runs quietly in the background."
+ },
+ {
+  "id": "cruft",
+  "word": "cruft",
+  "pos": "noun",
+  "definition": "Badly designed or leftover code that piles up in old software."
+ },
+ {
+  "id": "heisenbug",
+  "word": "heisenbug",
+  "pos": "noun",
+  "definition": "A software fault that vanishes when you try to study it."
+ },
+ {
+  "id": "bogosort",
+  "word": "bogosort",
+  "pos": "noun",
+  "definition": "A joke way of ordering a list: shuffle it until it happens to be right."
+ },
+ {
+  "id": "quine",
+  "word": "quine",
+  "pos": "noun",
+  "definition": "A computer program that prints out its own source code."
+ },
+ {
+  "id": "idempotent",
+  "word": "idempotent",
+  "pos": "adjective",
+  "definition": "Having the same effect whether you do it once or many times."
+ },
+ {
+  "id": "memoize",
+  "word": "memoize",
+  "pos": "verb",
+  "definition": "To store the results of a calculation so it needn't be repeated."
+ },
+ {
+  "id": "mutex",
+  "word": "mutex",
+  "pos": "noun",
+  "definition": "A lock that lets only one part of a program use something at a time."
+ },
+ {
+  "id": "semaphore",
+  "word": "semaphore",
+  "pos": "noun",
+  "definition": "Signalling with flags; also a counter that controls access in software."
+ },
+ {
+  "id": "checksum",
+  "word": "checksum",
+  "pos": "noun",
+  "definition": "A number used to check that data hasn't been changed or garbled."
+ },
+ {
+  "id": "endianness",
+  "word": "endianness",
+  "pos": "noun",
+  "definition": "The order in which a computer stores the bytes of a number."
+ },
+ {
+  "id": "polymorphism",
+  "word": "polymorphism",
+  "pos": "noun",
+  "definition": "In programming, letting one name or interface work with many types of thing."
+ },
+ {
+  "id": "concatenate",
+  "word": "concatenate",
+  "pos": "verb",
+  "definition": "To join things together end to end, such as strings of text."
+ },
+ {
+  "id": "steganography",
+  "word": "steganography",
+  "pos": "noun",
+  "definition": "Hiding a secret message inside something ordinary, like a picture."
+ },
+ {
+  "id": "glyph",
+  "word": "glyph",
+  "pos": "noun",
+  "definition": "A single carved or printed symbol or character."
+ },
+ {
+  "id": "ligature",
+  "word": "ligature",
+  "pos": "noun",
+  "definition": "Two or more letters joined into one printed character."
+ },
+ {
+  "id": "kerning",
+  "word": "kerning",
+  "pos": "noun",
+  "definition": "Adjusting the space between pairs of letters in printing."
+ },
+ {
+  "id": "leading",
+  "word": "leading",
+  "pos": "noun",
+  "definition": "In typesetting, the space between lines of text."
+ },
+ {
+  "id": "serif",
+  "word": "serif",
+  "pos": "noun",
+  "definition": "The small stroke at the end of a letter in some typefaces."
+ },
+ {
+  "id": "dogfooding",
+  "word": "dogfooding",
+  "pos": "noun",
+  "definition": "Using your own company's product before selling it to others."
+ },
+ {
+  "id": "bikeshedding",
+  "word": "bikeshedding",
+  "pos": "noun",
+  "definition": "Wasting time debating trivial details while ignoring big issues."
+ },
+ {
+  "id": "yak-shaving",
+  "word": "yak shaving",
+  "pos": "noun",
+  "definition": "Doing a string of small unrelated tasks before you can do the one you meant to."
+ },
+ {
+  "id": "vaporware",
+  "word": "vaporware",
+  "pos": "noun",
+  "definition": "Software or gadgets that are announced but never appear."
+ },
+ {
+  "id": "foobar",
+  "word": "foobar",
+  "pos": "noun",
+  "definition": "A made-up placeholder name used by programmers."
+ },
+ {
+  "id": "tarball",
+  "word": "tarball",
+  "pos": "noun",
+  "definition": "A bundle of computer files packed together into one archive."
+ },
+ {
+  "id": "bitrot",
+  "word": "bitrot",
+  "pos": "noun",
+  "definition": "The gradual decay of stored data or neglected software."
+ },
+ {
+  "id": "rubberducking",
+  "word": "rubberducking",
+  "pos": "noun",
+  "definition": "Solving a programming problem by explaining it aloud to a bath toy."
+ },
+ {
+  "id": "thunk",
+  "word": "thunk",
+  "pos": "noun",
+  "definition": "A small piece of code wrapped up to be run later; also a dull thud."
+ },
+ {
+  "id": "skeuomorph",
+  "word": "skeuomorph",
+  "pos": "noun",
+  "definition": "A design that copies the look of an older object, like a floppy disk \"save\" icon."
+ },
+ {
+  "id": "mojibake",
+  "word": "mojibake",
+  "pos": "noun",
+  "definition": "Garbled text that appears when a computer uses the wrong character set."
+ },
+ {
+  "id": "greeking",
+  "word": "greeking",
+  "pos": "noun",
+  "definition": "Filling a page design with nonsense text to show how it will look."
+ },
+ {
+  "id": "lorem-ipsum",
+  "word": "lorem ipsum",
+  "pos": "noun",
+  "definition": "Scrambled Latin used as dummy text in page designs."
+ },
+ {
+  "id": "ephod",
+  "word": "ephod",
+  "pos": "noun",
+  "definition": "A decorated garment worn by the high priest of ancient Israel."
+ },
+ {
+  "id": "phylactery",
+  "word": "phylactery",
+  "pos": "noun",
+  "definition": "A small leather box holding scripture, worn by Jewish men during prayer."
+ },
+ {
+  "id": "shofar",
+  "word": "shofar",
+  "pos": "noun",
+  "definition": "A ram's horn blown on Jewish holy days."
+ },
+ {
+  "id": "shekel",
+  "word": "shekel",
+  "pos": "noun",
+  "definition": "An ancient Hebrew unit of weight and silver coin."
+ },
+ {
+  "id": "omer",
+  "word": "omer",
+  "pos": "noun",
+  "definition": "An ancient Hebrew dry measure; the Israelites gathered one of manna each per day."
+ },
+ {
+  "id": "ephah",
+  "word": "ephah",
+  "pos": "noun",
+  "definition": "An ancient Hebrew dry measure equal to ten omers."
+ },
+ {
+  "id": "behemoth",
+  "word": "behemoth",
+  "pos": "noun",
+  "definition": "A huge beast described in the Book of Job."
+ },
+ {
+  "id": "leviathan",
+  "word": "leviathan",
+  "pos": "noun",
+  "definition": "A giant sea monster mentioned in the Bible."
+ },
+ {
+  "id": "nethinim",
+  "word": "nethinim",
+  "pos": "noun",
+  "definition": "Servants who worked in the ancient temple in Jerusalem."
+ },
+ {
+  "id": "seraph",
+  "word": "seraph",
+  "pos": "noun",
+  "definition": "An angel described in Isaiah as having six wings."
+ },
+ {
+  "id": "selah",
+  "word": "selah",
+  "pos": "noun",
+  "definition": "A mysterious word in the Psalms, possibly telling musicians to pause."
+ },
+ {
+  "id": "sackbut",
+  "word": "sackbut",
+  "pos": "noun",
+  "definition": "An early kind of trombone."
+ },
+ {
+  "id": "timbrel",
+  "word": "timbrel",
+  "pos": "noun",
+  "definition": "A small hand drum like a tambourine, played by Miriam in the Bible."
+ },
+ {
+  "id": "hosanna",
+  "word": "hosanna",
+  "pos": "noun",
+  "definition": "A shout of praise, called out as Jesus rode into Jerusalem."
+ },
+ {
+  "id": "tithe",
+  "word": "tithe",
+  "pos": "noun",
+  "definition": "A tenth of your income given to the church."
+ },
+ {
+  "id": "gleaning",
+  "word": "gleaning",
+  "pos": "noun",
+  "definition": "Gathering grain left behind by harvesters, as Ruth did."
+ },
+ {
+  "id": "winnow",
+  "word": "winnow",
+  "pos": "verb",
+  "definition": "To blow the chaff away from grain."
+ },
+ {
+  "id": "chaff",
+  "word": "chaff",
+  "pos": "noun",
+  "definition": "The dry husks separated from grain during threshing."
+ },
+ {
+  "id": "tares",
+  "word": "tares",
+  "pos": "noun",
+  "definition": "Weeds growing among wheat in one of Jesus's parables."
+ },
+ {
+  "id": "publican",
+  "word": "publican",
+  "pos": "noun",
+  "definition": "A tax collector in the Bible; in Britain, someone who runs a pub."
+ },
+ {
+  "id": "tetrarch",
+  "word": "tetrarch",
+  "pos": "noun",
+  "definition": "A ruler of one quarter of a province, such as Herod Antipas."
+ },
+ {
+  "id": "sanhedrin",
+  "word": "sanhedrin",
+  "pos": "noun",
+  "definition": "The highest court of the ancient Jews."
+ },
+ {
+  "id": "pharisee",
+  "word": "pharisee",
+  "pos": "noun",
+  "definition": "A member of a strict ancient Jewish group; also a self-righteous person."
+ },
+ {
+  "id": "septuagint",
+  "word": "septuagint",
+  "pos": "noun",
+  "definition": "The ancient Greek translation of the Hebrew scriptures."
+ },
+ {
+  "id": "vulgate",
+  "word": "vulgate",
+  "pos": "noun",
+  "definition": "The Latin version of the Bible made mainly by Saint Jerome."
+ },
+ {
+  "id": "apocrypha",
+  "word": "apocrypha",
+  "pos": "noun",
+  "definition": "Writings left out of some versions of the Bible."
+ },
+ {
+  "id": "pentateuch",
+  "word": "pentateuch",
+  "pos": "noun",
+  "definition": "The first five books of the Bible."
+ },
+ {
+  "id": "epistle",
+  "word": "epistle",
+  "pos": "noun",
+  "definition": "A letter, especially one in the New Testament."
+ },
+ {
+  "id": "exegesis",
+  "word": "exegesis",
+  "pos": "noun",
+  "definition": "Careful explanation of a text, especially scripture."
+ },
+ {
+  "id": "hermeneutics",
+  "word": "hermeneutics",
+  "pos": "noun",
+  "definition": "The study of how to interpret texts, especially the Bible."
+ },
+ {
+  "id": "beatitude",
+  "word": "beatitude",
+  "pos": "noun",
+  "definition": "A state of great joy; also one of Jesus's \"blessed are\" sayings."
+ },
+ {
+  "id": "doxology",
+  "word": "doxology",
+  "pos": "noun",
+  "definition": "A short hymn of praise to God."
+ },
+ {
+  "id": "antiphon",
+  "word": "antiphon",
+  "pos": "noun",
+  "definition": "A short verse sung by alternating groups in church."
+ },
+ {
+  "id": "canticle",
+  "word": "canticle",
+  "pos": "noun",
+  "definition": "A hymn or chant with words taken from the Bible."
+ },
+ {
+  "id": "psalter",
+  "word": "psalter",
+  "pos": "noun",
+  "definition": "A book containing the Psalms."
+ },
+ {
+  "id": "lectern",
+  "word": "lectern",
+  "pos": "noun",
+  "definition": "A tall stand for holding a book while someone reads aloud."
+ },
+ {
+  "id": "lectionary",
+  "word": "lectionary",
+  "pos": "noun",
+  "definition": "A book or list of Bible passages to be read on particular days."
+ },
+ {
+  "id": "nave",
+  "word": "nave",
+  "pos": "noun",
+  "definition": "The long central part of a church where people sit."
+ },
+ {
+  "id": "transept",
+  "word": "transept",
+  "pos": "noun",
+  "definition": "The part of a church that sticks out sideways, making a cross shape."
+ },
+ {
+  "id": "apse",
+  "word": "apse",
+  "pos": "noun",
+  "definition": "The rounded end of a church, behind the altar."
+ },
+ {
+  "id": "chancel",
+  "word": "chancel",
+  "pos": "noun",
+  "definition": "The part of a church near the altar, for the clergy and choir."
+ },
+ {
+  "id": "reredos",
+  "word": "reredos",
+  "pos": "noun",
+  "definition": "A decorated screen behind an altar."
+ },
+ {
+  "id": "rood-screen",
+  "word": "rood screen",
+  "pos": "noun",
+  "definition": "A carved partition between the main hall of a church and the choir."
+ },
+ {
+  "id": "aumbry",
+  "word": "aumbry",
+  "pos": "noun",
+  "definition": "A small cupboard in the wall of a church."
+ },
+ {
+  "id": "piscina",
+  "word": "piscina",
+  "pos": "noun",
+  "definition": "A stone basin near a church altar for draining away water."
+ },
+ {
+  "id": "pyx",
+  "word": "pyx",
+  "pos": "noun",
+  "definition": "A small box used to carry the communion bread to the sick."
+ },
+ {
+  "id": "ciborium",
+  "word": "ciborium",
+  "pos": "noun",
+  "definition": "A lidded cup for holding communion bread."
+ },
+ {
+  "id": "paten",
+  "word": "paten",
+  "pos": "noun",
+  "definition": "A small plate for communion bread."
+ },
+ {
+  "id": "thurible",
+  "word": "thurible",
+  "pos": "noun",
+  "definition": "A metal incense burner swung on chains in church."
+ },
+ {
+  "id": "aspergillum",
+  "word": "aspergillum",
+  "pos": "noun",
+  "definition": "A brush or perforated ball for sprinkling holy water."
+ },
+ {
+  "id": "crosier",
+  "word": "crosier",
+  "pos": "noun",
+  "definition": "The hooked staff carried by a bishop."
+ },
+ {
+  "id": "mitre",
+  "word": "mitre",
+  "pos": "noun",
+  "definition": "The tall, pointed hat worn by a bishop."
+ },
+ {
+  "id": "zucchetto",
+  "word": "zucchetto",
+  "pos": "noun",
+  "definition": "The small round skullcap worn by the Pope and other clergy."
+ },
+ {
+  "id": "biretta",
+  "word": "biretta",
+  "pos": "noun",
+  "definition": "A square cap with ridges on top, worn by some clergy."
+ },
+ {
+  "id": "surplice",
+  "word": "surplice",
+  "pos": "noun",
+  "definition": "A loose white gown worn by church choirs and clergy."
+ },
+ {
+  "id": "cassock",
+  "word": "cassock",
+  "pos": "noun",
+  "definition": "A long, close-fitting robe worn by clergy."
+ },
+ {
+  "id": "chasuble",
+  "word": "chasuble",
+  "pos": "noun",
+  "definition": "A sleeveless outer robe worn by a priest at Mass."
+ },
+ {
+  "id": "cope",
+  "word": "cope",
+  "pos": "noun",
+  "definition": "A long, cloak-like garment worn by clergy in processions."
+ },
+ {
+  "id": "maniple",
+  "word": "maniple",
+  "pos": "noun",
+  "definition": "A strip of cloth once worn on the left arm by a priest."
+ },
+ {
+  "id": "verger",
+  "word": "verger",
+  "pos": "noun",
+  "definition": "A church caretaker who also leads processions."
+ },
+ {
+  "id": "sexton",
+  "word": "sexton",
+  "pos": "noun",
+  "definition": "A person who looks after a church, rings its bell and digs its graves."
+ },
+ {
+  "id": "beadle",
+  "word": "beadle",
+  "pos": "noun",
+  "definition": "A minor parish officer who once kept order in church."
+ },
+ {
+  "id": "prebendary",
+  "word": "prebendary",
+  "pos": "noun",
+  "definition": "A senior clergyman paid from a cathedral's funds."
+ },
+ {
+  "id": "prelate",
+  "word": "prelate",
+  "pos": "noun",
+  "definition": "A high-ranking member of the clergy."
+ },
+ {
+  "id": "anchorite",
+  "word": "anchorite",
+  "pos": "noun",
+  "definition": "A religious hermit who lived walled up in a small room."
+ },
+ {
+  "id": "stylite",
+  "word": "stylite",
+  "pos": "noun",
+  "definition": "A holy hermit who lived on top of a pillar."
+ },
+ {
+  "id": "cenobite",
+  "word": "cenobite",
+  "pos": "noun",
+  "definition": "A member of a religious community, such as a monk in a monastery."
+ },
+ {
+  "id": "novitiate",
+  "word": "novitiate",
+  "pos": "noun",
+  "definition": "The training period for a new monk or nun."
+ },
+ {
+  "id": "matins",
+  "word": "matins",
+  "pos": "noun",
+  "definition": "A church service held in the early morning or at night."
+ },
+ {
+  "id": "compline",
+  "word": "compline",
+  "pos": "noun",
+  "definition": "The last church service of the day."
+ },
+ {
+  "id": "vespers",
+  "word": "vespers",
+  "pos": "noun",
+  "definition": "An evening church service."
+ },
+ {
+  "id": "tenebrae",
+  "word": "tenebrae",
+  "pos": "noun",
+  "definition": "A Holy Week service in which candles are put out one by one."
+ },
+ {
+  "id": "shrove-tuesday",
+  "word": "shrove tuesday",
+  "pos": "noun",
+  "definition": "The day before Lent begins, when people eat pancakes."
+ },
+ {
+  "id": "martinmas",
+  "word": "martinmas",
+  "pos": "noun",
+  "definition": "The feast of a soldier saint, held on 11 November."
+ },
+ {
+  "id": "michaelmas",
+  "word": "michaelmas",
+  "pos": "noun",
+  "definition": "The feast of an archangel, held on 29 September."
+ },
+ {
+  "id": "lammas",
+  "word": "lammas",
+  "pos": "noun",
+  "definition": "A harvest festival held on 1 August, when bread was blessed."
+ },
+ {
+  "id": "candlemas",
+  "word": "candlemas",
+  "pos": "noun",
+  "definition": "A Christian festival held on 2 February."
+ },
+ {
+  "id": "whitsun",
+  "word": "whitsun",
+  "pos": "noun",
+  "definition": "The seventh Sunday after Easter; Pentecost."
+ },
+ {
+  "id": "simony",
+  "word": "simony",
+  "pos": "noun",
+  "definition": "The buying or selling of church jobs or holy favours."
+ },
+ {
+  "id": "glebe",
+  "word": "glebe",
+  "pos": "noun",
+  "definition": "Land that once provided income for a parish priest."
+ },
+ {
+  "id": "advowson",
+  "word": "advowson",
+  "pos": "noun",
+  "definition": "In English law, the right to choose a parish's priest."
+ },
+ {
+  "id": "beadsman",
+  "word": "beadsman",
+  "pos": "noun",
+  "definition": "A person paid to pray for someone else."
+ },
+ {
+  "id": "palmer",
+  "word": "palmer",
+  "pos": "noun",
+  "definition": "A pilgrim who carried a leaf to show they had been to the Holy Land."
+ },
+ {
+  "id": "jeremiad",
+  "word": "jeremiad",
+  "pos": "noun",
+  "definition": "A long, mournful complaint."
+ },
+ {
+  "id": "jezebel",
+  "word": "jezebel",
+  "pos": "noun",
+  "definition": "A shamelessly scheming woman, named after a queen in the Bible."
+ },
+ {
+  "id": "maudlin",
+  "word": "maudlin",
+  "pos": "adjective",
+  "definition": "Tearfully sentimental, from a form of the name Magdalene."
+ },
+ {
+  "id": "golgotha",
+  "word": "golgotha",
+  "pos": "noun",
+  "definition": "A place of burial or suffering, from the hill where Jesus was crucified."
+ },
+ {
+  "id": "gehenna",
+  "word": "gehenna",
+  "pos": "noun",
+  "definition": "A place of torment, named after a valley outside Jerusalem."
+ },
+ {
+  "id": "methuselah",
+  "word": "methuselah",
+  "pos": "noun",
+  "definition": "A very large bottle, or a very old man, named after a Bible character."
+ },
+ {
+  "id": "jeroboam",
+  "word": "jeroboam",
+  "pos": "noun",
+  "definition": "An oversized bottle holding four ordinary ones, named after a Bible king."
+ },
+ {
+  "id": "nebuchadnezzar",
+  "word": "nebuchadnezzar",
+  "pos": "noun",
+  "definition": "A giant bottle holding twenty ordinary ones, named after a king of Babylon."
+ },
+ {
+  "id": "nimrod",
+  "word": "nimrod",
+  "pos": "noun",
+  "definition": "A skilled hunter in the Bible; in American slang, a silly person."
+ },
+ {
+  "id": "trireme",
+  "word": "trireme",
+  "pos": "noun",
+  "definition": "An ancient Greek warship with three rows of oars on each side."
+ },
+ {
+  "id": "hoplite",
+  "word": "hoplite",
+  "pos": "noun",
+  "definition": "A heavily armed foot soldier of ancient Greece."
+ },
+ {
+  "id": "helot",
+  "word": "helot",
+  "pos": "noun",
+  "definition": "A serf owned by the state in ancient Sparta."
+ },
+ {
+  "id": "satrap",
+  "word": "satrap",
+  "pos": "noun",
+  "definition": "A provincial governor in ancient Persia."
+ },
+ {
+  "id": "archon",
+  "word": "archon",
+  "pos": "noun",
+  "definition": "A chief magistrate in ancient Athens."
+ },
+ {
+  "id": "lictor",
+  "word": "lictor",
+  "pos": "noun",
+  "definition": "A Roman attendant who carried the fasces before a magistrate."
+ },
+ {
+  "id": "fasces",
+  "word": "fasces",
+  "pos": "noun",
+  "definition": "A bundle of rods around an axe, a symbol of power in ancient Rome."
+ },
+ {
+  "id": "quaestor",
+  "word": "quaestor",
+  "pos": "noun",
+  "definition": "A Roman official in charge of money."
+ },
+ {
+  "id": "aedile",
+  "word": "aedile",
+  "pos": "noun",
+  "definition": "A Roman official who looked after public buildings and games."
+ },
+ {
+  "id": "retiarius",
+  "word": "retiarius",
+  "pos": "noun",
+  "definition": "A gladiator who fought with a net and trident."
+ },
+ {
+  "id": "secutor",
+  "word": "secutor",
+  "pos": "noun",
+  "definition": "A gladiator trained to fight the net-man."
+ },
+ {
+  "id": "hypocaust",
+  "word": "hypocaust",
+  "pos": "noun",
+  "definition": "A Roman underfloor heating system."
+ },
+ {
+  "id": "strigil",
+  "word": "strigil",
+  "pos": "noun",
+  "definition": "A curved scraper Romans used to clean oil and dirt off the skin."
+ },
+ {
+  "id": "garum",
+  "word": "garum",
+  "pos": "noun",
+  "definition": "A strong fermented fish sauce loved by the ancient Romans."
+ },
+ {
+  "id": "triclinium",
+  "word": "triclinium",
+  "pos": "noun",
+  "definition": "A Roman dining room with couches on three sides."
+ },
+ {
+  "id": "vomitorium",
+  "word": "vomitorium",
+  "pos": "noun",
+  "definition": "A passage that let crowds pour out of a Roman amphitheatre."
+ },
+ {
+  "id": "velarium",
+  "word": "velarium",
+  "pos": "noun",
+  "definition": "The huge awning that shaded spectators in the Colosseum."
+ },
+ {
+  "id": "caldarium",
+  "word": "caldarium",
+  "pos": "noun",
+  "definition": "The hot room in a Roman bathhouse."
+ },
+ {
+  "id": "fibula",
+  "word": "fibula",
+  "pos": "noun",
+  "definition": "A Roman brooch like a safety pin; also a bone in the lower leg."
+ },
+ {
+  "id": "amphora",
+  "word": "amphora",
+  "pos": "noun",
+  "definition": "A tall two-handled jar used by the Greeks and Romans."
+ },
+ {
+  "id": "rhyton",
+  "word": "rhyton",
+  "pos": "noun",
+  "definition": "An ancient drinking cup shaped like a horn or an animal's head."
+ },
+ {
+  "id": "krater",
+  "word": "krater",
+  "pos": "noun",
+  "definition": "A large ancient Greek bowl for mixing drinks with water."
+ },
+ {
+  "id": "ostracon",
+  "word": "ostracon",
+  "pos": "noun",
+  "definition": "A broken piece of pottery with writing on it."
+ },
+ {
+  "id": "ostracize",
+  "word": "ostracize",
+  "pos": "verb",
+  "definition": "To shut someone out of a group; originally, to banish by vote on pottery."
+ },
+ {
+  "id": "stele",
+  "word": "stele",
+  "pos": "noun",
+  "definition": "An upright stone slab carved with writing or pictures."
+ },
+ {
+  "id": "cartouche",
+  "word": "cartouche",
+  "pos": "noun",
+  "definition": "An oval frame around a pharaoh's name in hieroglyphs."
+ },
+ {
+  "id": "canopic-jar",
+  "word": "canopic jar",
+  "pos": "noun",
+  "definition": "A container for a mummy's organs in ancient Egypt."
+ },
+ {
+  "id": "shabti",
+  "word": "shabti",
+  "pos": "noun",
+  "definition": "A small figure placed in an Egyptian tomb to work for the dead."
+ },
+ {
+  "id": "mastaba",
+  "word": "mastaba",
+  "pos": "noun",
+  "definition": "A flat-topped, bench-shaped tomb from ancient Egypt."
+ },
+ {
+  "id": "sistrum",
+  "word": "sistrum",
+  "pos": "noun",
+  "definition": "A sacred metal rattle of ancient Egypt."
+ },
+ {
+  "id": "ziggurat",
+  "word": "ziggurat",
+  "pos": "noun",
+  "definition": "A stepped temple tower of ancient Mesopotamia."
+ },
+ {
+  "id": "cuneiform",
+  "word": "cuneiform",
+  "pos": "noun",
+  "definition": "Ancient wedge-shaped writing pressed into clay."
+ },
+ {
+  "id": "quipu",
+  "word": "quipu",
+  "pos": "noun",
+  "definition": "Knotted cords the Inca used to keep records."
+ },
+ {
+  "id": "atlatl",
+  "word": "atlatl",
+  "pos": "noun",
+  "definition": "A stick used to throw a spear farther, known to the Aztecs."
+ },
+ {
+  "id": "chinampa",
+  "word": "chinampa",
+  "pos": "noun",
+  "definition": "A floating-style garden plot built in shallow lakes by the Aztecs."
+ },
+ {
+  "id": "menhir",
+  "word": "menhir",
+  "pos": "noun",
+  "definition": "A tall standing stone put up in prehistoric times."
+ },
+ {
+  "id": "dolmen",
+  "word": "dolmen",
+  "pos": "noun",
+  "definition": "A prehistoric tomb made of upright stones with a flat stone on top."
+ },
+ {
+  "id": "cromlech",
+  "word": "cromlech",
+  "pos": "noun",
+  "definition": "A prehistoric circle of standing stones, or a stone tomb."
+ },
+ {
+  "id": "broch",
+  "word": "broch",
+  "pos": "noun",
+  "definition": "A round stone tower built in Iron Age Scotland."
+ },
+ {
+  "id": "crannog",
+  "word": "crannog",
+  "pos": "noun",
+  "definition": "An ancient dwelling built on an artificial island in a lake."
+ },
+ {
+  "id": "barrow",
+  "word": "barrow",
+  "pos": "noun",
+  "definition": "A mound of earth built over an ancient grave."
+ },
+ {
+  "id": "midden",
+  "word": "midden",
+  "pos": "noun",
+  "definition": "An ancient rubbish heap studied by archaeologists."
+ },
+ {
+  "id": "torc",
+  "word": "torc",
+  "pos": "noun",
+  "definition": "A twisted metal neck ring worn by the ancient Celts."
+ },
+ {
+  "id": "runestone",
+  "word": "runestone",
+  "pos": "noun",
+  "definition": "A boulder carved with old Norse writing."
+ },
+ {
+  "id": "skald",
+  "word": "skald",
+  "pos": "noun",
+  "definition": "A Viking court poet."
+ },
+ {
+  "id": "jarl",
+  "word": "jarl",
+  "pos": "noun",
+  "definition": "A Norse or Danish chief."
+ },
+ {
+  "id": "danegeld",
+  "word": "danegeld",
+  "pos": "noun",
+  "definition": "A tax raised in England to pay off Viking raiders."
+ },
+ {
+  "id": "weregild",
+  "word": "weregild",
+  "pos": "noun",
+  "definition": "Money paid to the family of someone who had been slain."
+ },
+ {
+  "id": "witenagemot",
+  "word": "witenagemot",
+  "pos": "noun",
+  "definition": "The council that advised Anglo-Saxon kings."
+ },
+ {
+  "id": "thane",
+  "word": "thane",
+  "pos": "noun",
+  "definition": "A man who held land from an Anglo-Saxon king in return for service."
+ },
+ {
+  "id": "ceorl",
+  "word": "ceorl",
+  "pos": "noun",
+  "definition": "A free peasant in Anglo-Saxon England."
+ },
+ {
+  "id": "reeve",
+  "word": "reeve",
+  "pos": "noun",
+  "definition": "A local official who managed a medieval manor."
+ },
+ {
+  "id": "villein",
+  "word": "villein",
+  "pos": "noun",
+  "definition": "A medieval peasant bound to a lord's land."
+ },
+ {
+  "id": "franklin",
+  "word": "franklin",
+  "pos": "noun",
+  "definition": "A medieval English landowner who was free but not noble."
+ },
+ {
+  "id": "seneschal",
+  "word": "seneschal",
+  "pos": "noun",
+  "definition": "The steward who ran a medieval lord's household."
+ },
+ {
+  "id": "castellan",
+  "word": "castellan",
+  "pos": "noun",
+  "definition": "The governor of a castle."
+ },
+ {
+  "id": "chamberlain",
+  "word": "chamberlain",
+  "pos": "noun",
+  "definition": "An officer who managed a king's household."
+ },
+ {
+  "id": "pursuivant",
+  "word": "pursuivant",
+  "pos": "noun",
+  "definition": "A junior officer below a herald."
+ },
+ {
+  "id": "varlet",
+  "word": "varlet",
+  "pos": "noun",
+  "definition": "A knight's attendant; later, a rascal."
+ },
+ {
+  "id": "churl",
+  "word": "churl",
+  "pos": "noun",
+  "definition": "A rude, ill-mannered person; once, a peasant."
+ },
+ {
+  "id": "trencher",
+  "word": "trencher",
+  "pos": "noun",
+  "definition": "A slab of stale bread or wood used as a plate in the Middle Ages."
+ },
+ {
+  "id": "garderobe",
+  "word": "garderobe",
+  "pos": "noun",
+  "definition": "A medieval castle toilet, or a room for storing clothes."
+ },
+ {
+  "id": "solar",
+  "word": "solar",
+  "pos": "noun",
+  "definition": "The private upstairs living room of a medieval house."
+ },
+ {
+  "id": "buttery",
+  "word": "buttery",
+  "pos": "noun",
+  "definition": "A storeroom for barrels and drinks in a medieval house."
+ },
+ {
+  "id": "undercroft",
+  "word": "undercroft",
+  "pos": "noun",
+  "definition": "A vaulted cellar beneath a church or castle."
+ },
+ {
+  "id": "bailey",
+  "word": "bailey",
+  "pos": "noun",
+  "definition": "The open courtyard inside a castle's walls."
+ },
+ {
+  "id": "arrowslit",
+  "word": "arrowslit",
+  "pos": "noun",
+  "definition": "A narrow vertical gap in a castle wall for archers."
+ },
+ {
+  "id": "mangonel",
+  "word": "mangonel",
+  "pos": "noun",
+  "definition": "A medieval machine for hurling stones at castle walls."
+ },
+ {
+  "id": "ballista",
+  "word": "ballista",
+  "pos": "noun",
+  "definition": "An ancient weapon like a giant crossbow."
+ },
+ {
+  "id": "caltrop",
+  "word": "caltrop",
+  "pos": "noun",
+  "definition": "A spiked device that always lands point up, used to stop horses."
+ },
+ {
+  "id": "glaive",
+  "word": "glaive",
+  "pos": "noun",
+  "definition": "A long pole with a sword-like blade on the end."
+ },
+ {
+  "id": "halberd",
+  "word": "halberd",
+  "pos": "noun",
+  "definition": "A weapon that is a spear and battle-axe combined."
+ },
+ {
+  "id": "partisan",
+  "word": "partisan",
+  "pos": "noun",
+  "definition": "A long-handled spear with side blades; also a loyal supporter."
+ },
+ {
+  "id": "falchion",
+  "word": "falchion",
+  "pos": "noun",
+  "definition": "A short, broad, slightly curved medieval sword."
+ },
+ {
+  "id": "misericorde",
+  "word": "misericorde",
+  "pos": "noun",
+  "definition": "A thin dagger used by medieval knights."
+ },
+ {
+  "id": "poniard",
+  "word": "poniard",
+  "pos": "noun",
+  "definition": "A small, slim dagger."
+ },
+ {
+  "id": "arquebus",
+  "word": "arquebus",
+  "pos": "noun",
+  "definition": "An early long firearm, forerunner of the musket."
+ },
+ {
+  "id": "petard",
+  "word": "petard",
+  "pos": "noun",
+  "definition": "A small explosive device once used to blow in a door."
+ },
+ {
+  "id": "hauberk",
+  "word": "hauberk",
+  "pos": "noun",
+  "definition": "A long shirt of chain mail."
+ },
+ {
+  "id": "gorget",
+  "word": "gorget",
+  "pos": "noun",
+  "definition": "A piece of armour protecting the throat."
+ },
+ {
+  "id": "greave",
+  "word": "greave",
+  "pos": "noun",
+  "definition": "A piece of armour for the shin."
+ },
+ {
+  "id": "sabaton",
+  "word": "sabaton",
+  "pos": "noun",
+  "definition": "A piece of armour for the foot."
+ },
+ {
+  "id": "vambrace",
+  "word": "vambrace",
+  "pos": "noun",
+  "definition": "A piece of armour for the forearm."
+ },
+ {
+  "id": "pauldron",
+  "word": "pauldron",
+  "pos": "noun",
+  "definition": "A piece of armour for the shoulder."
+ },
+ {
+  "id": "cuirass",
+  "word": "cuirass",
+  "pos": "noun",
+  "definition": "Armour covering the chest and back."
+ },
+ {
+  "id": "morion",
+  "word": "morion",
+  "pos": "noun",
+  "definition": "An open helmet with a curved brim, worn by Spanish conquistadors."
+ },
+ {
+  "id": "gambeson",
+  "word": "gambeson",
+  "pos": "noun",
+  "definition": "A padded jacket worn under armour."
+ },
+ {
+  "id": "surcoat",
+  "word": "surcoat",
+  "pos": "noun",
+  "definition": "A loose robe worn over armour, often showing a coat of arms."
+ },
+ {
+  "id": "caparison",
+  "word": "caparison",
+  "pos": "noun",
+  "definition": "A decorative cloth covering for a horse."
+ },
+ {
+  "id": "destrier",
+  "word": "destrier",
+  "pos": "noun",
+  "definition": "A medieval knight's warhorse."
+ },
+ {
+  "id": "palfrey",
+  "word": "palfrey",
+  "pos": "noun",
+  "definition": "A calm saddle horse for everyday riding in the Middle Ages."
+ },
+ {
+  "id": "quintain",
+  "word": "quintain",
+  "pos": "noun",
+  "definition": "A post with a target for knights to practise jousting."
+ },
+ {
+  "id": "tabard",
+  "word": "tabard",
+  "pos": "noun",
+  "definition": "A short, sleeveless coat worn by a herald or knight."
+ },
+ {
+  "id": "houppelande",
+  "word": "houppelande",
+  "pos": "noun",
+  "definition": "A full, flowing gown with huge sleeves, worn in the late Middle Ages."
+ },
+ {
+  "id": "hennin",
+  "word": "hennin",
+  "pos": "noun",
+  "definition": "The tall cone-shaped hat worn by medieval ladies."
+ },
+ {
+  "id": "liripipe",
+  "word": "liripipe",
+  "pos": "noun",
+  "definition": "The long dangling tail of a medieval hood."
+ },
+ {
+  "id": "poulaine",
+  "word": "poulaine",
+  "pos": "noun",
+  "definition": "A medieval shoe with an extremely long pointed toe."
+ },
+ {
+  "id": "chopine",
+  "word": "chopine",
+  "pos": "noun",
+  "definition": "A very high platform shoe worn in Renaissance Venice."
+ },
+ {
+  "id": "partlet",
+  "word": "partlet",
+  "pos": "noun",
+  "definition": "A Tudor garment that filled in a low neckline."
+ },
+ {
+  "id": "stomacher",
+  "word": "stomacher",
+  "pos": "noun",
+  "definition": "A stiff, decorated panel worn on the front of a dress."
+ },
+ {
+  "id": "panniers",
+  "word": "panniers",
+  "pos": "noun",
+  "definition": "Hoops worn at the hips to hold out a wide skirt; also bike bags."
+ },
+ {
+  "id": "crinoline",
+  "word": "crinoline",
+  "pos": "noun",
+  "definition": "A stiff, hooped petticoat worn under Victorian skirts."
+ },
+ {
+  "id": "periwig",
+  "word": "periwig",
+  "pos": "noun",
+  "definition": "An old word for a wig worn by gentlemen."
+ },
+ {
+  "id": "fontange",
+  "word": "fontange",
+  "pos": "noun",
+  "definition": "A towering headdress of lace and wire, fashionable around 1700."
+ },
+ {
+  "id": "incroyable",
+  "word": "incroyable",
+  "pos": "noun",
+  "definition": "A dandy in France after the Revolution."
+ },
+ {
+  "id": "tricoteuse",
+  "word": "tricoteuse",
+  "pos": "noun",
+  "definition": "A woman who sat knitting beside the guillotine."
+ },
+ {
+  "id": "tumbrel",
+  "word": "tumbrel",
+  "pos": "noun",
+  "definition": "An open cart, like those that took prisoners to the guillotine."
+ },
+ {
+  "id": "sansculotte",
+  "word": "sansculotte",
+  "pos": "noun",
+  "definition": "A working-class radical in the French Revolution."
+ },
+ {
+  "id": "corvee",
+  "word": "corvee",
+  "pos": "noun",
+  "definition": "Unpaid labour owed to a lord or the state."
+ },
+ {
+  "id": "gabelle",
+  "word": "gabelle",
+  "pos": "noun",
+  "definition": "The hated tax on salt in France before the Revolution."
+ },
+ {
+  "id": "scutage",
+  "word": "scutage",
+  "pos": "noun",
+  "definition": "Money a knight paid to avoid military service."
+ },
+ {
+  "id": "heriot",
+  "word": "heriot",
+  "pos": "noun",
+  "definition": "A payment due to a lord when a tenant died."
+ },
+ {
+  "id": "tallage",
+  "word": "tallage",
+  "pos": "noun",
+  "definition": "A tax medieval kings and lords charged towns and tenants."
+ },
+ {
+  "id": "groat",
+  "word": "groat",
+  "pos": "noun",
+  "definition": "An old English silver coin worth four pence."
+ },
+ {
+  "id": "farthing",
+  "word": "farthing",
+  "pos": "noun",
+  "definition": "An old British coin worth a quarter of a penny."
+ },
+ {
+  "id": "florin",
+  "word": "florin",
+  "pos": "noun",
+  "definition": "An old British two-shilling coin, or a gold coin of Florence."
+ },
+ {
+  "id": "doubloon",
+  "word": "doubloon",
+  "pos": "noun",
+  "definition": "An old Spanish gold coin."
+ },
+ {
+  "id": "ducat",
+  "word": "ducat",
+  "pos": "noun",
+  "definition": "A gold coin once used in many European countries."
+ },
+ {
+  "id": "thaler",
+  "word": "thaler",
+  "pos": "noun",
+  "definition": "An old German silver coin that gave the dollar its name."
+ },
+ {
+  "id": "wampum",
+  "word": "wampum",
+  "pos": "noun",
+  "definition": "Shell beads used by Native Americans as records, gifts and money."
+ },
+ {
+  "id": "potlatch",
+  "word": "potlatch",
+  "pos": "noun",
+  "definition": "A gift-giving feast held by peoples of the Pacific Northwest."
+ },
+ {
+  "id": "travois",
+  "word": "travois",
+  "pos": "noun",
+  "definition": "A sled of two trailing poles pulled by a dog or horse."
+ },
+ {
+  "id": "calumet",
+  "word": "calumet",
+  "pos": "noun",
+  "definition": "A ceremonial pipe smoked by Native Americans."
+ },
+ {
+  "id": "sutler",
+  "word": "sutler",
+  "pos": "noun",
+  "definition": "A person who followed an army to sell it food and supplies."
+ },
+ {
+  "id": "vivandiere",
+  "word": "vivandiere",
+  "pos": "noun",
+  "definition": "A woman who sold food and drink to French soldiers."
+ },
+ {
+  "id": "dragoon",
+  "word": "dragoon",
+  "pos": "noun",
+  "definition": "A soldier who rode to battle but fought on foot."
+ },
+ {
+  "id": "fusilier",
+  "word": "fusilier",
+  "pos": "noun",
+  "definition": "A soldier once armed with a light musket."
+ },
+ {
+  "id": "grenadier",
+  "word": "grenadier",
+  "pos": "noun",
+  "definition": "Originally a soldier who threw small hand-held explosives."
+ },
+ {
+  "id": "hussar",
+  "word": "hussar",
+  "pos": "noun",
+  "definition": "A light cavalry soldier in a showy uniform."
+ },
+ {
+  "id": "janissary",
+  "word": "janissary",
+  "pos": "noun",
+  "definition": "An elite soldier of the Ottoman sultan."
+ },
+ {
+  "id": "mameluke",
+  "word": "mameluke",
+  "pos": "noun",
+  "definition": "A member of the slave-soldier class that ruled Egypt."
+ },
+ {
+  "id": "samizdat",
+  "word": "samizdat",
+  "pos": "noun",
+  "definition": "Banned writing secretly copied and passed around in the Soviet Union."
+ },
+ {
+  "id": "troika",
+  "word": "troika",
+  "pos": "noun",
+  "definition": "A Russian carriage pulled by three horses, or a group of three leaders."
+ },
+ {
+  "id": "kulak",
+  "word": "kulak",
+  "pos": "noun",
+  "definition": "A relatively wealthy peasant in Russia."
+ },
+ {
+  "id": "boyar",
+  "word": "boyar",
+  "pos": "noun",
+  "definition": "A member of the old Russian nobility."
+ },
+ {
+  "id": "tsarevich",
+  "word": "tsarevich",
+  "pos": "noun",
+  "definition": "The son of a Russian emperor."
+ },
+ {
+  "id": "infanta",
+  "word": "infanta",
+  "pos": "noun",
+  "definition": "A daughter of the king or queen of Spain."
+ },
+ {
+  "id": "dauphin",
+  "word": "dauphin",
+  "pos": "noun",
+  "definition": "The eldest son of the king of France."
+ },
+ {
+  "id": "margrave",
+  "word": "margrave",
+  "pos": "noun",
+  "definition": "A German nobleman who ruled a border territory."
+ },
+ {
+  "id": "landgrave",
+  "word": "landgrave",
+  "pos": "noun",
+  "definition": "A German count with authority over a large territory."
+ },
+ {
+  "id": "vidame",
+  "word": "vidame",
+  "pos": "noun",
+  "definition": "A minor French nobleman who managed a bishop's lands."
+ },
+ {
+  "id": "doge",
+  "word": "doge",
+  "pos": "noun",
+  "definition": "The chief magistrate of old Venice."
+ },
+ {
+  "id": "gonfalon",
+  "word": "gonfalon",
+  "pos": "noun",
+  "definition": "A banner with streamers hung from a crossbar."
+ },
+ {
+  "id": "condottiere",
+  "word": "condottiere",
+  "pos": "noun",
+  "definition": "A leader of hired soldiers in Renaissance Italy."
+ },
+ {
+  "id": "antipope",
+  "word": "antipope",
+  "pos": "noun",
+  "definition": "A rival to the officially elected head of the Catholic Church."
+ },
+ {
+  "id": "interregnum",
+  "word": "interregnum",
+  "pos": "noun",
+  "definition": "The gap between one ruler and the next."
+ },
+ {
+  "id": "gerrymander",
+  "word": "gerrymander",
+  "pos": "verb",
+  "definition": "To redraw voting districts to favour one party."
+ },
+ {
+  "id": "filibuster",
+  "word": "filibuster",
+  "pos": "noun",
+  "definition": "A very long speech meant to delay a vote."
+ },
+ {
+  "id": "carpetbagger",
+  "word": "carpetbagger",
+  "pos": "noun",
+  "definition": "An outsider who seeks votes in a place where they don't live."
+ },
+ {
+  "id": "mugwump",
+  "word": "mugwump",
+  "pos": "noun",
+  "definition": "A person who stays independent in politics."
+ },
+ {
+  "id": "sooner",
+  "word": "sooner",
+  "pos": "noun",
+  "definition": "A settler who claimed land in Oklahoma before it was legal."
+ },
+ {
+  "id": "forty-niner",
+  "word": "forty-niner",
+  "pos": "noun",
+  "definition": "A person who rushed to California to look for gold."
+ },
+ {
+  "id": "doughboy",
+  "word": "doughboy",
+  "pos": "noun",
+  "definition": "An American soldier in World War I."
+ },
+ {
+  "id": "jitney",
+  "word": "jitney",
+  "pos": "noun",
+  "definition": "A small bus that carries passengers for a low fare."
+ },
+ {
+  "id": "speakeasy",
+  "word": "speakeasy",
+  "pos": "noun",
+  "definition": "A secret bar during Prohibition."
+ },
+ {
+  "id": "hooverville",
+  "word": "hooverville",
+  "pos": "noun",
+  "definition": "A shanty town built by homeless people in the Great Depression."
+ },
+ {
+  "id": "conestoga",
+  "word": "conestoga",
+  "pos": "noun",
+  "definition": "A large covered wagon used by American pioneers."
+ },
+ {
+  "id": "flatboat",
+  "word": "flatboat",
+  "pos": "noun",
+  "definition": "A square-ended craft for floating cargo down rivers."
+ },
+ {
+  "id": "prairie-schooner",
+  "word": "prairie schooner",
+  "pos": "noun",
+  "definition": "A covered wagon that looked like a ship from far away."
+ },
+ {
+  "id": "phaeton",
+  "word": "phaeton",
+  "pos": "noun",
+  "definition": "A light, open four-wheeled horse-drawn carriage."
+ },
+ {
+  "id": "brougham",
+  "word": "brougham",
+  "pos": "noun",
+  "definition": "A closed horse-drawn carriage with the driver outside in front."
+ },
+ {
+  "id": "landau",
+  "word": "landau",
+  "pos": "noun",
+  "definition": "A horse-drawn carriage with a folding top in two halves."
+ },
+ {
+  "id": "barouche",
+  "word": "barouche",
+  "pos": "noun",
+  "definition": "A fancy carriage with facing seats and a folding hood at the back."
+ },
+ {
+  "id": "curricle",
+  "word": "curricle",
+  "pos": "noun",
+  "definition": "A light, open two-wheeled carriage pulled by a pair of horses."
+ },
+ {
+  "id": "hansom",
+  "word": "hansom",
+  "pos": "noun",
+  "definition": "A two-wheeled cab with the driver sitting high up at the back."
+ },
+ {
+  "id": "palanquin",
+  "word": "palanquin",
+  "pos": "noun",
+  "definition": "A covered litter carried on poles, once used in Asia."
+ },
+ {
+  "id": "velocipede",
+  "word": "velocipede",
+  "pos": "noun",
+  "definition": "An early form of bicycle."
+ },
+ {
+  "id": "link-boy",
+  "word": "link-boy",
+  "pos": "noun",
+  "definition": "A youth hired to carry a torch to light people through dark streets."
+ },
+ {
+  "id": "night-soil",
+  "word": "night-soil",
+  "pos": "noun",
+  "definition": "Human waste collected from cesspits after dark."
+ },
+ {
+  "id": "rag-and-bone-man",
+  "word": "rag-and-bone man",
+  "pos": "noun",
+  "definition": "A person who travelled the streets collecting junk to sell."
+ },
+ {
+  "id": "fuller",
+  "word": "fuller",
+  "pos": "noun",
+  "definition": "A person who cleaned and thickened cloth."
+ },
+ {
+  "id": "tanner",
+  "word": "tanner",
+  "pos": "noun",
+  "definition": "A person who turns animal hides into leather."
+ },
+ {
+  "id": "currier",
+  "word": "currier",
+  "pos": "noun",
+  "definition": "A person who dresses and colours leather."
+ },
+ {
+  "id": "sawyer",
+  "word": "sawyer",
+  "pos": "noun",
+  "definition": "A person who cuts timber for a living."
+ },
+ {
+  "id": "collier",
+  "word": "collier",
+  "pos": "noun",
+  "definition": "A coal miner, or a ship that carries coal."
+ },
+ {
+  "id": "limner",
+  "word": "limner",
+  "pos": "noun",
+  "definition": "A painter of portraits or miniatures."
+ },
+ {
+  "id": "fishwife",
+  "word": "fishwife",
+  "pos": "noun",
+  "definition": "A woman who sold seafood, famous for her loud voice."
+ },
+ {
+  "id": "ragpicker",
+  "word": "ragpicker",
+  "pos": "noun",
+  "definition": "A person who made a living collecting scraps of cloth."
+ },
+ {
+  "id": "gandy-dancer",
+  "word": "gandy dancer",
+  "pos": "noun",
+  "definition": "A slang name for a railroad track worker."
+ },
+ {
+  "id": "pinsetter",
+  "word": "pinsetter",
+  "pos": "noun",
+  "definition": "A person or machine that stands up the skittles in bowling."
+ },
+ {
+  "id": "powder-monkey",
+  "word": "powder monkey",
+  "pos": "noun",
+  "definition": "A boy who carried explosives to the cannons on a warship."
+ },
+ {
+  "id": "aardwolf",
+  "word": "aardwolf",
+  "pos": "noun",
+  "definition": "A small striped African relative of the hyena that eats termites."
+ },
+ {
+  "id": "axolotl",
+  "word": "axolotl",
+  "pos": "noun",
+  "definition": "A Mexican salamander that keeps its feathery gills all its life."
+ },
+ {
+  "id": "bandicoot",
+  "word": "bandicoot",
+  "pos": "noun",
+  "definition": "A small, long-nosed Australian marsupial that digs for insects."
+ },
+ {
+  "id": "bongo",
+  "word": "bongo",
+  "pos": "noun",
+  "definition": "A striped forest antelope of Africa; also one of a pair of small drums."
+ },
+ {
+  "id": "cassowary",
+  "word": "cassowary",
+  "pos": "noun",
+  "definition": "A large flightless bird with a bony crest and a blue neck."
+ },
+ {
+  "id": "civet",
+  "word": "civet",
+  "pos": "noun",
+  "definition": "A cat-like animal whose musk was once used in perfume."
+ },
+ {
+  "id": "coati",
+  "word": "coati",
+  "pos": "noun",
+  "definition": "A raccoon-like animal of the Americas with a long, bendy snout."
+ },
+ {
+  "id": "colugo",
+  "word": "colugo",
+  "pos": "noun",
+  "definition": "A gliding mammal of Southeast Asian forests, sometimes called a flying lemur."
+ },
+ {
+  "id": "dik-dik",
+  "word": "dik-dik",
+  "pos": "noun",
+  "definition": "A tiny African antelope named after its alarm call."
+ },
+ {
+  "id": "echidna",
+  "word": "echidna",
+  "pos": "noun",
+  "definition": "A spiny, egg-laying mammal from Australia and New Guinea."
+ },
+ {
+  "id": "eland",
+  "word": "eland",
+  "pos": "noun",
+  "definition": "The largest kind of antelope, with spiral horns."
+ },
+ {
+  "id": "fennec",
+  "word": "fennec",
+  "pos": "noun",
+  "definition": "A tiny desert fox with enormous ears."
+ },
+ {
+  "id": "gaur",
+  "word": "gaur",
+  "pos": "noun",
+  "definition": "A massive wild ox of South and Southeast Asia."
+ },
+ {
+  "id": "guanaco",
+  "word": "guanaco",
+  "pos": "noun",
+  "definition": "A wild South American relative of the llama."
+ },
+ {
+  "id": "hyrax",
+  "word": "hyrax",
+  "pos": "noun",
+  "definition": "A small, furry African animal whose close relatives include elephants."
+ },
+ {
+  "id": "indri",
+  "word": "indri",
+  "pos": "noun",
+  "definition": "A large black-and-white lemur known for its wailing song."
+ },
+ {
+  "id": "klipspringer",
+  "word": "klipspringer",
+  "pos": "noun",
+  "definition": "A small African antelope that hops about on rocks."
+ },
+ {
+  "id": "kudu",
+  "word": "kudu",
+  "pos": "noun",
+  "definition": "An African antelope with long corkscrew horns."
+ },
+ {
+  "id": "margay",
+  "word": "margay",
+  "pos": "noun",
+  "definition": "A small spotted wild cat that is a superb tree climber."
+ },
+ {
+  "id": "markhor",
+  "word": "markhor",
+  "pos": "noun",
+  "definition": "A wild goat of Central Asia with corkscrew horns."
+ },
+ {
+  "id": "muntjac",
+  "word": "muntjac",
+  "pos": "noun",
+  "definition": "A small deer known for its barking call."
+ },
+ {
+  "id": "nilgai",
+  "word": "nilgai",
+  "pos": "noun",
+  "definition": "A large Indian antelope whose name means \"blue bull\"."
+ },
+ {
+  "id": "ocelot",
+  "word": "ocelot",
+  "pos": "noun",
+  "definition": "A medium-sized spotted wild cat of the Americas."
+ },
+ {
+  "id": "pangolin",
+  "word": "pangolin",
+  "pos": "noun",
+  "definition": "An ant-eating mammal covered in overlapping scales."
+ },
+ {
+  "id": "peccary",
+  "word": "peccary",
+  "pos": "noun",
+  "definition": "A pig-like animal of the Americas that lives in herds."
+ },
+ {
+  "id": "quokka",
+  "word": "quokka",
+  "pos": "noun",
+  "definition": "A small Australian wallaby famous for looking like it's smiling."
+ },
+ {
+  "id": "saiga",
+  "word": "saiga",
+  "pos": "noun",
+  "definition": "A Central Asian antelope with a large, droopy nose."
+ },
+ {
+  "id": "serval",
+  "word": "serval",
+  "pos": "noun",
+  "definition": "A long-legged African wild cat with big ears."
+ },
+ {
+  "id": "sifaka",
+  "word": "sifaka",
+  "pos": "noun",
+  "definition": "A lemur that moves across the ground by leaping sideways."
+ },
+ {
+  "id": "springhare",
+  "word": "springhare",
+  "pos": "noun",
+  "definition": "A hopping African rodent that looks like a tiny kangaroo."
+ },
+ {
+  "id": "takin",
+  "word": "takin",
+  "pos": "noun",
+  "definition": "A stocky goat-antelope that is the national animal of Bhutan."
+ },
+ {
+  "id": "tapir",
+  "word": "tapir",
+  "pos": "noun",
+  "definition": "A pig-shaped animal with a short, flexible trunk."
+ },
+ {
+  "id": "tarsier",
+  "word": "tarsier",
+  "pos": "noun",
+  "definition": "A tiny primate with gigantic eyes."
+ },
+ {
+  "id": "tenrec",
+  "word": "tenrec",
+  "pos": "noun",
+  "definition": "A small, often spiny insect-eater from Madagascar."
+ },
+ {
+  "id": "vicuna",
+  "word": "vicuna",
+  "pos": "noun",
+  "definition": "A wild relative of the llama with extremely fine wool."
+ },
+ {
+  "id": "zorilla",
+  "word": "zorilla",
+  "pos": "noun",
+  "definition": "An African animal that looks and smells rather like a skunk."
+ },
+ {
+  "id": "zebu",
+  "word": "zebu",
+  "pos": "noun",
+  "definition": "A humped breed of cattle from South Asia."
+ },
+ {
+  "id": "liger",
+  "word": "liger",
+  "pos": "noun",
+  "definition": "The offspring of a male lion and a female tiger."
+ },
+ {
+  "id": "hinny",
+  "word": "hinny",
+  "pos": "noun",
+  "definition": "The offspring of a male horse and a female donkey."
+ },
+ {
+  "id": "jenny",
+  "word": "jenny",
+  "pos": "noun",
+  "definition": "A female donkey."
+ },
+ {
+  "id": "hob",
+  "word": "hob",
+  "pos": "noun",
+  "definition": "A male ferret."
+ },
+ {
+  "id": "kit",
+  "word": "kit",
+  "pos": "noun",
+  "definition": "A young fox, beaver or ferret."
+ },
+ {
+  "id": "cygnet",
+  "word": "cygnet",
+  "pos": "noun",
+  "definition": "A young swan."
+ },
+ {
+  "id": "puggle",
+  "word": "puggle",
+  "pos": "noun",
+  "definition": "A baby echidna or platypus."
+ },
+ {
+  "id": "cria",
+  "word": "cria",
+  "pos": "noun",
+  "definition": "A baby llama or alpaca."
+ },
+ {
+  "id": "shoat",
+  "word": "shoat",
+  "pos": "noun",
+  "definition": "A young pig that has just been weaned."
+ },
+ {
+  "id": "gilt",
+  "word": "gilt",
+  "pos": "noun",
+  "definition": "A young female pig."
+ },
+ {
+  "id": "farrow",
+  "word": "farrow",
+  "pos": "noun",
+  "definition": "A litter of pigs."
+ },
+ {
+  "id": "polliwog",
+  "word": "polliwog",
+  "pos": "noun",
+  "definition": "A tadpole."
+ },
+ {
+  "id": "alevin",
+  "word": "alevin",
+  "pos": "noun",
+  "definition": "A newly hatched fish that still carries its yolk sac."
+ },
+ {
+  "id": "skein",
+  "word": "skein",
+  "pos": "noun",
+  "definition": "A flock of geese in flight, or a loosely coiled length of yarn."
+ },
+ {
+  "id": "charm",
+  "word": "charm",
+  "pos": "noun",
+  "definition": "A group of goldfinches."
+ },
+ {
+  "id": "exaltation",
+  "word": "exaltation",
+  "pos": "noun",
+  "definition": "A group of larks."
+ },
+ {
+  "id": "wisdom",
+  "word": "wisdom",
+  "pos": "noun",
+  "definition": "A group of wombats."
+ },
+ {
+  "id": "crash",
+  "word": "crash",
+  "pos": "noun",
+  "definition": "A group of rhinoceroses."
+ },
+ {
+  "id": "parliament",
+  "word": "parliament",
+  "pos": "noun",
+  "definition": "A group of owls."
+ },
+ {
+  "id": "shrewdness",
+  "word": "shrewdness",
+  "pos": "noun",
+  "definition": "A group of apes."
+ },
+ {
+  "id": "skulk",
+  "word": "skulk",
+  "pos": "noun",
+  "definition": "A group of foxes."
+ },
+ {
+  "id": "sounder",
+  "word": "sounder",
+  "pos": "noun",
+  "definition": "A herd of wild pigs."
+ },
+ {
+  "id": "bask",
+  "word": "bask",
+  "pos": "noun",
+  "definition": "A group of crocodiles on land."
+ },
+ {
+  "id": "ostentation",
+  "word": "ostentation",
+  "pos": "noun",
+  "definition": "Showy display; also a group of peacocks."
+ },
+ {
+  "id": "knot",
+  "word": "knot",
+  "pos": "noun",
+  "definition": "A group of toads."
+ },
+ {
+  "id": "siege",
+  "word": "siege",
+  "pos": "noun",
+  "definition": "A group of herons."
+ },
+ {
+  "id": "avocet",
+  "word": "avocet",
+  "pos": "noun",
+  "definition": "A long-legged wading bird with a thin, upturned beak."
+ },
+ {
+  "id": "bufflehead",
+  "word": "bufflehead",
+  "pos": "noun",
+  "definition": "A small, big-headed North American diving duck."
+ },
+ {
+  "id": "capercaillie",
+  "word": "capercaillie",
+  "pos": "noun",
+  "definition": "A turkey-sized grouse of northern European pine forests."
+ },
+ {
+  "id": "chiffchaff",
+  "word": "chiffchaff",
+  "pos": "noun",
+  "definition": "A small warbler named after its two-note song."
+ },
+ {
+  "id": "chough",
+  "word": "chough",
+  "pos": "noun",
+  "definition": "A black bird of the crow family with red legs."
+ },
+ {
+  "id": "corncrake",
+  "word": "corncrake",
+  "pos": "noun",
+  "definition": "A shy grassland bird with a rasping call."
+ },
+ {
+  "id": "dabchick",
+  "word": "dabchick",
+  "pos": "noun",
+  "definition": "Another name for the little grebe, a small diving bird."
+ },
+ {
+  "id": "dipper",
+  "word": "dipper",
+  "pos": "noun",
+  "definition": "A small bird that walks underwater along streambeds."
+ },
+ {
+  "id": "drongo",
+  "word": "drongo",
+  "pos": "noun",
+  "definition": "A black tropical bird with a forked tail; also Australian slang for a fool."
+ },
+ {
+  "id": "fieldfare",
+  "word": "fieldfare",
+  "pos": "noun",
+  "definition": "A large grey-headed thrush that visits Britain in winter."
+ },
+ {
+  "id": "frigatebird",
+  "word": "frigatebird",
+  "pos": "noun",
+  "definition": "A tropical seabird whose males puff up a red throat pouch."
+ },
+ {
+  "id": "gannet",
+  "word": "gannet",
+  "pos": "noun",
+  "definition": "A white seabird that plunges into the sea to fish; also a greedy person."
+ },
+ {
+  "id": "goatsucker",
+  "word": "goatsucker",
+  "pos": "noun",
+  "definition": "An old name for the nightjar."
+ },
+ {
+  "id": "goosander",
+  "word": "goosander",
+  "pos": "noun",
+  "definition": "A diving duck with a saw-edged bill."
+ },
+ {
+  "id": "grackle",
+  "word": "grackle",
+  "pos": "noun",
+  "definition": "An American blackbird with shiny, colourful-looking feathers."
+ },
+ {
+  "id": "guillemot",
+  "word": "guillemot",
+  "pos": "noun",
+  "definition": "A black-and-white seabird that nests on cliff ledges."
+ },
+ {
+  "id": "hoopoe",
+  "word": "hoopoe",
+  "pos": "noun",
+  "definition": "A pinkish bird with a fan-shaped crest and a call like its name."
+ },
+ {
+  "id": "jabiru",
+  "word": "jabiru",
+  "pos": "noun",
+  "definition": "A very large stork of Central and South America."
+ },
+ {
+  "id": "jacana",
+  "word": "jacana",
+  "pos": "noun",
+  "definition": "A long-toed bird that walks on lily pads."
+ },
+ {
+  "id": "kakapo",
+  "word": "kakapo",
+  "pos": "noun",
+  "definition": "A flightless, night-active parrot from New Zealand."
+ },
+ {
+  "id": "kea",
+  "word": "kea",
+  "pos": "noun",
+  "definition": "A cheeky mountain parrot of New Zealand known for damaging cars."
+ },
+ {
+  "id": "killdeer",
+  "word": "killdeer",
+  "pos": "noun",
+  "definition": "An American bird that fakes a broken wing to protect its nest."
+ },
+ {
+  "id": "lammergeier",
+  "word": "lammergeier",
+  "pos": "noun",
+  "definition": "A bearded vulture that drops bones onto rocks to break them."
+ },
+ {
+  "id": "lapwing",
+  "word": "lapwing",
+  "pos": "noun",
+  "definition": "A crested farmland bird, also called a peewit."
+ },
+ {
+  "id": "limpkin",
+  "word": "limpkin",
+  "pos": "noun",
+  "definition": "A wailing wading bird of Florida and tropical America that eats snails."
+ },
+ {
+  "id": "loon",
+  "word": "loon",
+  "pos": "noun",
+  "definition": "A northern diving bird with an eerie, laughing call."
+ },
+ {
+  "id": "lyrebird",
+  "word": "lyrebird",
+  "pos": "noun",
+  "definition": "An Australian bird that can copy almost any sound, even chainsaws."
+ },
+ {
+  "id": "merganser",
+  "word": "merganser",
+  "pos": "noun",
+  "definition": "A fish-eating duck with a long, toothed bill."
+ },
+ {
+  "id": "mollymawk",
+  "word": "mollymawk",
+  "pos": "noun",
+  "definition": "A smaller kind of albatross."
+ },
+ {
+  "id": "nuthatch",
+  "word": "nuthatch",
+  "pos": "noun",
+  "definition": "A small bird that can climb down tree trunks headfirst."
+ },
+ {
+  "id": "oystercatcher",
+  "word": "oystercatcher",
+  "pos": "noun",
+  "definition": "A black-and-white shorebird with a long orange bill."
+ },
+ {
+  "id": "petrel",
+  "word": "petrel",
+  "pos": "noun",
+  "definition": "A seabird that flies far from land."
+ },
+ {
+  "id": "phalarope",
+  "word": "phalarope",
+  "pos": "noun",
+  "definition": "A small wading bird that spins in circles on the water to stir up food."
+ },
+ {
+  "id": "pipit",
+  "word": "pipit",
+  "pos": "noun",
+  "definition": "A small, streaky brown songbird of open country."
+ },
+ {
+  "id": "ptarmigan",
+  "word": "ptarmigan",
+  "pos": "noun",
+  "definition": "A grouse that turns white in winter."
+ },
+ {
+  "id": "quetzal",
+  "word": "quetzal",
+  "pos": "noun",
+  "definition": "A brilliant green bird with a very long tail, sacred to the Maya."
+ },
+ {
+  "id": "redstart",
+  "word": "redstart",
+  "pos": "noun",
+  "definition": "A small songbird that constantly flicks its reddish tail."
+ },
+ {
+  "id": "secretary-bird",
+  "word": "secretary bird",
+  "pos": "noun",
+  "definition": "A long-legged African bird of prey that stamps on snakes."
+ },
+ {
+  "id": "shoebill",
+  "word": "shoebill",
+  "pos": "noun",
+  "definition": "A tall grey African bird with an enormous clog-like beak."
+ },
+ {
+  "id": "siskin",
+  "word": "siskin",
+  "pos": "noun",
+  "definition": "A small yellowish finch."
+ },
+ {
+  "id": "snipe",
+  "word": "snipe",
+  "pos": "noun",
+  "definition": "A long-billed marsh bird that zigzags when it flies."
+ },
+ {
+  "id": "tawny-frogmouth",
+  "word": "tawny frogmouth",
+  "pos": "noun",
+  "definition": "An Australian night bird that looks like a broken branch."
+ },
+ {
+  "id": "turaco",
+  "word": "turaco",
+  "pos": "noun",
+  "definition": "A colourful, fruit-eating African bird with a crest."
+ },
+ {
+  "id": "wheatear",
+  "word": "wheatear",
+  "pos": "noun",
+  "definition": "A small migrating songbird that flashes a white rump."
+ },
+ {
+  "id": "whimbrel",
+  "word": "whimbrel",
+  "pos": "noun",
+  "definition": "A wading bird with a long, down-curved bill."
+ },
+ {
+  "id": "yellowhammer",
+  "word": "yellowhammer",
+  "pos": "noun",
+  "definition": "A European bunting said to sing \"a little bit of bread and no cheese\"."
+ },
+ {
+  "id": "anole",
+  "word": "anole",
+  "pos": "noun",
+  "definition": "A small American lizard with a colourful throat fan."
+ },
+ {
+  "id": "basilisk",
+  "word": "basilisk",
+  "pos": "noun",
+  "definition": "A mythical serpent with a deadly stare; also a lizard that runs on water."
+ },
+ {
+  "id": "gharial",
+  "word": "gharial",
+  "pos": "noun",
+  "definition": "A crocodile relative with a very long, thin snout."
+ },
+ {
+  "id": "goanna",
+  "word": "goanna",
+  "pos": "noun",
+  "definition": "A large Australian monitor lizard."
+ },
+ {
+  "id": "mata-mata",
+  "word": "mata mata",
+  "pos": "noun",
+  "definition": "A South American turtle that looks like a pile of dead leaves."
+ },
+ {
+  "id": "skink",
+  "word": "skink",
+  "pos": "noun",
+  "definition": "A smooth, shiny lizard with short legs."
+ },
+ {
+  "id": "slow-worm",
+  "word": "slow-worm",
+  "pos": "noun",
+  "definition": "A legless lizard that looks like a small snake."
+ },
+ {
+  "id": "terrapin",
+  "word": "terrapin",
+  "pos": "noun",
+  "definition": "A small turtle that lives in fresh or slightly salty water."
+ },
+ {
+  "id": "tuatara",
+  "word": "tuatara",
+  "pos": "noun",
+  "definition": "A lizard-like reptile from New Zealand with ancient ancestors."
+ },
+ {
+  "id": "natterjack",
+  "word": "natterjack",
+  "pos": "noun",
+  "definition": "A European toad with a yellow stripe down its back."
+ },
+ {
+  "id": "eft",
+  "word": "eft",
+  "pos": "noun",
+  "definition": "A newt in its land-living stage."
+ },
+ {
+  "id": "taipan",
+  "word": "taipan",
+  "pos": "noun",
+  "definition": "A highly venomous Australian snake."
+ },
+ {
+  "id": "angler",
+  "word": "angler",
+  "pos": "noun",
+  "definition": "A person who fishes; also a deep-sea fish with a glowing lure."
+ },
+ {
+  "id": "blenny",
+  "word": "blenny",
+  "pos": "noun",
+  "definition": "A small, scaleless fish often found in rock pools."
+ },
+ {
+  "id": "gurnard",
+  "word": "gurnard",
+  "pos": "noun",
+  "definition": "A spiny fish that seems to walk along the sea floor."
+ },
+ {
+  "id": "lamprey",
+  "word": "lamprey",
+  "pos": "noun",
+  "definition": "An eel-like fish with a round, sucking mouth full of teeth."
+ },
+ {
+  "id": "mudskipper",
+  "word": "mudskipper",
+  "pos": "noun",
+  "definition": "A small fish that can hop about on land."
+ },
+ {
+  "id": "opah",
+  "word": "opah",
+  "pos": "noun",
+  "definition": "A large, round, colourful fish also called the moonfish."
+ },
+ {
+  "id": "oarfish",
+  "word": "oarfish",
+  "pos": "noun",
+  "definition": "A ribbon-like deep-sea fish, the longest bony fish of all."
+ },
+ {
+  "id": "pilchard",
+  "word": "pilchard",
+  "pos": "noun",
+  "definition": "A small, oily fish; a full-grown sardine."
+ },
+ {
+  "id": "sculpin",
+  "word": "sculpin",
+  "pos": "noun",
+  "definition": "A small, spiny fish with a big head and wide mouth."
+ },
+ {
+  "id": "stickleback",
+  "word": "stickleback",
+  "pos": "noun",
+  "definition": "A tiny fish with spines along its back; the males build nests."
+ },
+ {
+  "id": "tench",
+  "word": "tench",
+  "pos": "noun",
+  "definition": "A greenish, slimy European freshwater fish."
+ },
+ {
+  "id": "wobbegong",
+  "word": "wobbegong",
+  "pos": "noun",
+  "definition": "A carpet shark with a frilly, camouflaged body."
+ },
+ {
+  "id": "wrasse",
+  "word": "wrasse",
+  "pos": "noun",
+  "definition": "A bright, thick-lipped sea fish, some of which clean other fish."
+ },
+ {
+  "id": "bivalve",
+  "word": "bivalve",
+  "pos": "noun",
+  "definition": "An animal with a hinged two-part shell, such as a clam."
+ },
+ {
+  "id": "chiton",
+  "word": "chiton",
+  "pos": "noun",
+  "definition": "A sea creature with eight shell plates; also an ancient Greek tunic."
+ },
+ {
+  "id": "copepod",
+  "word": "copepod",
+  "pos": "noun",
+  "definition": "A tiny crustacean that drifts in water."
+ },
+ {
+  "id": "cowrie",
+  "word": "cowrie",
+  "pos": "noun",
+  "definition": "A glossy sea-snail shell once used as money."
+ },
+ {
+  "id": "isopod",
+  "word": "isopod",
+  "pos": "noun",
+  "definition": "A many-legged crustacean such as a woodlouse."
+ },
+ {
+  "id": "langoustine",
+  "word": "langoustine",
+  "pos": "noun",
+  "definition": "A slim orange relative of the lobster."
+ },
+ {
+  "id": "limpet",
+  "word": "limpet",
+  "pos": "noun",
+  "definition": "A cone-shaped sea snail that clings tightly to rocks."
+ },
+ {
+  "id": "periwinkle",
+  "word": "periwinkle",
+  "pos": "noun",
+  "definition": "A small sea snail; also a trailing plant with blue flowers."
+ },
+ {
+  "id": "siphonophore",
+  "word": "siphonophore",
+  "pos": "noun",
+  "definition": "A drifting colony of tiny sea animals that acts like one creature."
+ },
+ {
+  "id": "whelk",
+  "word": "whelk",
+  "pos": "noun",
+  "definition": "A large sea snail eaten as a seaside snack in Britain."
+ },
+ {
+  "id": "cochineal",
+  "word": "cochineal",
+  "pos": "noun",
+  "definition": "A scale insect crushed to make a bright red dye."
+ },
+ {
+  "id": "earwig",
+  "word": "earwig",
+  "pos": "noun",
+  "definition": "An insect with a pair of pincers on its rear end."
+ },
+ {
+  "id": "firebrat",
+  "word": "firebrat",
+  "pos": "noun",
+  "definition": "A small wingless insect that likes hot places such as bakeries."
+ },
+ {
+  "id": "froghopper",
+  "word": "froghopper",
+  "pos": "noun",
+  "definition": "A leaping insect whose young hide in foamy \"cuckoo spit\"."
+ },
+ {
+  "id": "gadfly",
+  "word": "gadfly",
+  "pos": "noun",
+  "definition": "A biting fly that pesters cattle; also an annoyingly critical person."
+ },
+ {
+  "id": "harvestman",
+  "word": "harvestman",
+  "pos": "noun",
+  "definition": "A spider-like creature with very long legs, also called daddy longlegs."
+ },
+ {
+  "id": "instar",
+  "word": "instar",
+  "pos": "noun",
+  "definition": "A stage in an insect's life between two moults."
+ },
+ {
+  "id": "exuviae",
+  "word": "exuviae",
+  "pos": "noun",
+  "definition": "The cast-off skins or shells of insects and other animals."
+ },
+ {
+  "id": "frass",
+  "word": "frass",
+  "pos": "noun",
+  "definition": "The droppings of insects."
+ },
+ {
+  "id": "imago",
+  "word": "imago",
+  "pos": "noun",
+  "definition": "The final, adult stage of an insect."
+ },
+ {
+  "id": "springtail",
+  "word": "springtail",
+  "pos": "noun",
+  "definition": "A tiny soil creature that flips itself through the air."
+ },
+ {
+  "id": "woodlouse",
+  "word": "woodlouse",
+  "pos": "noun",
+  "definition": "A small grey crustacean that lives under logs, also called a roly-poly."
+ },
+ {
+  "id": "vinegaroon",
+  "word": "vinegaroon",
+  "pos": "noun",
+  "definition": "A large scorpion-like creature that sprays an acid from its tail end."
+ },
+ {
+  "id": "propolis",
+  "word": "propolis",
+  "pos": "noun",
+  "definition": "A sticky resin bees use to seal gaps in the hive."
+ },
+ {
+  "id": "skep",
+  "word": "skep",
+  "pos": "noun",
+  "definition": "An old-fashioned beehive made of coiled straw."
+ },
+ {
+  "id": "apiary",
+  "word": "apiary",
+  "pos": "noun",
+  "definition": "A place where bees are kept."
+ },
+ {
+  "id": "aerie",
+  "word": "aerie",
+  "pos": "noun",
+  "definition": "The high nest of an eagle or other bird of prey."
+ },
+ {
+  "id": "rookery",
+  "word": "rookery",
+  "pos": "noun",
+  "definition": "A colony of nesting crows, seals or penguins."
+ },
+ {
+  "id": "warren",
+  "word": "warren",
+  "pos": "noun",
+  "definition": "A network of rabbit burrows."
+ },
+ {
+  "id": "holdfast",
+  "word": "holdfast",
+  "pos": "noun",
+  "definition": "The root-like part that anchors seaweed to a rock."
+ },
+ {
+  "id": "couchant",
+  "word": "couchant",
+  "pos": "adjective",
+  "definition": "(in heraldry) Lying down with the head raised."
+ },
+ {
+  "id": "ruminant",
+  "word": "ruminant",
+  "pos": "noun",
+  "definition": "An animal that chews the cud, like a cow."
+ },
+ {
+  "id": "gizzard",
+  "word": "gizzard",
+  "pos": "noun",
+  "definition": "A bird's muscular second stomach that grinds food."
+ },
+ {
+  "id": "bristlecone",
+  "word": "bristlecone",
+  "pos": "noun",
+  "definition": "A pine tree that can live for thousands of years."
+ },
+ {
+  "id": "ginkgo",
+  "word": "ginkgo",
+  "pos": "noun",
+  "definition": "An ancient kind of tree with fan-shaped leaves."
+ },
+ {
+  "id": "larch",
+  "word": "larch",
+  "pos": "noun",
+  "definition": "A cone-bearing tree that loses its needles in winter."
+ },
+ {
+  "id": "rowan",
+  "word": "rowan",
+  "pos": "noun",
+  "definition": "A small tree with bright red berries, also called mountain ash."
+ },
+ {
+  "id": "tamarack",
+  "word": "tamarack",
+  "pos": "noun",
+  "definition": "A North American larch tree that grows in swamps."
+ },
+ {
+  "id": "whitebeam",
+  "word": "whitebeam",
+  "pos": "noun",
+  "definition": "A tree with leaves that have pale, hairy undersides."
+ },
+ {
+  "id": "baobab",
+  "word": "baobab",
+  "pos": "noun",
+  "definition": "An African tree with a hugely thick trunk that stores water."
+ },
+ {
+  "id": "banyan",
+  "word": "banyan",
+  "pos": "noun",
+  "definition": "An Indian fig tree whose hanging roots become extra trunks."
+ },
+ {
+  "id": "kapok",
+  "word": "kapok",
+  "pos": "noun",
+  "definition": "A tropical tree whose fluffy seed fibre is used to stuff cushions."
+ },
+ {
+  "id": "monkey-puzzle",
+  "word": "monkey puzzle",
+  "pos": "noun",
+  "definition": "A spiky evergreen tree from Chile."
+ },
+ {
+  "id": "bladderwrack",
+  "word": "bladderwrack",
+  "pos": "noun",
+  "definition": "A brown seaweed with air-filled bumps."
+ },
+ {
+  "id": "agrimony",
+  "word": "agrimony",
+  "pos": "noun",
+  "definition": "A plant with spikes of small yellow flowers, once used in healing."
+ },
+ {
+  "id": "bugloss",
+  "word": "bugloss",
+  "pos": "noun",
+  "definition": "A bristly wild plant with bright blue flowers."
+ },
+ {
+  "id": "campion",
+  "word": "campion",
+  "pos": "noun",
+  "definition": "A wild plant with pink or white notched petals."
+ },
+ {
+  "id": "celandine",
+  "word": "celandine",
+  "pos": "noun",
+  "definition": "A small yellow flower that blooms in early spring."
+ },
+ {
+  "id": "cowslip",
+  "word": "cowslip",
+  "pos": "noun",
+  "definition": "A wild spring plant with drooping yellow flowers."
+ },
+ {
+  "id": "eglantine",
+  "word": "eglantine",
+  "pos": "noun",
+  "definition": "A wild rose with sweet-smelling leaves."
+ },
+ {
+  "id": "eyebright",
+  "word": "eyebright",
+  "pos": "noun",
+  "definition": "A tiny meadow plant once used to treat sore eyes."
+ },
+ {
+  "id": "feverfew",
+  "word": "feverfew",
+  "pos": "noun",
+  "definition": "A daisy-like herb long used for headaches."
+ },
+ {
+  "id": "gorse",
+  "word": "gorse",
+  "pos": "noun",
+  "definition": "A spiny shrub with yellow, coconut-scented flowers."
+ },
+ {
+  "id": "heartsease",
+  "word": "heartsease",
+  "pos": "noun",
+  "definition": "A wild pansy."
+ },
+ {
+  "id": "houseleek",
+  "word": "houseleek",
+  "pos": "noun",
+  "definition": "A succulent plant once grown on roofs to ward off lightning."
+ },
+ {
+  "id": "liverwort",
+  "word": "liverwort",
+  "pos": "noun",
+  "definition": "A small, flat, moss-like plant found in damp places."
+ },
+ {
+  "id": "lungwort",
+  "word": "lungwort",
+  "pos": "noun",
+  "definition": "A spring plant with white-spotted leaves."
+ },
+ {
+  "id": "mugwort",
+  "word": "mugwort",
+  "pos": "noun",
+  "definition": "A silvery, bitter-smelling wild herb."
+ },
+ {
+  "id": "pennyroyal",
+  "word": "pennyroyal",
+  "pos": "noun",
+  "definition": "A strong-smelling kind of mint."
+ },
+ {
+  "id": "pimpernel",
+  "word": "pimpernel",
+  "pos": "noun",
+  "definition": "A small wildflower that closes up when bad weather is coming."
+ },
+ {
+  "id": "ragwort",
+  "word": "ragwort",
+  "pos": "noun",
+  "definition": "A yellow-flowered weed that is poisonous to horses."
+ },
+ {
+  "id": "soapwort",
+  "word": "soapwort",
+  "pos": "noun",
+  "definition": "A pink-flowered plant whose crushed leaves lather in water."
+ },
+ {
+  "id": "stinkhorn",
+  "word": "stinkhorn",
+  "pos": "noun",
+  "definition": "A foul-smelling fungus that attracts flies."
+ },
+ {
+  "id": "earthstar",
+  "word": "earthstar",
+  "pos": "noun",
+  "definition": "A fungus whose outer layer splits open into pointed rays."
+ },
+ {
+  "id": "toadflax",
+  "word": "toadflax",
+  "pos": "noun",
+  "definition": "A wild plant with yellow, snapdragon-like flowers."
+ },
+ {
+  "id": "vetch",
+  "word": "vetch",
+  "pos": "noun",
+  "definition": "A climbing plant of the pea family grown to feed animals."
+ },
+ {
+  "id": "yarrow",
+  "word": "yarrow",
+  "pos": "noun",
+  "definition": "A feathery-leaved wild herb with flat clusters of white flowers."
+ },
+ {
+  "id": "woodruff",
+  "word": "woodruff",
+  "pos": "noun",
+  "definition": "A small woodland plant that smells of fresh hay when dried."
+ },
+ {
+  "id": "kohlrabi",
+  "word": "kohlrabi",
+  "pos": "noun",
+  "definition": "A cabbage relative with a swollen, turnip-like stem."
+ },
+ {
+  "id": "romanesco",
+  "word": "romanesco",
+  "pos": "noun",
+  "definition": "A pale green vegetable with spiralling, pointed florets."
+ },
+ {
+  "id": "celeriac",
+  "word": "celeriac",
+  "pos": "noun",
+  "definition": "A knobbly root vegetable that tastes of celery."
+ },
+ {
+  "id": "salsola",
+  "word": "salsola",
+  "pos": "noun",
+  "definition": "The group of plants that includes the tumbleweed."
+ },
+ {
+  "id": "mast",
+  "word": "mast",
+  "pos": "noun",
+  "definition": "The nuts of beech, oak and other trees that fall to the forest floor."
+ },
+ {
+  "id": "burr",
+  "word": "burr",
+  "pos": "noun",
+  "definition": "A prickly seed case that sticks to clothes and fur."
+ },
+ {
+  "id": "catkin",
+  "word": "catkin",
+  "pos": "noun",
+  "definition": "A dangling, fluffy cluster of tiny flowers, as on a willow."
+ },
+ {
+  "id": "corymb",
+  "word": "corymb",
+  "pos": "noun",
+  "definition": "A flat-topped cluster of flowers."
+ },
+ {
+  "id": "umbel",
+  "word": "umbel",
+  "pos": "noun",
+  "definition": "A flower cluster whose stalks spread from one point like umbrella ribs."
+ },
+ {
+  "id": "pinnate",
+  "word": "pinnate",
+  "pos": "adjective",
+  "definition": "Having leaflets in rows on either side of a stem, like a feather."
+ },
+ {
+  "id": "frond",
+  "word": "frond",
+  "pos": "noun",
+  "definition": "The large, divided leaf of a fern or palm."
+ },
+ {
+  "id": "duff",
+  "word": "duff",
+  "pos": "noun",
+  "definition": "Decaying leaves and twigs on a forest floor."
+ },
+ {
+  "id": "loam",
+  "word": "loam",
+  "pos": "noun",
+  "definition": "Rich soil made of sand, silt, clay and decayed plants."
+ },
+ {
+  "id": "marl",
+  "word": "marl",
+  "pos": "noun",
+  "definition": "A crumbly, lime-rich clay used to improve soil."
+ },
+ {
+  "id": "antitwilight",
+  "word": "antitwilight",
+  "pos": "noun",
+  "definition": "The pinkish glow in the sky opposite the setting sun."
+ },
+ {
+  "id": "petrichor",
+  "word": "petrichor",
+  "pos": "noun",
+  "definition": "The pleasant smell of rain on dry ground."
+ },
+ {
+  "id": "alpenglow",
+  "word": "alpenglow",
+  "pos": "noun",
+  "definition": "A rosy light on mountaintops at sunrise or sunset."
+ },
+ {
+  "id": "derecho",
+  "word": "derecho",
+  "pos": "noun",
+  "definition": "A long line of fast-moving thunderstorms with fierce straight-line winds."
+ },
+ {
+  "id": "haboob",
+  "word": "haboob",
+  "pos": "noun",
+  "definition": "A huge, violent dust storm."
+ },
+ {
+  "id": "chinook",
+  "word": "chinook",
+  "pos": "noun",
+  "definition": "A warm, dry wind that blows down the eastern side of the Rockies."
+ },
+ {
+  "id": "mistral",
+  "word": "mistral",
+  "pos": "noun",
+  "definition": "A cold, dry north wind that blows across southern France."
+ },
+ {
+  "id": "foehn",
+  "word": "foehn",
+  "pos": "noun",
+  "definition": "A warm, dry wind that blows down the side of a mountain."
+ },
+ {
+  "id": "zephyr",
+  "word": "zephyr",
+  "pos": "noun",
+  "definition": "A soft, gentle breeze."
+ },
+ {
+  "id": "simoom",
+  "word": "simoom",
+  "pos": "noun",
+  "definition": "A hot, dry, dust-filled desert wind."
+ },
+ {
+  "id": "squall",
+  "word": "squall",
+  "pos": "noun",
+  "definition": "A sudden, violent gust of wind, often with rain or snow."
+ },
+ {
+  "id": "cumulonimbus",
+  "word": "cumulonimbus",
+  "pos": "noun",
+  "definition": "A towering storm cloud that brings thunder and lightning."
+ },
+ {
+  "id": "mammatus",
+  "word": "mammatus",
+  "pos": "noun",
+  "definition": "Clouds with rounded pouches hanging from underneath."
+ },
+ {
+  "id": "lenticular",
+  "word": "lenticular",
+  "pos": "adjective",
+  "definition": "Shaped like a lens, as some UFO-like clouds are."
+ },
+ {
+  "id": "hoarfrost",
+  "word": "hoarfrost",
+  "pos": "noun",
+  "definition": "White, feathery ice crystals that form on cold, clear nights."
+ },
+ {
+  "id": "rime",
+  "word": "rime",
+  "pos": "noun",
+  "definition": "Frost formed when freezing fog hits a cold surface."
+ },
+ {
+  "id": "verglas",
+  "word": "verglas",
+  "pos": "noun",
+  "definition": "A thin, clear coat of ice on rock."
+ },
+ {
+  "id": "brinicle",
+  "word": "brinicle",
+  "pos": "noun",
+  "definition": "An icicle of freezing salt water that grows down under sea ice."
+ },
+ {
+  "id": "penitentes",
+  "word": "penitentes",
+  "pos": "noun",
+  "definition": "Tall, thin blades of hardened snow found on high mountains."
+ },
+ {
+  "id": "serac",
+  "word": "serac",
+  "pos": "noun",
+  "definition": "A tower of ice on a glacier."
+ },
+ {
+  "id": "bergschrund",
+  "word": "bergschrund",
+  "pos": "noun",
+  "definition": "A deep crack where a glacier pulls away from the mountain."
+ },
+ {
+  "id": "nunatak",
+  "word": "nunatak",
+  "pos": "noun",
+  "definition": "A mountain peak poking up through a glacier."
+ },
+ {
+  "id": "polynya",
+  "word": "polynya",
+  "pos": "noun",
+  "definition": "A patch of open water surrounded by sea ice."
+ },
+ {
+  "id": "growler",
+  "word": "growler",
+  "pos": "noun",
+  "definition": "A small chunk of floating ice that can damage ships."
+ },
+ {
+  "id": "calving",
+  "word": "calving",
+  "pos": "noun",
+  "definition": "The breaking off of icebergs from a glacier."
+ },
+ {
+  "id": "arete",
+  "word": "arete",
+  "pos": "noun",
+  "definition": "A sharp mountain ridge carved by glaciers."
+ },
+ {
+  "id": "tombolo",
+  "word": "tombolo",
+  "pos": "noun",
+  "definition": "A sandbar that joins an island to the mainland."
+ },
+ {
+  "id": "oxbow",
+  "word": "oxbow",
+  "pos": "noun",
+  "definition": "A curved lake formed when a river cuts off one of its bends."
+ },
+ {
+  "id": "eyot",
+  "word": "eyot",
+  "pos": "noun",
+  "definition": "A small island in a river."
+ },
+ {
+  "id": "skerry",
+  "word": "skerry",
+  "pos": "noun",
+  "definition": "A small rocky island in the sea."
+ },
+ {
+  "id": "guyot",
+  "word": "guyot",
+  "pos": "noun",
+  "definition": "A flat-topped mountain under the sea."
+ },
+ {
+  "id": "bayou",
+  "word": "bayou",
+  "pos": "noun",
+  "definition": "A slow, marshy stream in the southern United States."
+ },
+ {
+  "id": "wadi",
+  "word": "wadi",
+  "pos": "noun",
+  "definition": "A desert valley that is dry except after rain."
+ },
+ {
+  "id": "arroyo",
+  "word": "arroyo",
+  "pos": "noun",
+  "definition": "A steep-sided dry gully that floods in heavy rain."
+ },
+ {
+  "id": "playa",
+  "word": "playa",
+  "pos": "noun",
+  "definition": "A flat, dry desert basin that sometimes becomes a shallow lake."
+ },
+ {
+  "id": "butte",
+  "word": "butte",
+  "pos": "noun",
+  "definition": "A steep, isolated, flat-topped hill, smaller than a mesa."
+ },
+ {
+  "id": "hoodoo",
+  "word": "hoodoo",
+  "pos": "noun",
+  "definition": "A tall, thin spire of weathered rock."
+ },
+ {
+  "id": "inselberg",
+  "word": "inselberg",
+  "pos": "noun",
+  "definition": "An isolated hill rising sharply from a plain."
+ },
+ {
+  "id": "karst",
+  "word": "karst",
+  "pos": "noun",
+  "definition": "A limestone landscape full of caves and sinkholes."
+ },
+ {
+  "id": "cenote",
+  "word": "cenote",
+  "pos": "noun",
+  "definition": "A water-filled sinkhole, common in the Yucatan."
+ },
+ {
+  "id": "speleothem",
+  "word": "speleothem",
+  "pos": "noun",
+  "definition": "Any mineral deposit formed in a cave."
+ },
+ {
+  "id": "fumarole",
+  "word": "fumarole",
+  "pos": "noun",
+  "definition": "A vent in volcanic ground that lets out steam and gases."
+ },
+ {
+  "id": "caldera",
+  "word": "caldera",
+  "pos": "noun",
+  "definition": "A huge crater left when a volcano collapses."
+ },
+ {
+  "id": "tephra",
+  "word": "tephra",
+  "pos": "noun",
+  "definition": "Ash and rock thrown out by an erupting volcano."
+ },
+ {
+  "id": "lahar",
+  "word": "lahar",
+  "pos": "noun",
+  "definition": "A fast, destructive mudflow on the slopes of a volcano."
+ },
+ {
+  "id": "pahoehoe",
+  "word": "pahoehoe",
+  "pos": "noun",
+  "definition": "Smooth, ropy lava."
+ },
+ {
+  "id": "aa",
+  "word": "aa",
+  "pos": "noun",
+  "definition": "Rough, jagged lava, from a Hawaiian word."
+ },
+ {
+  "id": "fulgurite",
+  "word": "fulgurite",
+  "pos": "noun",
+  "definition": "A glassy tube formed when lightning strikes sand."
+ },
+ {
+  "id": "tektite",
+  "word": "tektite",
+  "pos": "noun",
+  "definition": "A glassy pebble formed by a meteorite impact."
+ },
+ {
+  "id": "geode",
+  "word": "geode",
+  "pos": "noun",
+  "definition": "A plain-looking rock with a hollow, crystal-lined centre."
+ },
+ {
+  "id": "varve",
+  "word": "varve",
+  "pos": "noun",
+  "definition": "A yearly layer of sediment laid down in a lake."
+ },
+ {
+  "id": "loess",
+  "word": "loess",
+  "pos": "noun",
+  "definition": "Fine, fertile, wind-blown soil."
+ },
+ {
+  "id": "regolith",
+  "word": "regolith",
+  "pos": "noun",
+  "definition": "The loose dust and rock covering solid bedrock, as on the Moon."
+ },
+ {
+  "id": "erratic",
+  "word": "erratic",
+  "pos": "noun",
+  "definition": "A boulder carried far from home by a glacier."
+ },
+ {
+  "id": "moulin",
+  "word": "moulin",
+  "pos": "noun",
+  "definition": "A shaft in a glacier through which meltwater pours."
+ },
+ {
+  "id": "analemma",
+  "word": "analemma",
+  "pos": "noun",
+  "definition": "The figure-eight the sun traces if photographed at the same time all year."
+ },
+ {
+  "id": "penumbra",
+  "word": "penumbra",
+  "pos": "noun",
+  "definition": "The lighter outer part of a shadow, as in an eclipse."
+ },
+ {
+  "id": "umbra",
+  "word": "umbra",
+  "pos": "noun",
+  "definition": "The darkest part of a shadow."
+ },
+ {
+  "id": "albedo",
+  "word": "albedo",
+  "pos": "noun",
+  "definition": "How much light a surface reflects, as measured for planets."
+ },
+ {
+  "id": "apogee",
+  "word": "apogee",
+  "pos": "noun",
+  "definition": "The point where the Moon is farthest from Earth; also a high point."
+ },
+ {
+  "id": "perigee",
+  "word": "perigee",
+  "pos": "noun",
+  "definition": "The point where the Moon is closest to Earth."
+ },
+ {
+  "id": "bolide",
+  "word": "bolide",
+  "pos": "noun",
+  "definition": "A very bright meteor that explodes in the air."
+ },
+ {
+  "id": "quasar",
+  "word": "quasar",
+  "pos": "noun",
+  "definition": "An extremely bright and distant object powered by a black hole."
+ },
+ {
+  "id": "magnetar",
+  "word": "magnetar",
+  "pos": "noun",
+  "definition": "A neutron star with a tremendously powerful magnetic pull."
+ },
+ {
+  "id": "zodiacal",
+  "word": "zodiacal",
+  "pos": "adjective",
+  "definition": "Relating to the twelve star signs."
+ },
+ {
+  "id": "spaghettification",
+  "word": "spaghettification",
+  "pos": "noun",
+  "definition": "The stretching of an object as it falls into a black hole."
+ },
+ {
+  "id": "seiche",
+  "word": "seiche",
+  "pos": "noun",
+  "definition": "A slow sloshing of water back and forth in a lake."
+ },
+ {
+  "id": "bore",
+  "word": "bore",
+  "pos": "noun",
+  "definition": "A tidal wave that rushes up a narrow river."
+ },
+ {
+  "id": "maelstrom",
+  "word": "maelstrom",
+  "pos": "noun",
+  "definition": "A powerful whirlpool; also a state of confusion."
+ },
+ {
+  "id": "spindrift",
+  "word": "spindrift",
+  "pos": "noun",
+  "definition": "Spray blown off the tops of waves, or fine blowing snow."
+ },
+ {
+  "id": "flotsam",
+  "word": "flotsam",
+  "pos": "noun",
+  "definition": "Floating wreckage from a ship."
+ },
+ {
+  "id": "jetsam",
+  "word": "jetsam",
+  "pos": "noun",
+  "definition": "Cargo thrown overboard to lighten a ship."
+ },
+ {
+  "id": "wrack",
+  "word": "wrack",
+  "pos": "noun",
+  "definition": "Seaweed and debris washed up on the shore."
+ },
+ {
+  "id": "swash",
+  "word": "swash",
+  "pos": "noun",
+  "definition": "The rush of water up a beach after a wave breaks."
+ },
+ {
+  "id": "aquafaba",
+  "word": "aquafaba",
+  "pos": "noun",
+  "definition": "The liquid from a can of chickpeas, whipped up as an egg white substitute."
+ },
+ {
+  "id": "bouquet-garni",
+  "word": "bouquet garni",
+  "pos": "noun",
+  "definition": "A tied bundle of herbs used to flavour soups and stews."
+ },
+ {
+  "id": "bubble-and-squeak",
+  "word": "bubble and squeak",
+  "pos": "noun",
+  "definition": "A British dish of fried leftover potatoes and cabbage."
+ },
+ {
+  "id": "chiffonade",
+  "word": "chiffonade",
+  "pos": "noun",
+  "definition": "Leafy herbs or vegetables cut into thin ribbons."
+ },
+ {
+  "id": "clafoutis",
+  "word": "clafoutis",
+  "pos": "noun",
+  "definition": "A baked French dessert of cherries in batter."
+ },
+ {
+  "id": "cockaigne",
+  "word": "cockaigne",
+  "pos": "noun",
+  "definition": "An imaginary land of luxury, ease and endless food."
+ },
+ {
+  "id": "cobbler",
+  "word": "cobbler",
+  "pos": "noun",
+  "definition": "A person who mends shoes; also a baked fruit dessert."
+ },
+ {
+  "id": "colcannon",
+  "word": "colcannon",
+  "pos": "noun",
+  "definition": "An Irish dish of mashed potatoes with cabbage or kale."
+ },
+ {
+  "id": "cassoulet",
+  "word": "cassoulet",
+  "pos": "noun",
+  "definition": "A slow-cooked French stew of beans and meat."
+ },
+ {
+  "id": "coddle",
+  "word": "coddle",
+  "pos": "verb",
+  "definition": "To cook an egg gently in water below boiling, or to pamper."
+ },
+ {
+  "id": "croquembouche",
+  "word": "croquembouche",
+  "pos": "noun",
+  "definition": "A tall French cone of cream puffs held together with caramel."
+ },
+ {
+  "id": "crudites",
+  "word": "crudites",
+  "pos": "noun",
+  "definition": "Raw vegetable sticks served with a dip."
+ },
+ {
+  "id": "dariole",
+  "word": "dariole",
+  "pos": "noun",
+  "definition": "A small flowerpot-shaped mould for cooking puddings."
+ },
+ {
+  "id": "dredge",
+  "word": "dredge",
+  "pos": "verb",
+  "definition": "To coat food lightly with flour or sugar."
+ },
+ {
+  "id": "entremets",
+  "word": "entremets",
+  "pos": "noun",
+  "definition": "A layered dessert, or a small dish served between courses."
+ },
+ {
+  "id": "frangipane",
+  "word": "frangipane",
+  "pos": "noun",
+  "definition": "A sweet almond filling used in tarts."
+ },
+ {
+  "id": "ganache",
+  "word": "ganache",
+  "pos": "noun",
+  "definition": "A smooth mixture of melted chocolate and cream."
+ },
+ {
+  "id": "gremolata",
+  "word": "gremolata",
+  "pos": "noun",
+  "definition": "A chopped mix of lemon zest, garlic and parsley."
+ },
+ {
+  "id": "jambalaya",
+  "word": "jambalaya",
+  "pos": "noun",
+  "definition": "A spicy Louisiana rice dish with meat and seafood."
+ },
+ {
+  "id": "julienne",
+  "word": "julienne",
+  "pos": "verb",
+  "definition": "To cut vegetables into thin matchsticks."
+ },
+ {
+  "id": "kugelhopf",
+  "word": "kugelhopf",
+  "pos": "noun",
+  "definition": "A ring-shaped cake from Austria and Alsace."
+ },
+ {
+  "id": "laverbread",
+  "word": "laverbread",
+  "pos": "noun",
+  "definition": "A Welsh dish made from boiled seaweed."
+ },
+ {
+  "id": "limburger",
+  "word": "limburger",
+  "pos": "noun",
+  "definition": "A soft cheese famous for its terrible smell."
+ },
+ {
+  "id": "lardon",
+  "word": "lardon",
+  "pos": "noun",
+  "definition": "A small strip or cube of bacon used in cooking."
+ },
+ {
+  "id": "macerate",
+  "word": "macerate",
+  "pos": "verb",
+  "definition": "To soften food by soaking it in liquid."
+ },
+ {
+  "id": "mirepoix",
+  "word": "mirepoix",
+  "pos": "noun",
+  "definition": "A mix of chopped onion, carrot and celery used as a base for sauces."
+ },
+ {
+  "id": "nonpareils",
+  "word": "nonpareils",
+  "pos": "noun",
+  "definition": "Tiny sugar balls used to decorate cakes."
+ },
+ {
+  "id": "orzo",
+  "word": "orzo",
+  "pos": "noun",
+  "definition": "Tiny pasta shaped like grains of rice."
+ },
+ {
+  "id": "panettone",
+  "word": "panettone",
+  "pos": "noun",
+  "definition": "A tall, sweet Italian bread with dried fruit, eaten at Christmas."
+ },
+ {
+  "id": "parbaked",
+  "word": "parbaked",
+  "pos": "adjective",
+  "definition": "Partly cooked in the oven, to be finished later."
+ },
+ {
+  "id": "pemmican",
+  "word": "pemmican",
+  "pos": "noun",
+  "definition": "A long-lasting food of dried meat, fat and berries."
+ },
+ {
+  "id": "petit-four",
+  "word": "petit four",
+  "pos": "noun",
+  "definition": "A tiny fancy cake or biscuit."
+ },
+ {
+  "id": "pfeffernusse",
+  "word": "pfeffernusse",
+  "pos": "noun",
+  "definition": "A small, spicy German Christmas biscuit."
+ },
+ {
+  "id": "piccalilli",
+  "word": "piccalilli",
+  "pos": "noun",
+  "definition": "A bright yellow relish of chopped pickled vegetables."
+ },
+ {
+  "id": "praline",
+  "word": "praline",
+  "pos": "noun",
+  "definition": "A sweet made of nuts cooked in sugar."
+ },
+ {
+  "id": "rarebit",
+  "word": "rarebit",
+  "pos": "noun",
+  "definition": "A Welsh dish of melted cheese on toast."
+ },
+ {
+  "id": "remoulade",
+  "word": "remoulade",
+  "pos": "noun",
+  "definition": "A herby, mayonnaise-based sauce often served with seafood."
+ },
+ {
+  "id": "roux",
+  "word": "roux",
+  "pos": "noun",
+  "definition": "Flour and fat cooked together to thicken a sauce."
+ },
+ {
+  "id": "rumbledethumps",
+  "word": "rumbledethumps",
+  "pos": "noun",
+  "definition": "A Scottish dish of potato, cabbage and onion baked with cheese."
+ },
+ {
+  "id": "rusk",
+  "word": "rusk",
+  "pos": "noun",
+  "definition": "A twice-baked, dry biscuit often given to babies."
+ },
+ {
+  "id": "scrapple",
+  "word": "scrapple",
+  "pos": "noun",
+  "definition": "A Pennsylvania loaf of pork scraps and cornmeal, sliced and fried."
+ },
+ {
+  "id": "shoofly-pie",
+  "word": "shoofly pie",
+  "pos": "noun",
+  "definition": "A molasses dessert from Pennsylvania Dutch country."
+ },
+ {
+  "id": "simnel",
+  "word": "simnel",
+  "pos": "noun",
+  "definition": "A fruit cake with marzipan, eaten in Britain around Easter."
+ },
+ {
+  "id": "singing-hinny",
+  "word": "singing hinny",
+  "pos": "noun",
+  "definition": "A griddle cake from northern England that sizzles as it cooks."
+ },
+ {
+  "id": "slumgullion",
+  "word": "slumgullion",
+  "pos": "noun",
+  "definition": "A cheap, watery stew."
+ },
+ {
+  "id": "speculoos",
+  "word": "speculoos",
+  "pos": "noun",
+  "definition": "A thin, spiced, caramel-flavoured biscuit from Belgium."
+ },
+ {
+  "id": "stargazy-pie",
+  "word": "stargazy pie",
+  "pos": "noun",
+  "definition": "A Cornish dish with fish heads poking up through the crust."
+ },
+ {
+  "id": "streusel",
+  "word": "streusel",
+  "pos": "noun",
+  "definition": "A crumbly topping of butter, flour and sugar."
+ },
+ {
+  "id": "succotash",
+  "word": "succotash",
+  "pos": "noun",
+  "definition": "A dish of corn and lima beans cooked together."
+ },
+ {
+  "id": "syllabub",
+  "word": "syllabub",
+  "pos": "noun",
+  "definition": "An old English dessert of whipped cream and sweet cider."
+ },
+ {
+  "id": "tapenade",
+  "word": "tapenade",
+  "pos": "noun",
+  "definition": "A paste of olives, capers and anchovies."
+ },
+ {
+  "id": "turducken",
+  "word": "turducken",
+  "pos": "noun",
+  "definition": "A chicken inside a duck inside a turkey."
+ },
+ {
+  "id": "velout",
+  "word": "velouté",
+  "pos": "noun",
+  "definition": "A smooth white sauce made with light stock."
+ },
+ {
+  "id": "verjuice",
+  "word": "verjuice",
+  "pos": "noun",
+  "definition": "The sour juice of unripe grapes, used in cooking."
+ },
+ {
+  "id": "vol-au-vent",
+  "word": "vol-au-vent",
+  "pos": "noun",
+  "definition": "A small, light puff pastry case with a savoury filling."
+ },
+ {
+  "id": "zabaglione",
+  "word": "zabaglione",
+  "pos": "noun",
+  "definition": "A frothy Italian dessert of whipped egg yolks and sugar."
+ },
+ {
+  "id": "zester",
+  "word": "zester",
+  "pos": "noun",
+  "definition": "A tool for scraping fine strips of peel from citrus fruit."
+ },
+ {
+  "id": "tastevin",
+  "word": "tastevin",
+  "pos": "noun",
+  "definition": "A small, shallow silver cup used by a sommelier."
+ },
+ {
+  "id": "tagine",
+  "word": "tagine",
+  "pos": "noun",
+  "definition": "A Moroccan stew, or the cone-lidded pot it's cooked in."
+ },
+ {
+  "id": "tortiere",
+  "word": "tortiere",
+  "pos": "noun",
+  "definition": "A French-Canadian meat pie."
+ },
+ {
+  "id": "gastrique",
+  "word": "gastrique",
+  "pos": "noun",
+  "definition": "A sweet-and-sour sauce of caramelised sugar and vinegar."
+ },
+ {
+  "id": "beurre-noisette",
+  "word": "beurre noisette",
+  "pos": "noun",
+  "definition": "Butter cooked until it's nutty and brown."
+ },
+ {
+  "id": "sippet",
+  "word": "sippet",
+  "pos": "noun",
+  "definition": "A small piece of toast for dipping in soup."
+ },
+ {
+  "id": "rasher",
+  "word": "rasher",
+  "pos": "noun",
+  "definition": "A thin slice of bacon."
+ },
+ {
+  "id": "elevenses",
+  "word": "elevenses",
+  "pos": "noun",
+  "definition": "A mid-morning snack."
+ },
+ {
+  "id": "amuse-bouche",
+  "word": "amuse-bouche",
+  "pos": "noun",
+  "definition": "A tiny free appetizer served before a meal."
+ },
+ {
+  "id": "arpeggio",
+  "word": "arpeggio",
+  "pos": "noun",
+  "definition": "A chord whose notes are played one after another."
+ },
+ {
+  "id": "acciaccatura",
+  "word": "acciaccatura",
+  "pos": "noun",
+  "definition": "A very quick grace note crushed in just before the main one."
+ },
+ {
+  "id": "allargando",
+  "word": "allargando",
+  "pos": "adverb",
+  "definition": "In music, getting slower and broader."
+ },
+ {
+  "id": "appoggiatura",
+  "word": "appoggiatura",
+  "pos": "noun",
+  "definition": "A leaning note that delays the main note of a melody."
+ },
+ {
+  "id": "barcarole",
+  "word": "barcarole",
+  "pos": "noun",
+  "definition": "A song in the style of Venetian gondoliers."
+ },
+ {
+  "id": "berceuse",
+  "word": "berceuse",
+  "pos": "noun",
+  "definition": "A lullaby."
+ },
+ {
+  "id": "bombarde",
+  "word": "bombarde",
+  "pos": "noun",
+  "definition": "A loud old reed instrument, or a powerful organ stop."
+ },
+ {
+  "id": "bouzouki",
+  "word": "bouzouki",
+  "pos": "noun",
+  "definition": "A long-necked Greek stringed instrument."
+ },
+ {
+  "id": "bodhran",
+  "word": "bodhran",
+  "pos": "noun",
+  "definition": "A shallow Irish drum played with a short stick."
+ },
+ {
+  "id": "cabasa",
+  "word": "cabasa",
+  "pos": "noun",
+  "definition": "A shaker wrapped in loops of steel beads."
+ },
+ {
+  "id": "carillon",
+  "word": "carillon",
+  "pos": "noun",
+  "definition": "A set of tower bells played from a keyboard."
+ },
+ {
+  "id": "clavichord",
+  "word": "clavichord",
+  "pos": "noun",
+  "definition": "A soft-sounding early keyboard instrument."
+ },
+ {
+  "id": "coda",
+  "word": "coda",
+  "pos": "noun",
+  "definition": "The closing section of a piece of music."
+ },
+ {
+  "id": "contrafactum",
+  "word": "contrafactum",
+  "pos": "noun",
+  "definition": "An old song given new words."
+ },
+ {
+  "id": "cor-anglais",
+  "word": "cor anglais",
+  "pos": "noun",
+  "definition": "A woodwind instrument like a larger, deeper oboe."
+ },
+ {
+  "id": "crotchet",
+  "word": "crotchet",
+  "pos": "noun",
+  "definition": "The British name for a quarter note."
+ },
+ {
+  "id": "dirge",
+  "word": "dirge",
+  "pos": "noun",
+  "definition": "A slow, sad song for a funeral."
+ },
+ {
+  "id": "dulcimer",
+  "word": "dulcimer",
+  "pos": "noun",
+  "definition": "A stringed instrument struck with small hammers or plucked."
+ },
+ {
+  "id": "embouchure",
+  "word": "embouchure",
+  "pos": "noun",
+  "definition": "The way a player shapes their lips on a wind instrument."
+ },
+ {
+  "id": "euphonium",
+  "word": "euphonium",
+  "pos": "noun",
+  "definition": "A brass instrument like a small tuba."
+ },
+ {
+  "id": "fermata",
+  "word": "fermata",
+  "pos": "noun",
+  "definition": "A symbol telling a musician to hold a note longer."
+ },
+ {
+  "id": "fugue",
+  "word": "fugue",
+  "pos": "noun",
+  "definition": "A piece where a melody is taken up by one part after another."
+ },
+ {
+  "id": "gamelan",
+  "word": "gamelan",
+  "pos": "noun",
+  "definition": "An Indonesian orchestra of gongs and metal chimes."
+ },
+ {
+  "id": "glissando",
+  "word": "glissando",
+  "pos": "noun",
+  "definition": "A slide from one note to another."
+ },
+ {
+  "id": "glockenspiel",
+  "word": "glockenspiel",
+  "pos": "noun",
+  "definition": "An instrument of tuned metal bars struck with small hammers."
+ },
+ {
+  "id": "guiro",
+  "word": "guiro",
+  "pos": "noun",
+  "definition": "A notched gourd scraped with a stick to make rhythm."
+ },
+ {
+  "id": "hemidemisemiquaver",
+  "word": "hemidemisemiquaver",
+  "pos": "noun",
+  "definition": "The British name for a sixty-fourth note."
+ },
+ {
+  "id": "leitmotif",
+  "word": "leitmotif",
+  "pos": "noun",
+  "definition": "A tune linked to one character or idea in an opera or film."
+ },
+ {
+  "id": "libretto",
+  "word": "libretto",
+  "pos": "noun",
+  "definition": "The words of an opera or musical."
+ },
+ {
+  "id": "madrigal",
+  "word": "madrigal",
+  "pos": "noun",
+  "definition": "An unaccompanied song for several voices, popular in the Renaissance."
+ },
+ {
+  "id": "mbira",
+  "word": "mbira",
+  "pos": "noun",
+  "definition": "An African instrument with metal strips plucked by the thumbs."
+ },
+ {
+  "id": "melisma",
+  "word": "melisma",
+  "pos": "noun",
+  "definition": "Many notes sung on a single syllable."
+ },
+ {
+  "id": "minim",
+  "word": "minim",
+  "pos": "noun",
+  "definition": "The British name for a half note."
+ },
+ {
+  "id": "mridangam",
+  "word": "mridangam",
+  "pos": "noun",
+  "definition": "A two-headed drum used in South Indian music."
+ },
+ {
+  "id": "nocturne",
+  "word": "nocturne",
+  "pos": "noun",
+  "definition": "A dreamy piece of music suggesting the night."
+ },
+ {
+  "id": "obbligato",
+  "word": "obbligato",
+  "pos": "noun",
+  "definition": "An instrumental part that must not be left out."
+ },
+ {
+  "id": "ocarina",
+  "word": "ocarina",
+  "pos": "noun",
+  "definition": "A small, egg-shaped wind instrument with finger holes."
+ },
+ {
+  "id": "oratorio",
+  "word": "oratorio",
+  "pos": "noun",
+  "definition": "A large musical work, usually on a Bible story, sung without acting."
+ },
+ {
+  "id": "ostinato",
+  "word": "ostinato",
+  "pos": "noun",
+  "definition": "A short musical pattern repeated over and over."
+ },
+ {
+  "id": "pizzicato",
+  "word": "pizzicato",
+  "pos": "adverb",
+  "definition": "Plucking the strings of a violin instead of bowing."
+ },
+ {
+  "id": "plectrum",
+  "word": "plectrum",
+  "pos": "noun",
+  "definition": "A small, flat tool for plucking guitar strings."
+ },
+ {
+  "id": "quodlibet",
+  "word": "quodlibet",
+  "pos": "noun",
+  "definition": "A light musical mix of well-known tunes."
+ },
+ {
+  "id": "rebec",
+  "word": "rebec",
+  "pos": "noun",
+  "definition": "A pear-shaped medieval fiddle."
+ },
+ {
+  "id": "rubato",
+  "word": "rubato",
+  "pos": "noun",
+  "definition": "Speeding up and slowing down in music for expression."
+ },
+ {
+  "id": "scherzo",
+  "word": "scherzo",
+  "pos": "noun",
+  "definition": "A lively, playful piece of music."
+ },
+ {
+  "id": "semibreve",
+  "word": "semibreve",
+  "pos": "noun",
+  "definition": "The British name for a whole note."
+ },
+ {
+  "id": "serpent",
+  "word": "serpent",
+  "pos": "noun",
+  "definition": "An old bass wind instrument shaped in curves like a snake."
+ },
+ {
+  "id": "sforzando",
+  "word": "sforzando",
+  "pos": "adverb",
+  "definition": "In music, with sudden strong emphasis."
+ },
+ {
+  "id": "sousaphone",
+  "word": "sousaphone",
+  "pos": "noun",
+  "definition": "A large tuba that wraps around the player's body, used in marching bands."
+ },
+ {
+  "id": "tessitura",
+  "word": "tessitura",
+  "pos": "noun",
+  "definition": "The range where most of the notes in a song fall."
+ },
+ {
+  "id": "timbre",
+  "word": "timbre",
+  "pos": "noun",
+  "definition": "The special quality that makes two voices sound different."
+ },
+ {
+  "id": "tremolo",
+  "word": "tremolo",
+  "pos": "noun",
+  "definition": "A trembling or quivering effect in music."
+ },
+ {
+  "id": "vibraslap",
+  "word": "vibraslap",
+  "pos": "noun",
+  "definition": "A percussion instrument that makes a rattling sound when struck."
+ },
+ {
+  "id": "zither",
+  "word": "zither",
+  "pos": "noun",
+  "definition": "A flat, many-stringed instrument laid on a table and plucked."
+ },
+ {
+  "id": "arabesque",
+  "word": "arabesque",
+  "pos": "noun",
+  "definition": "A ballet pose on one leg with the other stretched out behind."
+ },
+ {
+  "id": "entrechat",
+  "word": "entrechat",
+  "pos": "noun",
+  "definition": "A ballet leap in which the feet cross several times in the air."
+ },
+ {
+  "id": "farandole",
+  "word": "farandole",
+  "pos": "noun",
+  "definition": "A lively chain dance from southern France."
+ },
+ {
+  "id": "gavotte",
+  "word": "gavotte",
+  "pos": "noun",
+  "definition": "An old French dance with a skipping step."
+ },
+ {
+  "id": "jete",
+  "word": "jete",
+  "pos": "noun",
+  "definition": "A ballet leap from one foot to the other."
+ },
+ {
+  "id": "mazurka",
+  "word": "mazurka",
+  "pos": "noun",
+  "definition": "A lively Polish dance."
+ },
+ {
+  "id": "pas-de-deux",
+  "word": "pas de deux",
+  "pos": "noun",
+  "definition": "A dance for two people, especially in ballet."
+ },
+ {
+  "id": "plie",
+  "word": "plie",
+  "pos": "noun",
+  "definition": "A ballet knee bend."
+ },
+ {
+  "id": "quadrille",
+  "word": "quadrille",
+  "pos": "noun",
+  "definition": "A square dance for four couples."
+ },
+ {
+  "id": "sarabande",
+  "word": "sarabande",
+  "pos": "noun",
+  "definition": "A slow, stately Spanish dance."
+ },
+ {
+  "id": "terpsichorean",
+  "word": "terpsichorean",
+  "pos": "adjective",
+  "definition": "Relating to dancing."
+ },
+ {
+  "id": "commedia-dellarte",
+  "word": "commedia dell'arte",
+  "pos": "noun",
+  "definition": "Old Italian comic theatre with masks and stock characters."
+ },
+ {
+  "id": "deus-ex-machina",
+  "word": "deus ex machina",
+  "pos": "noun",
+  "definition": "An unlikely event that suddenly solves everything in a story."
+ },
+ {
+  "id": "dramaturge",
+  "word": "dramaturge",
+  "pos": "noun",
+  "definition": "A theatre's literary adviser, who helps shape plays."
+ },
+ {
+  "id": "foley",
+  "word": "foley",
+  "pos": "noun",
+  "definition": "The making of everyday sound effects for films."
+ },
+ {
+  "id": "gaffer",
+  "word": "gaffer",
+  "pos": "noun",
+  "definition": "The chief electrician on a film set."
+ },
+ {
+  "id": "key-grip",
+  "word": "key grip",
+  "pos": "noun",
+  "definition": "The person in charge of camera-supporting equipment on a film set."
+ },
+ {
+  "id": "best-boy",
+  "word": "best boy",
+  "pos": "noun",
+  "definition": "The chief assistant to the head electrician or grip on a film."
+ },
+ {
+  "id": "macguffin",
+  "word": "macguffin",
+  "pos": "noun",
+  "definition": "An object everyone in a film wants, though it hardly matters what it is."
+ },
+ {
+  "id": "proscenium",
+  "word": "proscenium",
+  "pos": "noun",
+  "definition": "The arch that frames a theatre stage."
+ },
+ {
+  "id": "soliloquy",
+  "word": "soliloquy",
+  "pos": "noun",
+  "definition": "A speech an actor gives while alone on stage."
+ },
+ {
+  "id": "thespian",
+  "word": "thespian",
+  "pos": "noun",
+  "definition": "An actor."
+ },
+ {
+  "id": "claque",
+  "word": "claque",
+  "pos": "noun",
+  "definition": "A group of people hired to applaud a performance."
+ },
+ {
+  "id": "groundling",
+  "word": "groundling",
+  "pos": "noun",
+  "definition": "A person who paid a penny to stand in front of Shakespeare's stage."
+ },
+ {
+  "id": "bricolage",
+  "word": "bricolage",
+  "pos": "noun",
+  "definition": "Something made from whatever materials happen to be handy."
+ },
+ {
+  "id": "chiaroscuro",
+  "word": "chiaroscuro",
+  "pos": "noun",
+  "definition": "Strong contrast between light and dark in a painting."
+ },
+ {
+  "id": "cloisonne",
+  "word": "cloisonne",
+  "pos": "noun",
+  "definition": "Enamel work in which thin wires separate the colours."
+ },
+ {
+  "id": "craquelure",
+  "word": "craquelure",
+  "pos": "noun",
+  "definition": "The network of fine cracks on an old painting."
+ },
+ {
+  "id": "diptych",
+  "word": "diptych",
+  "pos": "noun",
+  "definition": "A picture made of two hinged panels."
+ },
+ {
+  "id": "triptych",
+  "word": "triptych",
+  "pos": "noun",
+  "definition": "A picture made of three panels."
+ },
+ {
+  "id": "encaustic",
+  "word": "encaustic",
+  "pos": "noun",
+  "definition": "Painting done with hot coloured wax."
+ },
+ {
+  "id": "gesso",
+  "word": "gesso",
+  "pos": "noun",
+  "definition": "A white primer used to prepare a surface for painting."
+ },
+ {
+  "id": "grisaille",
+  "word": "grisaille",
+  "pos": "noun",
+  "definition": "A painting done entirely in shades of grey."
+ },
+ {
+  "id": "gouache",
+  "word": "gouache",
+  "pos": "noun",
+  "definition": "A thick, non-see-through kind of watercolour."
+ },
+ {
+  "id": "impasto",
+  "word": "impasto",
+  "pos": "noun",
+  "definition": "Paint laid on so thickly it stands up from the canvas."
+ },
+ {
+  "id": "intaglio",
+  "word": "intaglio",
+  "pos": "noun",
+  "definition": "A design cut into a surface, the opposite of a raised one."
+ },
+ {
+  "id": "kintsugi",
+  "word": "kintsugi",
+  "pos": "noun",
+  "definition": "The Japanese art of mending broken pottery with gold."
+ },
+ {
+  "id": "maquette",
+  "word": "maquette",
+  "pos": "noun",
+  "definition": "A sculptor's small rough model."
+ },
+ {
+  "id": "pentimento",
+  "word": "pentimento",
+  "pos": "noun",
+  "definition": "A trace of an earlier painting showing through the top layer."
+ },
+ {
+  "id": "pointillism",
+  "word": "pointillism",
+  "pos": "noun",
+  "definition": "Painting with tiny dots of colour."
+ },
+ {
+  "id": "putto",
+  "word": "putto",
+  "pos": "noun",
+  "definition": "A chubby winged child in Renaissance art."
+ },
+ {
+  "id": "sfumato",
+  "word": "sfumato",
+  "pos": "noun",
+  "definition": "Soft, smoky blending of edges in a painting, as in the Mona Lisa."
+ },
+ {
+  "id": "sgraffito",
+  "word": "sgraffito",
+  "pos": "noun",
+  "definition": "A design made by scratching through a surface to show another colour."
+ },
+ {
+  "id": "tempera",
+  "word": "tempera",
+  "pos": "noun",
+  "definition": "Paint made by mixing pigment with egg yolk."
+ },
+ {
+  "id": "trompe-loeil",
+  "word": "trompe l'oeil",
+  "pos": "noun",
+  "definition": "A painting so realistic it tricks you into thinking it's real."
+ },
+ {
+  "id": "vignette",
+  "word": "vignette",
+  "pos": "noun",
+  "definition": "A short scene, or a picture that fades out at the edges."
+ },
+ {
+  "id": "kirigami",
+  "word": "kirigami",
+  "pos": "noun",
+  "definition": "The Japanese art of folding and cutting paper."
+ },
+ {
+  "id": "ikebana",
+  "word": "ikebana",
+  "pos": "noun",
+  "definition": "The Japanese art of flower arranging."
+ },
+ {
+  "id": "macrame",
+  "word": "macrame",
+  "pos": "noun",
+  "definition": "The craft of making things from knotted cord."
+ },
+ {
+  "id": "batik",
+  "word": "batik",
+  "pos": "noun",
+  "definition": "A way of decorating cloth using wax and dye."
+ },
+ {
+  "id": "crewel",
+  "word": "crewel",
+  "pos": "noun",
+  "definition": "Embroidery done with loosely twisted wool."
+ },
+ {
+  "id": "petit-point",
+  "word": "petit point",
+  "pos": "noun",
+  "definition": "Fine needlework done with small, slanting stitches."
+ },
+ {
+  "id": "toile",
+  "word": "toile",
+  "pos": "noun",
+  "definition": "A fabric printed with scenes in a single colour."
+ },
+ {
+  "id": "gingham",
+  "word": "gingham",
+  "pos": "noun",
+  "definition": "Cotton cloth with a checked pattern."
+ },
+ {
+  "id": "seersucker",
+  "word": "seersucker",
+  "pos": "noun",
+  "definition": "A light, puckered cotton fabric used for summer suits."
+ },
+ {
+  "id": "grosgrain",
+  "word": "grosgrain",
+  "pos": "noun",
+  "definition": "A heavy, ribbed ribbon or fabric."
+ },
+ {
+  "id": "dimity",
+  "word": "dimity",
+  "pos": "noun",
+  "definition": "A thin cotton fabric with raised stripes or checks."
+ },
+ {
+  "id": "bombazine",
+  "word": "bombazine",
+  "pos": "noun",
+  "definition": "A twilled fabric once dyed black for mourning clothes."
+ },
+ {
+  "id": "calico",
+  "word": "calico",
+  "pos": "noun",
+  "definition": "Plain or printed cotton cloth; also a cat with patches of three colours."
+ },
+ {
+  "id": "shoddy",
+  "word": "shoddy",
+  "pos": "noun",
+  "definition": "Cheap cloth made from recycled wool rags."
+ },
+ {
+  "id": "tarlatan",
+  "word": "tarlatan",
+  "pos": "noun",
+  "definition": "A thin, stiff open-weave muslin used for ball gowns."
+ },
+ {
+  "id": "organza",
+  "word": "organza",
+  "pos": "noun",
+  "definition": "A thin, stiff, see-through dress fabric."
+ },
+ {
+  "id": "fichu",
+  "word": "fichu",
+  "pos": "noun",
+  "definition": "A small triangular shawl worn round the shoulders."
+ },
+ {
+  "id": "jabot",
+  "word": "jabot",
+  "pos": "noun",
+  "definition": "A frill of lace or cloth at the neck of a shirt."
+ },
+ {
+  "id": "bolero",
+  "word": "bolero",
+  "pos": "noun",
+  "definition": "A short open jacket; also a Spanish dance."
+ },
+ {
+  "id": "cummerbund",
+  "word": "cummerbund",
+  "pos": "noun",
+  "definition": "A wide sash worn around the waist with a tuxedo."
+ },
+ {
+  "id": "dirndl",
+  "word": "dirndl",
+  "pos": "noun",
+  "definition": "A traditional Alpine dress with a full skirt and tight bodice."
+ },
+ {
+  "id": "espadrille",
+  "word": "espadrille",
+  "pos": "noun",
+  "definition": "A light canvas shoe with a rope sole."
+ },
+ {
+  "id": "winklepicker",
+  "word": "winklepicker",
+  "pos": "noun",
+  "definition": "A shoe with a long, sharply pointed toe."
+ },
+ {
+  "id": "plus-fours",
+  "word": "plus fours",
+  "pos": "noun",
+  "definition": "Baggy trousers gathered below the knee, once popular with golfers."
+ },
+ {
+  "id": "jodhpurs",
+  "word": "jodhpurs",
+  "pos": "noun",
+  "definition": "Trousers for horse riding that fit tightly below the knee."
+ },
+ {
+  "id": "deerstalker",
+  "word": "deerstalker",
+  "pos": "noun",
+  "definition": "A cap with peaks front and back, linked with Sherlock Holmes."
+ },
+ {
+  "id": "fascinator",
+  "word": "fascinator",
+  "pos": "noun",
+  "definition": "A small decorative headpiece worn at weddings and races."
+ },
+ {
+  "id": "babushka",
+  "word": "babushka",
+  "pos": "noun",
+  "definition": "A headscarf tied under the chin; also a Russian grandmother."
+ },
+ {
+  "id": "acnestis",
+  "word": "acnestis",
+  "pos": "noun",
+  "definition": "The part of the back you can't reach to scratch."
+ },
+ {
+  "id": "agnomen",
+  "word": "agnomen",
+  "pos": "noun",
+  "definition": "An extra name given to an ancient Roman to honour an achievement."
+ },
+ {
+  "id": "akimbo",
+  "word": "akimbo",
+  "pos": "adverb",
+  "definition": "With hands on hips and elbows turned out."
+ },
+ {
+  "id": "anemometer",
+  "word": "anemometer",
+  "pos": "noun",
+  "definition": "An instrument that measures wind speed."
+ },
+ {
+  "id": "anagnorisis",
+  "word": "anagnorisis",
+  "pos": "noun",
+  "definition": "The moment in a play when a character discovers the truth."
+ },
+ {
+  "id": "antepenultimate",
+  "word": "antepenultimate",
+  "pos": "adjective",
+  "definition": "Third from last."
+ },
+ {
+  "id": "aposiopesis",
+  "word": "aposiopesis",
+  "pos": "noun",
+  "definition": "Breaking off suddenly in the middle of a sentence."
+ },
+ {
+  "id": "argot",
+  "word": "argot",
+  "pos": "noun",
+  "definition": "The secret slang of a particular group."
+ },
+ {
+  "id": "armillary",
+  "word": "armillary",
+  "pos": "adjective",
+  "definition": "Made of rings, like the globe-shaped models of the heavens."
+ },
+ {
+  "id": "astrolabe",
+  "word": "astrolabe",
+  "pos": "noun",
+  "definition": "An old instrument for finding the positions of the stars."
+ },
+ {
+  "id": "bafflegab",
+  "word": "bafflegab",
+  "pos": "noun",
+  "definition": "Confusing jargon meant to impress."
+ },
+ {
+  "id": "ballyhoo",
+  "word": "ballyhoo",
+  "pos": "noun",
+  "definition": "Noisy fuss or exaggerated publicity."
+ },
+ {
+  "id": "batten",
+  "word": "batten",
+  "pos": "noun",
+  "definition": "A strip of wood used to hold something in place."
+ },
+ {
+  "id": "befuddle",
+  "word": "befuddle",
+  "pos": "verb",
+  "definition": "To make someone unable to think clearly."
+ },
+ {
+  "id": "berm",
+  "word": "berm",
+  "pos": "noun",
+  "definition": "A raised bank or ledge of earth."
+ },
+ {
+  "id": "blarney",
+  "word": "blarney",
+  "pos": "noun",
+  "definition": "Charming, flattering talk, named after an Irish castle."
+ },
+ {
+  "id": "blunderbuss",
+  "word": "blunderbuss",
+  "pos": "noun",
+  "definition": "An old short firearm with a wide, trumpet-like mouth."
+ },
+ {
+  "id": "bodacious",
+  "word": "bodacious",
+  "pos": "adjective",
+  "definition": "Remarkable or excellent."
+ },
+ {
+  "id": "boilerplate",
+  "word": "boilerplate",
+  "pos": "noun",
+  "definition": "Standard wording reused in document after document."
+ },
+ {
+  "id": "boustrophedon",
+  "word": "boustrophedon",
+  "pos": "adverb",
+  "definition": "Written left to right and right to left on alternate lines."
+ },
+ {
+  "id": "buncombe",
+  "word": "buncombe",
+  "pos": "noun",
+  "definition": "Insincere talk by a politician, named after a North Carolina county."
+ },
+ {
+  "id": "cachepot",
+  "word": "cachepot",
+  "pos": "noun",
+  "definition": "A decorative holder that hides a plain flowerpot."
+ },
+ {
+  "id": "caduceus",
+  "word": "caduceus",
+  "pos": "noun",
+  "definition": "A winged staff with two snakes wound around it."
+ },
+ {
+  "id": "canoodle",
+  "word": "canoodle",
+  "pos": "verb",
+  "definition": "To cuddle lovingly."
+ },
+ {
+  "id": "chockablock",
+  "word": "chockablock",
+  "pos": "adjective",
+  "definition": "Completely full."
+ },
+ {
+  "id": "churlish",
+  "word": "churlish",
+  "pos": "adjective",
+  "definition": "Rude in a bad-tempered way."
+ },
+ {
+  "id": "claptrap",
+  "word": "claptrap",
+  "pos": "noun",
+  "definition": "Foolish or empty talk."
+ },
+ {
+  "id": "cockamamie",
+  "word": "cockamamie",
+  "pos": "adjective",
+  "definition": "Ridiculous or crazy."
+ },
+ {
+  "id": "codswallop",
+  "word": "codswallop",
+  "pos": "noun",
+  "definition": "British slang for nonsense."
+ },
+ {
+  "id": "contretemps",
+  "word": "contretemps",
+  "pos": "noun",
+  "definition": "A small, awkward disagreement."
+ },
+ {
+  "id": "copacetic",
+  "word": "copacetic",
+  "pos": "adjective",
+  "definition": "Completely satisfactory."
+ },
+ {
+  "id": "defenestrate",
+  "word": "defenestrate",
+  "pos": "verb",
+  "definition": "To throw someone or something out of a window."
+ },
+ {
+  "id": "diaphanous",
+  "word": "diaphanous",
+  "pos": "adjective",
+  "definition": "So light and thin you can almost see through it."
+ },
+ {
+  "id": "dilly-dally",
+  "word": "dilly-dally",
+  "pos": "verb",
+  "definition": "To waste time through slowness or indecision."
+ },
+ {
+  "id": "discombobulate",
+  "word": "discombobulate",
+  "pos": "verb",
+  "definition": "To confuse or upset someone."
+ },
+ {
+  "id": "doldrums",
+  "word": "doldrums",
+  "pos": "noun",
+  "definition": "A calm part of the ocean near the equator; also a gloomy mood."
+ },
+ {
+  "id": "doohickey",
+  "word": "doohickey",
+  "pos": "noun",
+  "definition": "A small object or gadget whose name you can't recall."
+ },
+ {
+  "id": "druthers",
+  "word": "druthers",
+  "pos": "noun",
+  "definition": "Your own way or preference."
+ },
+ {
+  "id": "dundrearies",
+  "word": "dundrearies",
+  "pos": "noun",
+  "definition": "Long, bushy sideburns worn with a clean-shaven chin."
+ },
+ {
+  "id": "ersatz",
+  "word": "ersatz",
+  "pos": "adjective",
+  "definition": "Fake; used as a poor substitute."
+ },
+ {
+  "id": "fard",
+  "word": "fard",
+  "pos": "verb",
+  "definition": "To paint the face with make-up."
+ },
+ {
+  "id": "festooned",
+  "word": "festooned",
+  "pos": "adjective",
+  "definition": "Decorated with hanging chains of flowers or ribbons."
+ },
+ {
+  "id": "fiddle-faddle",
+  "word": "fiddle-faddle",
+  "pos": "noun",
+  "definition": "Trivial nonsense."
+ },
+ {
+  "id": "finagle",
+  "word": "finagle",
+  "pos": "verb",
+  "definition": "To get something by clever or dishonest means."
+ },
+ {
+  "id": "flimflam",
+  "word": "flimflam",
+  "pos": "noun",
+  "definition": "A trick or swindle; nonsense."
+ },
+ {
+  "id": "flummox",
+  "word": "flummox",
+  "pos": "verb",
+  "definition": "To confuse someone completely."
+ },
+ {
+  "id": "folderol",
+  "word": "folderol",
+  "pos": "noun",
+  "definition": "A showy but useless item, or foolish fuss."
+ },
+ {
+  "id": "foofaraw",
+  "word": "foofaraw",
+  "pos": "noun",
+  "definition": "A lot of fuss about something unimportant."
+ },
+ {
+  "id": "fuddy-duddy",
+  "word": "fuddy-duddy",
+  "pos": "noun",
+  "definition": "A fussy, old-fashioned person."
+ },
+ {
+  "id": "gobbledygook",
+  "word": "gobbledygook",
+  "pos": "noun",
+  "definition": "Complicated, hard-to-understand official language."
+ },
+ {
+  "id": "googly",
+  "word": "googly",
+  "pos": "noun",
+  "definition": "In cricket, a tricky ball that spins the unexpected way."
+ },
+ {
+  "id": "grawlix",
+  "word": "grawlix",
+  "pos": "noun",
+  "definition": "A string of symbols like @#$%! standing for swearing in comics."
+ },
+ {
+  "id": "griffonage",
+  "word": "griffonage",
+  "pos": "noun",
+  "definition": "Messy, illegible handwriting."
+ },
+ {
+  "id": "grognard",
+  "word": "grognard",
+  "pos": "noun",
+  "definition": "An old, grumbling soldier; also a veteran war-game player."
+ },
+ {
+  "id": "gubbins",
+  "word": "gubbins",
+  "pos": "noun",
+  "definition": "Odds and ends; bits and pieces."
+ },
+ {
+  "id": "haberdashery",
+  "word": "haberdashery",
+  "pos": "noun",
+  "definition": "A shop selling buttons, ribbons and thread."
+ },
+ {
+  "id": "hapax-legomenon",
+  "word": "hapax legomenon",
+  "pos": "noun",
+  "definition": "A word that appears only once in a body of writing."
+ },
+ {
+  "id": "haruspex",
+  "word": "haruspex",
+  "pos": "noun",
+  "definition": "A Roman who told the future by studying animal insides."
+ },
+ {
+  "id": "heebie-jeebies",
+  "word": "heebie-jeebies",
+  "pos": "noun",
+  "definition": "A nervous, creepy feeling."
+ },
+ {
+  "id": "higgledy-piggledy",
+  "word": "higgledy-piggledy",
+  "pos": "adverb",
+  "definition": "In a jumbled mess."
+ },
+ {
+  "id": "hoi-polloi",
+  "word": "hoi polloi",
+  "pos": "noun",
+  "definition": "The common people."
+ },
+ {
+  "id": "hoosegow",
+  "word": "hoosegow",
+  "pos": "noun",
+  "definition": "Old American slang for a jail."
+ },
+ {
+  "id": "horsefeathers",
+  "word": "horsefeathers",
+  "pos": "noun",
+  "definition": "Old American slang for nonsense."
+ },
+ {
+  "id": "humdinger",
+  "word": "humdinger",
+  "pos": "noun",
+  "definition": "A remarkable or excellent person or thing."
+ },
+ {
+  "id": "imbroglio",
+  "word": "imbroglio",
+  "pos": "noun",
+  "definition": "A complicated or embarrassing situation."
+ },
+ {
+  "id": "inkhorn",
+  "word": "inkhorn",
+  "pos": "noun",
+  "definition": "A small container once used to carry a writer's dark fluid."
+ },
+ {
+  "id": "jabberwocky",
+  "word": "jabberwocky",
+  "pos": "noun",
+  "definition": "Playful nonsense language, from a poem by Lewis Carroll."
+ },
+ {
+  "id": "jamboree",
+  "word": "jamboree",
+  "pos": "noun",
+  "definition": "A large party or a gathering of scouts."
+ },
+ {
+  "id": "jiggery-pokery",
+  "word": "jiggery-pokery",
+  "pos": "noun",
+  "definition": "Dishonest or suspicious goings-on."
+ },
+ {
+  "id": "katzenjammer",
+  "word": "katzenjammer",
+  "pos": "noun",
+  "definition": "A loud, confused noise or uproar."
+ },
+ {
+  "id": "kerfuffle",
+  "word": "kerfuffle",
+  "pos": "noun",
+  "definition": "A commotion or fuss."
+ },
+ {
+  "id": "kismet",
+  "word": "kismet",
+  "pos": "noun",
+  "definition": "Fate or destiny."
+ },
+ {
+  "id": "knick-knack",
+  "word": "knick-knack",
+  "pos": "noun",
+  "definition": "A small, worthless ornament."
+ },
+ {
+  "id": "kowtow",
+  "word": "kowtow",
+  "pos": "verb",
+  "definition": "To act too eager to please someone powerful."
+ },
+ {
+  "id": "lickety-split",
+  "word": "lickety-split",
+  "pos": "adverb",
+  "definition": "As fast as possible."
+ },
+ {
+  "id": "limerence",
+  "word": "limerence",
+  "pos": "noun",
+  "definition": "The dizzy state of being infatuated with someone."
+ },
+ {
+  "id": "litotes",
+  "word": "litotes",
+  "pos": "noun",
+  "definition": "Understatement using a negative, like \"not bad\" for \"good\"."
+ },
+ {
+  "id": "lollapalooza",
+  "word": "lollapalooza",
+  "pos": "noun",
+  "definition": "An extraordinary person, thing or event."
+ },
+ {
+  "id": "lummox",
+  "word": "lummox",
+  "pos": "noun",
+  "definition": "A big, clumsy person."
+ },
+ {
+  "id": "malapropism",
+  "word": "malapropism",
+  "pos": "noun",
+  "definition": "Comically using the wrong word that sounds like the right one."
+ },
+ {
+  "id": "malarkey",
+  "word": "malarkey",
+  "pos": "noun",
+  "definition": "Meaningless talk; nonsense."
+ },
+ {
+  "id": "mollycoddle",
+  "word": "mollycoddle",
+  "pos": "verb",
+  "definition": "To be far too protective of someone."
+ },
+ {
+  "id": "moxie",
+  "word": "moxie",
+  "pos": "noun",
+  "definition": "Courage and determination."
+ },
+ {
+  "id": "namby-pamby",
+  "word": "namby-pamby",
+  "pos": "adjective",
+  "definition": "Weak, feeble or overly sentimental."
+ },
+ {
+  "id": "noggin",
+  "word": "noggin",
+  "pos": "noun",
+  "definition": "An informal word for the head."
+ },
+ {
+  "id": "nonplussed",
+  "word": "nonplussed",
+  "pos": "adjective",
+  "definition": "So surprised that you don't know how to react."
+ },
+ {
+  "id": "panjandrum",
+  "word": "panjandrum",
+  "pos": "noun",
+  "definition": "A self-important person with a lot of influence."
+ },
+ {
+  "id": "persnickety",
+  "word": "persnickety",
+  "pos": "adjective",
+  "definition": "Fussy about small details."
+ },
+ {
+  "id": "phantasmagoria",
+  "word": "phantasmagoria",
+  "pos": "noun",
+  "definition": "A shifting series of dreamlike images."
+ },
+ {
+  "id": "pizzazz",
+  "word": "pizzazz",
+  "pos": "noun",
+  "definition": "Exciting energy and style."
+ },
+ {
+  "id": "pleonasm",
+  "word": "pleonasm",
+  "pos": "noun",
+  "definition": "Using more words than you need, as in \"free gift\"."
+ },
+ {
+  "id": "portmanteau",
+  "word": "portmanteau",
+  "pos": "noun",
+  "definition": "A large suitcase; also a word blended from two others, like \"brunch\"."
+ },
+ {
+  "id": "quincentenary",
+  "word": "quincentenary",
+  "pos": "noun",
+  "definition": "A 500th anniversary."
+ },
+ {
+  "id": "sesquicentennial",
+  "word": "sesquicentennial",
+  "pos": "noun",
+  "definition": "A 150th anniversary."
+ },
+ {
+  "id": "quisling",
+  "word": "quisling",
+  "pos": "noun",
+  "definition": "A traitor who helps an enemy occupying their country."
+ },
+ {
+  "id": "rapscallion",
+  "word": "rapscallion",
+  "pos": "noun",
+  "definition": "A mischievous person."
+ },
+ {
+  "id": "razzmatazz",
+  "word": "razzmatazz",
+  "pos": "noun",
+  "definition": "Showy, noisy activity meant to impress."
+ },
+ {
+  "id": "rigmarole",
+  "word": "rigmarole",
+  "pos": "noun",
+  "definition": "A long, complicated and annoying process."
+ },
+ {
+  "id": "scofflaw",
+  "word": "scofflaw",
+  "pos": "noun",
+  "definition": "A person who ignores the rules."
+ },
+ {
+  "id": "scuttlebutt",
+  "word": "scuttlebutt",
+  "pos": "noun",
+  "definition": "Gossip; originally a ship's drinking-water cask."
+ },
+ {
+  "id": "sesquipedalian",
+  "word": "sesquipedalian",
+  "pos": "adjective",
+  "definition": "Fond of using very long words."
+ },
+ {
+  "id": "skullduggery",
+  "word": "skullduggery",
+  "pos": "noun",
+  "definition": "Sneaky, dishonest behaviour."
+ },
+ {
+  "id": "smithereens",
+  "word": "smithereens",
+  "pos": "noun",
+  "definition": "Tiny broken pieces."
+ },
+ {
+  "id": "snickersnee",
+  "word": "snickersnee",
+  "pos": "noun",
+  "definition": "A large knife."
+ },
+ {
+  "id": "spiffy",
+  "word": "spiffy",
+  "pos": "adjective",
+  "definition": "Smart and stylish."
+ },
+ {
+  "id": "swashbuckler",
+  "word": "swashbuckler",
+  "pos": "noun",
+  "definition": "A daring, sword-fighting adventurer."
+ },
+ {
+  "id": "tittle",
+  "word": "tittle",
+  "pos": "noun",
+  "definition": "The dot over the letter i."
+ },
+ {
+  "id": "titivate",
+  "word": "titivate",
+  "pos": "verb",
+  "definition": "To make small improvements to how something looks."
+ },
+ {
+  "id": "truculent",
+  "word": "truculent",
+  "pos": "adjective",
+  "definition": "Quick to argue or fight."
+ },
+ {
+  "id": "vamoose",
+  "word": "vamoose",
+  "pos": "verb",
+  "definition": "To leave in a hurry."
+ },
+ {
+  "id": "verisimilitude",
+  "word": "verisimilitude",
+  "pos": "noun",
+  "definition": "The appearance of being true or real."
+ },
+ {
+  "id": "wherewithal",
+  "word": "wherewithal",
+  "pos": "noun",
+  "definition": "The money or means needed to do something."
+ },
+ {
+  "id": "whippersnapper",
+  "word": "whippersnapper",
+  "pos": "noun",
+  "definition": "A young person who is too sure of themselves."
+ },
+ {
+  "id": "wishy-washy",
+  "word": "wishy-washy",
+  "pos": "adjective",
+  "definition": "Weak, vague or undecided."
+ },
+ {
+  "id": "wunderkind",
+  "word": "wunderkind",
+  "pos": "noun",
+  "definition": "A person who achieves great success when young."
+ },
+ {
+  "id": "yegg",
+  "word": "yegg",
+  "pos": "noun",
+  "definition": "Old slang for a burglar who cracks safes."
+ },
+ {
+  "id": "zeitgeist",
+  "word": "zeitgeist",
+  "pos": "noun",
+  "definition": "The spirit or mood of a particular time."
+ },
+ {
+  "id": "zoanthropy",
+  "word": "zoanthropy",
+  "pos": "noun",
+  "definition": "The delusion of having turned into an animal."
+ },
+ {
+  "id": "ferroequinologist",
+  "word": "ferroequinologist",
+  "pos": "noun",
+  "definition": "A jokey word for a train enthusiast."
+ },
+ {
+  "id": "numismatist",
+  "word": "numismatist",
+  "pos": "noun",
+  "definition": "A person who studies or collects coins."
+ },
+ {
+  "id": "philatelist",
+  "word": "philatelist",
+  "pos": "noun",
+  "definition": "A person who studies or collects stamps."
+ },
+ {
+  "id": "tegestologist",
+  "word": "tegestologist",
+  "pos": "noun",
+  "definition": "A person who collects coasters."
+ },
+ {
+  "id": "oologist",
+  "word": "oologist",
+  "pos": "noun",
+  "definition": "A person who studies or collects birds' eggs."
+ },
+ {
+  "id": "cruciverbalist",
+  "word": "cruciverbalist",
+  "pos": "noun",
+  "definition": "A person who makes or solves crossword puzzles."
+ },
+ {
+  "id": "bibliophile",
+  "word": "bibliophile",
+  "pos": "noun",
+  "definition": "A person who loves or collects books."
+ },
+ {
+  "id": "turophile",
+  "word": "turophile",
+  "pos": "noun",
+  "definition": "A person who loves cheese."
+ },
+ {
+  "id": "cynophile",
+  "word": "cynophile",
+  "pos": "noun",
+  "definition": "A person who loves dogs."
+ },
+ {
+  "id": "pluviophile",
+  "word": "pluviophile",
+  "pos": "noun",
+  "definition": "A person who loves rain."
+ },
+ {
+  "id": "selenophile",
+  "word": "selenophile",
+  "pos": "noun",
+  "definition": "A person who loves the Moon."
+ },
+ {
+  "id": "lepidopterist",
+  "word": "lepidopterist",
+  "pos": "noun",
+  "definition": "A person who studies or collects butterflies and moths."
+ },
+ {
+  "id": "herpetologist",
+  "word": "herpetologist",
+  "pos": "noun",
+  "definition": "A scientist who studies reptiles and amphibians."
+ },
+ {
+  "id": "ichthyologist",
+  "word": "ichthyologist",
+  "pos": "noun",
+  "definition": "A scientist who studies fish."
+ },
+ {
+  "id": "mycologist",
+  "word": "mycologist",
+  "pos": "noun",
+  "definition": "A scientist who studies mushrooms and other fungi."
+ },
+ {
+  "id": "myrmecologist",
+  "word": "myrmecologist",
+  "pos": "noun",
+  "definition": "A scientist who studies ants."
+ },
+ {
+  "id": "speleologist",
+  "word": "speleologist",
+  "pos": "noun",
+  "definition": "A scientist who studies caves."
+ },
+ {
+  "id": "limnologist",
+  "word": "limnologist",
+  "pos": "noun",
+  "definition": "A scientist who studies lakes."
+ },
+ {
+  "id": "nephologist",
+  "word": "nephologist",
+  "pos": "noun",
+  "definition": "A scientist who studies clouds."
+ },
+ {
+  "id": "palynologist",
+  "word": "palynologist",
+  "pos": "noun",
+  "definition": "A scientist who studies pollen."
+ },
+ {
+  "id": "pomologist",
+  "word": "pomologist",
+  "pos": "noun",
+  "definition": "A scientist who studies fruit growing."
+ },
+ {
+  "id": "bryologist",
+  "word": "bryologist",
+  "pos": "noun",
+  "definition": "A scientist who studies mosses."
+ },
+ {
+  "id": "osteologist",
+  "word": "osteologist",
+  "pos": "noun",
+  "definition": "A scientist who studies bones."
+ },
+ {
+  "id": "trichologist",
+  "word": "trichologist",
+  "pos": "noun",
+  "definition": "A specialist in hair and scalp problems."
+ },
+ {
+  "id": "graphologist",
+  "word": "graphologist",
+  "pos": "noun",
+  "definition": "A person who studies handwriting."
+ },
+ {
+  "id": "lexicographer",
+  "word": "lexicographer",
+  "pos": "noun",
+  "definition": "A person who writes dictionaries."
+ },
+ {
+  "id": "luthier",
+  "word": "luthier",
+  "pos": "noun",
+  "definition": "A person who makes or repairs guitars and violins."
+ },
+ {
+  "id": "cobber",
+  "word": "cobber",
+  "pos": "noun",
+  "definition": "An Australian word for a friend."
+ },
+ {
+  "id": "billycan",
+  "word": "billycan",
+  "pos": "noun",
+  "definition": "A tin pot for boiling water over a campfire."
+ },
+ {
+  "id": "larrikin",
+  "word": "larrikin",
+  "pos": "noun",
+  "definition": "An Australian word for a mischievous, rowdy young person."
+ },
+ {
+  "id": "swagman",
+  "word": "swagman",
+  "pos": "noun",
+  "definition": "An Australian drifter who carries his belongings in a bundle."
+ },
+ {
+  "id": "dag",
+  "word": "dag",
+  "pos": "noun",
+  "definition": "Australian slang for an unfashionable but likeable person."
+ },
+ {
+  "id": "bogan",
+  "word": "bogan",
+  "pos": "noun",
+  "definition": "Australian slang for an uncultured person."
+ },
+ {
+  "id": "tuque",
+  "word": "tuque",
+  "pos": "noun",
+  "definition": "A Canadian word for a knitted winter hat."
+ },
+ {
+  "id": "hygge",
+  "word": "hygge",
+  "pos": "noun",
+  "definition": "A Danish word for a feeling of cosy contentment."
+ },
+ {
+  "id": "schadenfreude",
+  "word": "schadenfreude",
+  "pos": "noun",
+  "definition": "Pleasure at someone else's bad luck."
+ },
+ {
+  "id": "flaneur",
+  "word": "flaneur",
+  "pos": "noun",
+  "definition": "A person who strolls about idly observing city life."
+ },
+ {
+  "id": "esprit-de-lescalier",
+  "word": "esprit de l'escalier",
+  "pos": "noun",
+  "definition": "Thinking of the perfect reply only after it's too late."
+ },
+ {
+  "id": "ombudsman",
+  "word": "ombudsman",
+  "pos": "noun",
+  "definition": "An official who investigates complaints against organisations."
+ },
+ {
+  "id": "tsundoku",
+  "word": "tsundoku",
+  "pos": "noun",
+  "definition": "A Japanese word for buying books and letting them pile up unread."
+ },
+ {
+  "id": "schlemiel",
+  "word": "schlemiel",
+  "pos": "noun",
+  "definition": "A Yiddish word for a clumsy, unlucky person."
+ },
+ {
+  "id": "schmaltz",
+  "word": "schmaltz",
+  "pos": "noun",
+  "definition": "Rendered chicken fat; also excessive sentimentality."
+ },
+ {
+  "id": "chutzpah",
+  "word": "chutzpah",
+  "pos": "noun",
+  "definition": "Shocking boldness or cheek."
+ },
+ {
+  "id": "nudnik",
+  "word": "nudnik",
+  "pos": "noun",
+  "definition": "A Yiddish word for a boring pest."
  }
 ]
