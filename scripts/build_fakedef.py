@@ -1510,7 +1510,7 @@ allargando | adverb | In music, getting slower and broader.
 appoggiatura | noun | A leaning note that delays the main note of a melody.
 barcarole | noun | A song in the style of Venetian gondoliers.
 berceuse | noun | A lullaby.
-bombarde | noun | A loud old reed instrument, or a powerful organ stop.
+bombarde | noun | A loud old reed instrument still played in Brittany.
 bouzouki | noun | A long-necked Greek stringed instrument.
 bodhran | noun | A shallow Irish drum played with a short stick.
 cabasa | noun | A shaker wrapped in loops of steel beads.

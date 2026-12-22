@@ -7387,12 +7387,12 @@
 2: acropolis, athens, sparta | spartans, philosophers | philosophy, theater | theatre | plays, trojan horse, columns, mythology | myths | greek myths, homer, statues
 3: socrates, plato, aristotle, vase | pottery, odyssey, iliad, chiton | tunic, olive oil | olives, hoplite, alexander the great, marathon, oracle | oracle of delphi, city-state | polis, tragedy, comedy, trireme, sandals
 4: agora, amphora, lyre, helmet | corinthian helmet, colossus of rhodes, phalanx, masks | theatre masks, pythagorean theorem, delphi, ionic | ionic columns, doric | doric columns, corinthian | corinthian columns, hippocratic oath, symposium, discus, amphitheater | amphitheatre, laurel wreath | olive wreath, geometry
-5: ostracism | ostraka, drachma, peplos, krater, helots, frieze, caryatid, kouros, stoa, gymnasium, antikythera mechanism, minoans, delian league, pankration, elgin marbles, archon, stadion, aspis, eleusinian mysteries, hydria, labyrinth, acropolis museum, rhapsode, kylix, pheidippides, linear b
+5: ostracism | ostraka, drachma, peplos, krater, helots, frieze, caryatid, kouros, stoa, gymnasium, antikythera mechanism, minoans, delian league, pankration, elgin marbles, archon, stadion, aspis, eleusinian mysteries, hydria, labyrinth, rhapsode, kylix, pheidippides, linear b
 
 ## A famous document, speech or law in history
 1: declaration of independence, constitution | us constitution, magna carta, i have a dream, bill of rights
 2: gettysburg address, emancipation proclamation, ten commandments, treaty of versailles, mayflower compact, communist manifesto
-3: articles of confederation, federalist papers, code of hammurabi | hammurabis code, rosetta stone, universal declaration of human rights, common sense, declaration of the rights of man | declaration of the rights of man and of the citizen, dead sea scrolls, domesday book, star-spangled banner, civil rights act, title ix, martin luthers 95 theses | 95 theses | ninety-five theses, geneva convention
+3: articles of confederation, federalist papers, code of hammurabi | hammurabis code, rosetta stone, universal declaration of human rights, common sense, declaration of the rights of man | declaration of the rights of man and of the citizen, dead sea scrolls, domesday book, civil rights act, title ix, martin luthers 95 theses | 95 theses | ninety-five theses, geneva convention
 4: monroe doctrine, stamp act, fourteenth amendment, we shall fight on the beaches, homestead act, voting rights act, geneva protocol, social security act, day of infamy speech | day of infamy, tear down this wall, letter from birmingham jail, treaty of paris, balfour declaration, book of the dead, washingtons farewell address, indian removal act, ask not what your country can do for you | jfks inaugural address, fireside chats, common law
 5: twelve tables, treaty of tordesillas, petition of right, zimmermann telegram, atlantic charter, aint i a woman, justinian code | code of justinian, kansas-nebraska act, edict of nantes, edict of milan, treaty of waitangi, pentagon papers, declaration of sentiments, truman doctrine, marshall plan, fourteen points, napoleonic code, treaty of westphalia, declaration of arbroath, northwest ordinance, treaty of ghent, blood toil tears and sweat, cross of gold speech | cross of gold, poor laws, iron curtain speech | iron curtain
 
@@ -7400,8 +7400,8 @@
 1: great wall of china | great wall, pyramids of giza | pyramids | great pyramid, colosseum, stonehenge, machu picchu
 2: parthenon | acropolis, petra, leaning tower of pisa | tower of pisa, angkor wat, pompeii, sphinx | great sphinx, notre-dame, easter island | moai, chichen itza
 3: pantheon, hagia sophia, terracotta army | terracotta warriors, tower of london, alhambra, abu simbel, mont-saint-michel, hadrians wall, forbidden city, westminster abbey, valley of the kings, knossos, karnak | temple of karnak, teotihuacan | pyramid of the sun, delphi
-4: borobudur, tikal, bagan, newgrange, lalibela, carcassonne, chartres cathedral, mesa verde, pont du gard, ephesus, himeji castle, edinburgh castle, cappadocia, persepolis, lascaux, windsor castle, ajanta caves, roman baths | roman baths at bath, sagrada familia
-5: gobekli tepe, great zimbabwe, sigiriya, nazca lines, sacsayhuaman, skara brae, hampi, ellora caves | ellora, potala palace, leshan giant buddha, palmyra, meteora, great mosque of cordoba | mezquita, djenne mosque | great mosque of djenne, prambanan, chan chan, baalbek, cahokia, carnac stones | carnac, chaco canyon, paestum, st basils cathedral, meroe, paphos
+4: borobudur, tikal, bagan, newgrange, lalibela, carcassonne, chartres cathedral, mesa verde, pont du gard, ephesus, himeji castle, edinburgh castle, cappadocia, persepolis, windsor castle, ajanta caves, roman baths | roman baths at bath
+5: gobekli tepe, great zimbabwe, sigiriya, nazca lines, sacsayhuaman, skara brae, hampi, ellora caves | ellora, leshan giant buddha, palmyra, meteora, great mosque of cordoba | mezquita, djenne mosque | great mosque of djenne, prambanan, chan chan, baalbek, cahokia, carnac stones | carnac, chaco canyon, paestum, meroe, paphos
 
 ## An important year in history
 1: 1776, 1492, 2001, 1945, 1066
@@ -7478,7 +7478,7 @@
 ## A famous doctor, nurse or medical pioneer
 1: florence nightingale, louis pasteur | pasteur, hippocrates, clara barton, alexander fleming | fleming
 2: marie curie, edward jenner | jenner, jonas salk | salk, sigmund freud | freud, anthony fauci | fauci, elizabeth blackwell
-3: joseph lister | lister, christiaan barnard, mary seacole, galen, ben carson, charles drew, robert koch, benjamin spock | dr spock, mother teresa, albert schweitzer
+3: joseph lister | lister, christiaan barnard, mary seacole, galen, ben carson, charles drew, robert koch, benjamin spock | dr spock, albert schweitzer
 4: john snow, william harvey, andreas vesalius | vesalius, avicenna | ibn sina, frederick banting | banting, ignaz semmelweis | semmelweis, wilhelm roentgen | roentgen, karl landsteiner, virginia apgar, albert sabin, walter reed, henry gray, joseph bell
 5: rene laennec | laennec, ambroise pare, paracelsus, william osler, crawford long, william morton, rebecca lee crumpler, daniel hale williams, edith cavell, vivien thomas, henry heimlich, elizabeth garrett anderson, al-razi | rhazes, tu youyou, paul ehrlich, james parkinson, alois alzheimer, helen taussig, michael debakey, harvey cushing, magdi yacoub, imhotep, metrodora, joseph murray, antonia novello, susan la flesche picotte, denton cooley
 
@@ -7487,7 +7487,7 @@
 2: insulin, cough syrup | cough medicine, vaccine, antacid | tums, allergy medicine | antihistamine, painkiller, vitamins
 3: amoxicillin, benadryl | diphenhydramine, claritin | loratadine, pepto-bismol, eye drops, inhaler | albuterol | ventolin, sleeping pills, aleve | naproxen, laxative, cortisone | hydrocortisone, zyrtec | cetirizine, birth control, statin, throat lozenge | cough drops
 4: beta blocker, steroid | prednisone, epinephrine | epipen, blood thinner | warfarin, antidepressant | prozac, decongestant | sudafed | pseudoephedrine, melatonin, codeine, morphine, imodium | loperamide, antiviral | tamiflu, neosporin, nyquil
-5: metformin, lisinopril, atorvastatin | lipitor, digoxin, lidocaine | novocaine, omeprazole | prilosec, quinine, nitroglycerin, azithromycin, levothyroxine, ciprofloxacin, erythromycin, heparin, methotrexate, diuretic, chemotherapy, sedative, hydroxychloroquine, amlodipine, gabapentin, ace inhibitor, tetracycline, dramamine, calamine, streptomycin, antiseptic
+5: metformin, lisinopril, atorvastatin | lipitor, digoxin, lidocaine, novocaine, omeprazole | prilosec, quinine, nitroglycerin, azithromycin, levothyroxine, ciprofloxacin, erythromycin, heparin, methotrexate, diuretic, chemotherapy, sedative, hydroxychloroquine, amlodipine, gabapentin, ace inhibitor, tetracycline, dramamine, calamine, streptomycin, antiseptic
 
 ## A test or procedure a doctor might do
 1: blood test, x-ray, blood pressure check | blood pressure, shot | vaccination | injection, temperature check | take your temperature
@@ -7543,7 +7543,7 @@
 2: floss | dental floss, toothpaste, crown, root canal, x-ray, mouthwash, gums, plaque, dentures | false teeth, molar
 3: retainer, enamel, fluoride, wisdom teeth | wisdom tooth, chair | dentists chair, mirror | dental mirror, canine, incisor, extraction | tooth extraction | pulling a tooth, cleaning, novocaine | anesthetic | numbing shot, whitening | teeth whitening, tartar, implant | dental implant
 4: gingivitis, bridge, veneers, premolar | bicuspid, hygienist | dental hygienist, bite, overbite, suction, mask, sealant, abscess, baby teeth, invisalign | clear aligners
-5: periodontist | periodontitis, orthodontist, dentin | dentine, pulp, amalgam, scaler, malocclusion, bruxism | teeth grinding, underbite, mouth guard | night guard, probe, headgear, water flosser | waterpik, nitrous oxide | laughing gas, endodontist, impression | mold, curing light, cementum, inlay, spacer
+5: periodontist, periodontitis, orthodontist, dentin | dentine, pulp, amalgam, scaler, malocclusion, bruxism | teeth grinding, underbite, mouth guard | night guard, probe, headgear, water flosser | waterpik, nitrous oxide | laughing gas, endodontist, impression | mold, curing light, cementum, inlay, spacer
 
 ## Something you do or have when you catch a cold
 1: tissues, cough, sneeze | sneezing, runny nose, soup | chicken soup
@@ -7698,8 +7698,8 @@
 1: triangle, tricycle, three little pigs | little pigs, three musketeers | musketeers, traffic light
 2: trio, triplets, three blind mice | blind mice, three wise men | wise men, clover | shamrock, primary colors | primary colours, goldilocks and the three bears | three bears | goldilocks, tripod, strikes in baseball | strikes
 3: medals | olympic medals, meals a day | meals, three stooges, bowling ball | bowling ball holes, hat-trick, genie wishes | wishes, trilogy | star wars trilogy, trident, branches of government, states of matter, feet in a yard, triathlon
-4: triceratops, balalaika | balalaika strings, piano pedals, teaspoons in a tablespoon, powerpuff girls, fates, cerberus | cerberus heads, billy goats gruff | three billy goats gruff, ship masts, triple jump, ring circus | three ring circus, neapolitan ice cream, insect body parts, outs in an inning, wheels on a tuk tuk | tuk tuk | rickshaw, act play
-5: triumvirate, tenors | three tenors, haiku lines | haiku, octopus hearts, tic tac toe | noughts and crosses, macbeth witches | witches in macbeth, semicolon, chipmunks | alvin and the chipmunks, bones in the ear | ear bones, trinity | holy trinity, triptych, bronte sisters, laws of motion | newtons laws, laws of robotics, waltz | waltz time, rock paper scissors, caballeros, huey dewey and louie, sloth toes | sloth, jonas brothers, bee gees, pyramids of giza
+4: triceratops, balalaika | balalaika strings, piano pedals, teaspoons in a tablespoon, powerpuff girls, fates, cerberus | cerberus heads, billy goats gruff | three billy goats gruff, triple jump, ring circus | three ring circus, neapolitan ice cream, insect body parts, outs in an inning, wheels on a tuk tuk | tuk tuk | rickshaw
+5: triumvirate, tenors | three tenors, haiku lines | haiku, octopus hearts, tic tac toe | noughts and crosses, macbeth witches | witches in macbeth, chipmunks | alvin and the chipmunks, bones in the ear | ear bones, trinity | holy trinity, triptych, bronte sisters, laws of motion | newtons laws, laws of robotics, waltz | waltz time, rock paper scissors, caballeros, huey dewey and louie, sloth toes | sloth, jonas brothers, bee gees, pyramids of giza
 
 ## A math or logic puzzle, game or curiosity
 1: sudoku, rubiks cube, crossword | crossword puzzle, maze, tic tac toe | noughts and crosses
@@ -7777,8 +7777,8 @@
 1: google, amazon, youtube, facebook, gmail
 2: google maps | maps, uber, netflix, instagram, wikipedia, spotify, paypal, whatsapp, ebay
 3: zoom, twitter | x, lyft, doordash, airbnb, venmo, google docs, chatgpt, linkedin, pinterest, reddit, dropbox, snapchat, tiktok, yelp, waze, outlook, bing, uber eats, etsy
-4: google translate, expedia, duolingo, craigslist, skype, twitch, yahoo, hulu, slack, shazam, imdb, webmd, instacart, zillow, canva, booking.com, indeed, khan academy, messenger, discord, grubhub, tripadvisor, claude
-5: github, stack overflow, trello, notion, evernote, wordpress, squarespace, eventbrite, ancestry, coursera, strava, kickstarter, ticketmaster, taskrabbit, docusign, mapquest, turbotax, goodreads, microsoft teams, nextdoor, opentable, soundcloud, weebly, quora, tinder, gofundme, wolfram alpha, internet archive | wayback machine, mint, calm, headspace, doodle
+4: google translate, expedia, duolingo, craigslist, twitch, yahoo, hulu, slack, shazam, imdb, webmd, instacart, zillow, canva, booking.com, indeed, khan academy, messenger, discord, grubhub, tripadvisor, claude
+5: github, stack overflow, trello, notion, evernote, wordpress, squarespace, eventbrite, ancestry, coursera, strava, kickstarter, ticketmaster, taskrabbit, docusign, mapquest, turbotax, goodreads, microsoft teams, nextdoor, opentable, soundcloud, weebly, quora, tinder, gofundme, wolfram alpha, internet archive | wayback machine, calm, headspace, doodle
 
 # ---- Science, places and books ----
 
@@ -7892,7 +7892,7 @@
 2: rupee, won, franc | swiss franc, ruble | rouble, yuan | renminbi, krona | krone
 3: shekel, real, rand, dinar, lira, dirham, baht, riyal | rial, zloty, bitcoin
 4: ringgit, shilling, dong, forint, koruna, rupiah, naira, taka, birr, cedi, quetzal, sol, lempira, colon, bolivar, guarani, hryvnia
-5: kwacha, pula, ngultrum, kyat, tugrik, lek, lev, leu, dalasi, lari, dram, manat, som, tenge, kip, riel, rufiyaa, pataca, loti, lilangeni, metical, kwanza, ariary, gourde, cordoba, balboa, nakfa, leone, vatu, tala, paanga, kina, denar, ouguiya, afghani, somoni, boliviano, florin
+5: kwacha, pula, ngultrum, kyat, tugrik, lek, leu, dalasi, lari, dram, manat, som, tenge, kip, riel, rufiyaa, pataca, loti, lilangeni, metical, kwanza, ariary, gourde, cordoba, balboa, nakfa, leone, vatu, tala, paanga, kina, denar, ouguiya, afghani, somoni, boliviano, florin
 
 ## A part of a plant or animal cell, or something in biology class
 1: nucleus, dna, cell, mitochondria, cell wall
@@ -7943,7 +7943,7 @@
 2: you belong with me, bad blood, fearless, lover, midnights, folklore, cruel summer, style, reputation
 3: look what you made me do, cardigan, evermore, wildest dreams, all too well, the tortured poets department, i knew you were trouble, we are never ever getting back together, 22, mean, our song, speak now, karma, willow, fortnight, the life of a showgirl
 4: teardrops on my guitar, enchanted, fifteen, tim mcgraw, august, you need to calm down, delicate, ready for it, bejeweled, lavender haze, mine, back to december, betty, exile, me, the man, out of the woods, begin again, champagne problems, dont blame me, getaway car, the fate of ophelia, opalite
-5: white horse, picture to burn, ours, should've said no, the archer, dear john, vigilante, mastermind, snow on the beach, is it over now, dorothea, mirrorball, ivy, death by a thousand cuts, new romantics, clean, seven, epiphany, marjorie, no body no crime, down bad, elizabeth taylor, cornelia street, paper rings, long live, maroon
+5: white horse, picture to burn, ours, should've said no, the archer, dear john, mastermind, snow on the beach, is it over now, dorothea, mirrorball, ivy, death by a thousand cuts, new romantics, clean, seven, epiphany, marjorie, no body no crime, down bad, elizabeth taylor, cornelia street, paper rings, long live, maroon
 
 ## A Michael Jackson, Elvis or other classic pop or rock hit
 1: thriller, billie jean, beat it, hound dog, bohemian rhapsody
@@ -7976,16 +7976,16 @@
 ## A celebrity known by one name
 1: beyonce, madonna, cher, adele, rihanna, prince
 2: oprah, elvis, shakira, drake, pink, eminem, usher, bono, sting, zendaya
-3: lizzo, lorde, pele, sia, seal, kesha, ludacris, enya, bjork, selena, ronaldo, neymar, ronaldinho, slash, houdini, moby, dido, ciara, brandy, snoop, twiggy, liberace, fergie, common, plato
-4: aaliyah, yanni, halsey, dua, nelly, coolio, ashanti, monica, aristotle, michelangelo, raphael, donatello, rembrandt, voltaire, banksy, mya, hozier, eusebio, kaka, marta, feist, duffy, ne-yo, t-pain, flea, beck, estelle, morrissey, teller, socrates, homer, akon, tiesto, avicii, zedd, marshmello
-5: evita, caravaggio, titian, canaletto, moliere, colette, cantinflas, sade, nena, limahl, basshunter, falco, charo, capucine, iman, verushka, vangelis, donovan, melanie, odetta, lulu, topol, sabu, raekwon, zico, garrincha, xavi, el greco, giotto, rasputin, cascada, robyn, tinashe, kimbra, normani
+3: lizzo, lorde, pele, sia, seal, kesha, ludacris, enya, bjork, selena, ronaldo, neymar, ronaldinho, slash, houdini, moby, dido, ciara, brandy, twiggy, liberace, fergie, common, plato
+4: aaliyah, yanni, halsey, nelly, coolio, ashanti, monica, aristotle, michelangelo, raphael, donatello, rembrandt, voltaire, banksy, mya, hozier, eusebio, kaka, marta, feist, duffy, ne-yo, t-pain, flea, beck, estelle, morrissey, teller, socrates, homer, akon, tiesto, avicii, zedd, marshmello
+5: evita, caravaggio, titian, canaletto, moliere, colette, cantinflas, sade, nena, limahl, basshunter, falco, charo, capucine, iman, veruschka | verushka, vangelis, donovan, melanie, odetta, lulu, topol, sabu, raekwon, zico, garrincha, xavi, el greco, giotto, rasputin, cascada, robyn, tinashe, kimbra, normani
 
 ## A Muppet, puppet, mascot or cereal box character
 1: tony the tiger, kermit | kermit the frog, elmo, big bird, ronald mcdonald, mickey mouse
 2: miss piggy, cookie monster, toucan sam, pillsbury doughboy, trix rabbit, fozzie bear | fozzie, oscar the grouch, lucky the leprechaun | lucky charms leprechaun, snap crackle and pop | snap | crackle | pop, energizer bunny
-3: pinocchio, bert, ernie, grover, animal, gonzo, count von count | the count, mr peanut, michelin man, kool-aid man, jolly green giant | green giant, capn crunch, chester cheetah, geico gecko | the gecko, punch, judy, lamb chop, aflac duck, colonel sanders, smokey bear | smokey the bear, count chocula, phillie phanatic, the swedish chef
+3: pinocchio, bert, ernie, grover, animal, gonzo, count von count | the count, mr peanut, michelin man | bibendum, kool-aid man, jolly green giant | green giant, capn crunch, chester cheetah, geico gecko | the gecko, punch, judy, lamb chop, aflac duck, colonel sanders, smokey bear | smokey the bear, count chocula, phillie phanatic, the swedish chef
 4: julius pringle | pringles man | mr pringle, m&ms | red m&m, charlie the tuna, burger king, wendy, chuck e cheese, mcgruff the crime dog | mcgruff, statler, waldorf, rowlf, beaker, bunsen honeydew, snuffleupagus | mr snuffleupagus, rosita, abby cadabby, zoe, mr met, san diego chicken, mr clean, nesquik bunny | quicky, coco the monkey, frankenberry, jack in the box | jack, hamburglar, grimace, gritty, flat eric, howdy doody, sooty, basil brush
-5: sonny the cuckoo bird | cocoa puffs bird, cornelius the rooster | cornelius, buzz the bee | honey nut cheerios bee, sugar bear, dig em frog, boo berry, the noid, mayor mccheese, birdie the early bird, vlasic stork, starkist tuna, topo gigio, triumph the insult comic dog, lady elaine fairchilde, king friday, daniel tiger | daniel striped tiger, benny the bull, wally the green monster, bibendum, charlie mccarthy, sweetums, camilla the chicken, pepe the king prawn, scooter, janice, zoot, sam eagle | sam the eagle, prairie dawn, telly | telly monster, snap turtle, duo the owl | duolingo owl
+5: sonny the cuckoo bird | cocoa puffs bird, cornelius the rooster | cornelius, buzz the bee | honey nut cheerios bee, sugar bear, dig em frog, boo berry, the noid, mayor mccheese, birdie the early bird, vlasic stork, starkist tuna, topo gigio, triumph the insult comic dog, lady elaine fairchilde, king friday, daniel tiger | daniel striped tiger, benny the bull, wally the green monster, charlie mccarthy, sweetums, camilla the chicken, pepe the king prawn, scooter, janice, zoot, sam eagle | sam the eagle, prairie dawn, telly | telly monster, duo the owl | duolingo owl
 
 ## A video game you can play with friends or family
 1: mario kart, minecraft, fortnite, super mario bros | mario, wii sports
@@ -8005,15 +8005,15 @@
 1: harry potter, the lord of the rings, the hunger games, twilight, jurassic park
 2: the wizard of oz, the hobbit, charlie and the chocolate factory | willy wonka and the chocolate factory, jaws, the notebook, forrest gump, matilda, percy jackson | the lightning thief, pride and prejudice, wicked
 3: the godfather, gone with the wind, the great gatsby, the chronicles of narnia | narnia | the lion the witch and the wardrobe, little women, to kill a mockingbird, the shawshank redemption, how to train your dragon, dune, the martian, life of pi, the da vinci code, divergent, holes, shrek, mary poppins, peter pan, alice in wonderland, the jungle book, the help, the fault in our stars, how the grinch stole christmas | the grinch, the princess bride, coraline, diary of a wimpy kid, the cat in the hat
-4: the green mile, sense and sensibility, bfg, stuart little, charlottes web, james and the giant peach, fantastic mr fox, wonder, the maze runner, ready player one, the polar express, a wrinkle in time, the outsiders, war horse, the secret garden, the bourne identity, a series of unfortunate events, eragon, inkheart, hidden figures, the color purple, the devil wears prada, moneyball, apollo 13, emma, jumanji, babe, stardust, hugo, where the wild things are, cloudy with a chance of meatballs, 101 dalmatians, bambi, oliver twist
-5: the count of monte cristo, crazy rich asians, howls moving castle, the iron giant, die hard, mrs doubtfire, the talented mr ripley, atonement, the kite runner, chocolat, room, brooklyn, the prestige, 2001 a space odyssey, enders game, the time travelers wife, the giver, seabiscuit, a little princess, the neverending story, clueless, the parent trap, the invention of hugo cabret, chitty chitty bang bang, bedknobs and broomsticks, ben-hur, doctor zhivago, breakfast at tiffanys, all quiet on the western front, the boy in the striped pajamas, project hail mary, rebecca, legally blonde, nanny mcphee, killers of the flower moon, children of men, the wild robot
+4: the green mile, sense and sensibility, bfg, stuart little, charlottes web, james and the giant peach, fantastic mr fox, wonder, the maze runner, ready player one, the polar express, a wrinkle in time, the outsiders, war horse, the secret garden, the bourne identity, a series of unfortunate events, eragon, inkheart, hidden figures, the color purple, the devil wears prada, moneyball, apollo 13, emma, jumanji, babe, stardust, hugo | the invention of hugo cabret, where the wild things are, cloudy with a chance of meatballs, 101 dalmatians, bambi, oliver twist
+5: the count of monte cristo, crazy rich asians, howls moving castle, the iron giant, die hard, mrs doubtfire, the talented mr ripley, atonement, the kite runner, chocolat, room, brooklyn, the prestige, 2001 a space odyssey, enders game, the time travelers wife, the giver, seabiscuit, a little princess, the neverending story, clueless, the parent trap, chitty chitty bang bang, bedknobs and broomsticks, ben-hur, doctor zhivago, breakfast at tiffanys, all quiet on the western front, the boy in the striped pajamas, project hail mary, rebecca, legally blonde, nanny mcphee, killers of the flower moon, children of men, the wild robot
 
 ## A famous YouTuber, streamer, internet star or meme
 1: mrbeast, pewdiepie, grumpy cat, doge, rickroll | rickrolling
 2: logan paul, jake paul, keyboard cat, baby yoda, success kid, distracted boyfriend, markiplier, ryans world | ryan, dude perfect, ninja, charlie bit my finger
 3: pepe the frog | pepe, nyan cat, this is fine dog | this is fine, woman yelling at a cat | woman yelling at cat, khaby lame, charli damelio, jacksepticeye, smosh, bad luck brian, disaster girl, hide the pain harold, justin bieber, emma chamberlain, ksi, drake meme | drake hotline bling, double rainbow, gangnam style, hampster dance | hamster dance, skibidi toilet, addison rae, dream, ice bucket challenge
 4: pokimane, scumbag steve, overly attached girlfriend, philosoraptor, trollface, rage comics, lilly singh, casey neistat, mark rober, marques brownlee | mkbhd, vsauce, liza koshy, jenna marbles, david dobrik, bella poarch, ishowspeed, kai cenat, ludwig, dantdm, caseoh, hank green, john green, salt bae, side eyeing chloe, evil kermit, spongebob mocking meme | mocking spongebob, change my mind, 6 7 | six seven, very demure
-5: tay zonday | chocolate rain, star wars kid, numa numa, david after dentist, dramatic chipmunk | dramatic hamster, badger badger badger, all your base are belong to us, dancing baby, ermahgerd girl | ermahgerd, technoblade, ryan higa | nigahiga, tom scott, cgp grey, veritasium, rhett and link, philip defranco, good mythical morning, epic rap battles of history, homestar runner, leeroy jenkins, dat boi, loss, big chungus, corn kid, moo deng, simons cat, crying jordan, big buck bunny, cinnamon toast ken, arthurs fist
+5: tay zonday | chocolate rain, star wars kid, numa numa, david after dentist, dramatic chipmunk | dramatic hamster, badger badger badger, all your base are belong to us, dancing baby, ermahgerd girl | ermahgerd, technoblade, ryan higa | nigahiga, tom scott, cgp grey, veritasium, rhett and link, philip defranco, good mythical morning, epic rap battles of history, homestar runner, leeroy jenkins, dat boi, loss, big chungus, corn kid, moo deng, simons cat, crying jordan, cinnamon toast ken, arthurs fist
 
 ## An award, prize or trophy
 1: oscar | academy award, gold medal, nobel prize, grammy, trophy
@@ -8025,6 +8025,6 @@
 ## Something from the world of Harry Potter, Star Wars or Lord of the Rings world
 1: wand, lightsaber, ring, wizard, magic
 2: hogwarts, hobbit, the force, broom | broomstick, owl, dragon, elf | elves, jedi, spells, death star, orc, droid
-3: horcrux, quidditch, sorting hat, potions, dwarf | dwarves, millennium falcon, stormtrooper, mordor, gollum, invisibility cloak, dementor, wookiee | wookie, blaster, house elf | house elves, golden snitch, death eaters, sith, staff, sword, ent, the shire, spaceship, goblins, chocolate frogs, diagon alley
-4: butterbeer, marauders map, basilisk, hippogriff, x-wing, tie fighter, balrog, nazgul | ringwraith, tatooine, ewok, kyber crystal, mirror of erised, floo powder, platform nine and three quarters, howler, polyjuice potion, elder wand, philosophers stone | sorcerers stone, at-at, tusken raiders | sand people, hutt | jabba the hutt, lembas | lembas bread, mithril, palantir, rivendell, mount doom, podracer, troll, phoenix, bounty hunter, portkey, snitch, second breakfast, pensieve, whomping willow, every flavor beans | bertie botts every flavour beans
+3: horcrux, quidditch, sorting hat, potions, dwarf | dwarves, millennium falcon, stormtrooper, mordor, gollum, invisibility cloak, dementor, wookiee | wookie, blaster, house elf | house elves, golden snitch | snitch, death eaters, sith, staff, sword, ent, the shire, spaceship, goblins, chocolate frogs, diagon alley
+4: butterbeer, marauders map, basilisk, hippogriff, x-wing, tie fighter, balrog, nazgul | ringwraith, tatooine, ewok, kyber crystal, mirror of erised, floo powder, platform nine and three quarters, howler, polyjuice potion, elder wand, philosophers stone | sorcerers stone, at-at, tusken raiders | sand people, hutt | jabba the hutt, lembas | lembas bread, mithril, palantir, rivendell, mount doom, podracer, troll, phoenix, bounty hunter, portkey, second breakfast, pensieve, whomping willow, every flavor beans | bertie botts every flavour beans
 5: carbonite, thestral, boggart, time turner, remembrall, gillyweed, mandrake, deluminator, sneakoscope, bantha, tauntaun, midichlorians, sarlacc, porg, beskar, protocol droid, warg, uruk-hai, pipe-weed, athelas, silmaril, eagles, oliphaunt | mumakil, minas tirith, isengard, bowtruckle, niffler, veela, pukwudgie, kessel run, holocron, blue milk, landspeeder, rancor, shelob, evenstar, entwash, felix felicis, omnioculars
