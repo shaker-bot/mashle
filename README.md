@@ -24,7 +24,8 @@ by name or at random from those not played yet.
 - The rules are plain functions over a JSON state in `lib/ydrapoej/game.ts`; `lib/ydrapoej/rooms.ts` stores that state in
   `ydrapoej_games` and locks the room around each change, so two buzzes can't both win. Buzzers unlock at a time sent out
   in advance, so slower polling doesn't put anyone behind.
-- Boards are text files in `data/ydrapoej/` (format at the top of `lib/ydrapoej/pack.ts`), seeded into `pack_items` like
+- Boards are text files in `data/ydrapoej/` (format at the top of `lib/ydrapoej/pack.ts`; checked clues and their sources are in
+  `data/ydrapoej-sources.md`), seeded into `pack_items` like
   every other game's content. Boards marked `show` use the categories and facts of past broadcast games with clues
   written in our own words; don't paste in clue text from the show.
 
