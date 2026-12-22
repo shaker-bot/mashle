@@ -26,6 +26,9 @@ export function setupHint(error: unknown): string | null {
   switch (e?.code) {
     case "28P01":
       return "The database rejected the password in DATABASE_URL.";
+    case "42P01":
+    case "42703":
+      return "The database's tables are missing or out of date. Run npm run db:migrate against this database.";
     case "3D000":
       return "The database named in DATABASE_URL doesn't exist.";
     case "XX000":

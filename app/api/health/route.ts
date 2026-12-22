@@ -1,5 +1,5 @@
 import { and, eq } from "drizzle-orm";
-import { db, ensureSchema } from "@/lib/db";
+import { db } from "@/lib/db";
 import { questionCounts } from "@/lib/deal";
 import { originalError, setupHint } from "@/lib/errors";
 import { YDRAPOEJ } from "@/lib/rooms";
@@ -26,7 +26,6 @@ const noStore = { "cache-control": "no-store" };
  */
 export async function GET() {
   try {
-    await ensureSchema();
     const counts = await questionCounts(db());
     const modes = Object.fromEntries(
       MODES.map((m) => {

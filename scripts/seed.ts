@@ -1,14 +1,14 @@
-// Creates the tables and copies the clue packs in data/ into the database at DATABASE_URL.
+// Brings the tables up to date and copies the clue packs in data/ into the database at DATABASE_URL.
 // Usage: DATABASE_URL=... npm run db:seed    (also runs at the start of `npm run build`)
 //
 // With --if-configured it skips quietly when DATABASE_URL isn't set, and on Vercel it only runs for
 // production builds, so a preview build of a branch can't overwrite the live clues.
 import { readdirSync, readFileSync } from "node:fs";
-import { sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import { parseKrillionPack } from "../lib/modes/krillion-pack.ts";
 import { parseBoards } from "../lib/ydrapoej/pack.ts";
+import { runMigrations } from "../lib/migrate.ts";
 import { syncModePack, type PackItem } from "../lib/packs.ts";
 import type { AnyMode } from "../lib/schema.ts";
 
@@ -47,7 +47,7 @@ const PACKS: Record<AnyMode, () => PackItem[]> = {
 
 const db = drizzle(postgres(url, { prepare: false, max: 1, onnotice: () => {} }));
 try {
-  await db.execute(sql.raw(read("db/schema.sql")));
+  await runMigrations(db);
   for (const [mode, load] of Object.entries(PACKS) as [AnyMode, () => PackItem[]][]) {
     const c = await syncModePack(db, mode, load());
     console.log(`${mode}: ${c.total} in pack, ${c.changed} added or updated, ${c.deactivated} retired`);

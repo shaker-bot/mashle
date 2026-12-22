@@ -1,11 +1,11 @@
 import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
 import type { PackItem } from "@/lib/packs";
 
 process.env.DATABASE_URL ??= "postgres://mashle:mashle@localhost:5432/mashle";
 
 const { db } = await import("@/lib/db");
+const { runMigrations } = await import("@/lib/migrate");
 const { syncModePack } = await import("@/lib/packs");
 const { dealItems } = await import("@/lib/deal");
 const { engineFor } = await import("@/lib/modes");
@@ -15,7 +15,7 @@ const c = (id: string, clues: string[]): PackItem => ({ id, clues, best: "x", an
 const rowsOf = (mode: string) => db().execute<{ id: string; data: Record<string, unknown>; active: boolean }>(sql`select id, data, active from pack_items where mode = ${mode} order by id`);
 
 beforeAll(async () => {
-  await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+  await runMigrations(db());
   await db().execute(sql`truncate pack_items, used_items`);
 });
 afterAll(async () => {

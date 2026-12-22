@@ -6,6 +6,7 @@ process.env.DATABASE_URL ??= "postgres://mashle:mashle@localhost:5432/mashle";
 process.env.SESSION_SECRET ??= "test-secret-test-secret-test-secret";
 
 const { db } = await import("@/lib/db");
+const { runMigrations } = await import("@/lib/migrate");
 const rooms = await import("@/lib/rooms");
 const { readToken } = await import("@/lib/auth");
 
@@ -13,7 +14,7 @@ const create = (over: Record<string, unknown> = {}) =>
   rooms.createRoom({ name: "Host", password: "hunter22", mode: "krillion", rounds: 6, ...over });
 
 beforeAll(async () => {
-  await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+  await runMigrations(db());
   await db().execute(sql`truncate rooms, players, join_attempts, answers cascade`);
   const { syncModePack } = await import("@/lib/packs");
   const { parseKrillionPack } = await import("@/lib/modes/krillion-pack");

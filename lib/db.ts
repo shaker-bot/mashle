@@ -1,5 +1,3 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
 import { sql, type SQL } from "drizzle-orm";
 import { drizzle, type PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
@@ -8,8 +6,6 @@ import { rooms } from "./schema";
 declare global {
   // eslint-disable-next-line no-var
   var __mashleDb: Db | undefined;
-  // eslint-disable-next-line no-var
-  var __mashleSchema: Promise<void> | undefined;
 }
 
 export type Db = PostgresJsDatabase & { $client: postgres.Sql };
@@ -33,24 +29,3 @@ export const now = sql`now()`;
 export const secondsFromNow = (s: number): SQL => sql`now() + make_interval(secs => ${s})`;
 /** Every change players should notice goes with this. */
 export const bump = { version: sql`${rooms.version} + 1`, updatedAt: now };
-
-/**
- * Applies db/schema.sql once per server instance, so a fresh database needs no manual setup.
- * Every statement in it is safe to repeat; the transaction lock stops two instances racing.
- */
-export function ensureSchema(): Promise<void> {
-  if (!globalThis.__mashleSchema) {
-    const file = readFileSync(path.join(process.cwd(), "db", "schema.sql"), "utf8");
-    globalThis.__mashleSchema = db()
-      .transaction(async (tx) => {
-        await tx.execute(sql`select pg_advisory_xact_lock(7331001)`);
-        await tx.execute(sql.raw(file));
-      })
-      .then(() => undefined)
-      .catch((e) => {
-        globalThis.__mashleSchema = undefined;
-        throw e;
-      });
-  }
-  return globalThis.__mashleSchema;
-}

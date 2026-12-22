@@ -11,8 +11,8 @@ npm install
 npm run dev
 ```
 
-The app creates its tables on the first request (from `db/schema.sql`). The clues and puzzles live in the database too,
-so load them once with `DATABASE_URL=... npm run db:seed` (safe to rerun after editing the packs).
+Before the first run, create the tables and load the clues and puzzles with `DATABASE_URL=... npm run db:seed`. It's safe to
+rerun after editing the packs or pulling new migrations.
 Tests (`npm test`) need a Postgres at `DATABASE_URL` (defaults to `postgres://mashle:mashle@localhost:5432/mashle`).
 
 ## Ydrapoej
@@ -40,7 +40,8 @@ by name or at random from those not played yet.
    - `CREATE_ROOM_KEY` (optional): if set, only people who know it can host rooms
 4. Deploy. In the project's **Settings → Functions**, set the region to match your Supabase region.
 
-Every production build starts by copying the clue packs into the database (`npm run build` runs `db:seed` first), so
+Every production build starts by applying new migrations and copying the clue packs into the database (`npm run build` runs
+`db:seed` first), so
 editing a pack and merging it to `main` is all it takes to update the live clues. Preview builds skip this, so a branch
 can't change the live clues. If `DATABASE_URL` isn't set at build time the step is skipped.
 
@@ -55,10 +56,20 @@ Any Postgres works (Neon from the Vercel marketplace is fine too).
   (8 failures in 10 minutes locks joining for a while), and a missing room returns the same error as a wrong password.
 - Players get a signed session token (HMAC with `SESSION_SECRET`), kept in the browser. Rejoining with the same name
   and the room password takes back the same seat.
-- The database code uses [Drizzle](https://orm.drizzle.team). `lib/schema.ts` describes every table. `db/schema.sql` still creates
-  them, so a table change goes in both files.
+- The database code uses [Drizzle](https://orm.drizzle.team). `lib/schema.ts` describes every table, and `db/migrations` holds
+  the SQL that gets a database there. See [Changing a table](#changing-a-table).
 - Clients poll room state about once a second, which is plenty for 10 players and needs no websocket service.
 - Rooms idle for 24 hours are deleted the next time someone creates a room.
+
+## Changing a table
+
+1. Edit the table in `lib/schema.ts`.
+2. Run `npm run db:generate`. It writes the SQL to a new file in `db/migrations`; read it before committing.
+3. Run `DATABASE_URL=... npm run db:migrate` to apply it to your own database.
+
+Merging to `main` applies it to the live database during the build, before the new code goes live. The old code keeps running
+until then, so only add things in one release; drop or rename in a later one, once nothing uses the old name. Preview builds
+don't apply migrations.
 
 ## No repeats until every question is used
 
