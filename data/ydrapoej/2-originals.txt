@@ -119,7 +119,7 @@
 
 ## Doctor's Shorthand
 - The hospital department called the ER => emergency room | emergency
-- CPR's C stands for this, meaning "of the heart" => cardiopulmonary | cardio | cardiac
+- CPR's C, it means "of the heart and lungs" => cardiopulmonary | cardio | cardiac
 - In a hospital, ICU is short for this => intensive care unit | intensive care
 - An MRI uses radio waves and a powerful one of these, its M => magnet | magnetic | magnets
 - "Rx" at the top of a slip means one of these => prescription
@@ -199,7 +199,7 @@
 
 ## Programming Languages
 - It's named after a British comedy group, not a snake => Python
-- Its logo is a steaming cup of coffee => Java
+- This language was named after a kind of coffee => Java
 - Despite the name, this language of web pages isn't closely related to Java => JavaScript | JS
 - Bjarne Stroustrup added classes to C to make this => C++ | C plus plus | cplusplus | cpp
 - Apple introduced this bird-named language in 2014 => Swift
@@ -259,7 +259,7 @@
 - Leslie Knope works for this Indiana town's parks department => Pawnee
 
 ## Video Games
-- Mario's green-capped brother => Luigi
+- Mario's taller, slimmer twin brother => Luigi
 - Steve digs, builds and hides from creepers in this blocky game => Minecraft
 - Gotta catch 'em all: the yellow mouse is this one => Pikachu
 - Link is the hero; she's in the title => Zelda | Princess Zelda
@@ -395,7 +395,7 @@
 ## Our Daily Bread
 - The long, thin French loaf => baguette
 - It's boiled before it's baked and has a hole => bagel
-- The Indian flatbread baked in a tandoor => naan | nan
+- The South Asian flatbread baked in a tandoor => naan | nan
 - Italian for "slipper", because of its shape => ciabatta
 - The braided bread for the Jewish Sabbath => challah | hallah
 
@@ -403,7 +403,7 @@
 - Chocolate is made from the roasted beans of this tree => cacao | cocoa | cacao beans | cocoa beans
 - Coffee-soaked ladyfingers go in this Italian dessert => tiramisu
 - Thin layers of filo, nuts and honey make this => baklava
-- Crack the burnt sugar top of this French custard => creme brulee
+- Crack the burnt sugar top of this custard with a French name => creme brulee
 - A meringue dessert from Down Under, named after a ballerina => pavlova
 
 ## In the Kitchen
@@ -435,7 +435,7 @@
 ## Shakespeare
 - Verona's most famous young couple => Romeo and Juliet | Juliet and Romeo
 - "To be, or not to be" is his question => Hamlet
-- Three of these stir a cauldron in "Macbeth" => witches | witch | weird sisters
+- Three of these chant "Double, double toil and trouble" in "Macbeth" => witches | witch | weird sisters
 - This king asks his three daughters how much they love him before dividing his land => King Lear | Lear
 - In "The Tempest", he's the wizard on the island => Prospero
 
@@ -465,7 +465,7 @@
 - He took the road less traveled by => Robert Frost | Frost
 - For her 1969 memoir she borrowed a line from another poet: "I Know Why the Caged Bird Sings" => Maya Angelou | Angelou
 - This woman of Amherst wrote nearly 1,800 poems and published almost none => Emily Dickinson | Dickinson
-- Japan's three-line poem of 5, 7 and 5 syllables => haiku
+- It's a short Japanese poem, often written in English as lines of 5, 7 and 5 syllables => haiku
 
 ! Classic Novels
 - Mary Shelley got the idea for this novel at 18, when Lord Byron challenged his guests by Lake Geneva to write ghost stories => Frankenstein
@@ -527,7 +527,7 @@
 - Invented by a Belgian in the 1840s, it's made of brass but counts as a woodwind => saxophone | sax
 
 ## The Composers
-- He kept composing after he went deaf => Ludwig van Beethoven | Beethoven
+- He kept composing as he lost his hearing => Ludwig van Beethoven | Beethoven
 - "The Magic Flute" is by this child prodigy from Salzburg => Wolfgang Amadeus Mozart | Mozart
 - He wrote "The Nutcracker" => Pyotr Ilyich Tchaikovsky | Tchaikovsky
 - His "Four Seasons" starts with spring => Antonio Vivaldi | Vivaldi
