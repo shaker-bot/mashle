@@ -1,6 +1,5 @@
 import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
 import type { Mode } from "@/lib/game";
 import type { PackItem } from "@/lib/packs";
 
@@ -8,6 +7,7 @@ process.env.DATABASE_URL ??= "postgres://mashle:mashle@localhost:5432/mashle";
 process.env.SESSION_SECRET ??= "test-secret-test-secret-test-secret";
 
 const { db } = await import("@/lib/db");
+const { runMigrations } = await import("@/lib/migrate");
 const { dealItems, questionCounts, resetUsed } = await import("@/lib/deal");
 const { engineFor } = await import("@/lib/modes");
 const { syncModePack } = await import("@/lib/packs");
@@ -36,7 +36,7 @@ const packs: Record<string, PackItem[]> = {
 };
 
 beforeAll(async () => {
-  await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+  await runMigrations(db());
 });
 beforeEach(async () => {
   await db().execute(sql`truncate used_items, pack_items`);

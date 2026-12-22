@@ -148,12 +148,13 @@ describe("fake definitions: ballot and scoring", () => {
 
 describe("fake definitions: a game through the rooms API", async () => {
   const { db } = await import("@/lib/db");
+const { runMigrations } = await import("@/lib/migrate");
   const rooms = await import("@/lib/rooms");
   const { readToken } = await import("@/lib/auth");
   const { syncModePack } = await import("@/lib/packs");
 
   beforeAll(async () => {
-    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    await runMigrations(db());
     await db().execute(sql`truncate rooms, players, join_attempts, answers, moves cascade`);
     await syncModePack(db(), "fakedef", PACK);
   });

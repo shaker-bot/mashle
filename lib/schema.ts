@@ -1,4 +1,4 @@
-// The app's tables. db/schema.sql still creates them, so a change here has to be made there too.
+// The app's tables. After changing one, run `npm run db:generate` to write the migration that changes the database to match.
 import { sql } from "drizzle-orm";
 import { type AnyPgColumn, bigserial, boolean, check, foreignKey, index, integer, jsonb, pgTable, primaryKey, text, timestamp, uniqueIndex, uuid } from "drizzle-orm/pg-core";
 import type { Mode, Phase } from "./game";

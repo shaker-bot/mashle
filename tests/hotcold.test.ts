@@ -9,6 +9,7 @@ process.env.SESSION_SECRET ??= "test-secret-test-secret-test-secret";
 const core = await import("@/lib/modes/hotcold-core");
 const { planRounds } = await import("@/lib/modes/hotcold");
 const { db } = await import("@/lib/db");
+const { runMigrations } = await import("@/lib/migrate");
 const rooms = await import("@/lib/rooms");
 const { readToken } = await import("@/lib/auth");
 const { judgeGuess, prepareTarget, prepareVocab, rankPoints, hitPoints, scoreGuesses, cleanGuess, MAX_GUESSES } = core;
@@ -113,7 +114,7 @@ describe("hot & cold pack", () => {
 
 describe("hot & cold game", () => {
   beforeAll(async () => {
-    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    await runMigrations(db());
     const { syncModePack } = await import("@/lib/packs");
     await syncModePack(db(), "hotcold", pack);
   });

@@ -126,13 +126,14 @@ describe("ladder rules", () => {
 
 describe("ladder game", async () => {
   const { db } = await import("@/lib/db");
+  const { runMigrations } = await import("@/lib/migrate");
   const rooms = await import("@/lib/rooms");
   const { readToken } = await import("@/lib/auth");
   const { syncModePack } = await import("@/lib/packs");
   type PackItem = import("@/lib/packs").PackItem;
 
   beforeAll(async () => {
-    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    await runMigrations(db());
     await db().execute(sql`truncate rooms, players, join_attempts, answers, moves cascade`);
     await syncModePack(db(), "ladder", pack as unknown as PackItem[]);
   });

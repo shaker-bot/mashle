@@ -123,7 +123,8 @@ describe("herd game flow", () => {
   let db: typeof import("@/lib/db").db;
   beforeAll(async () => {
     ({ db } = await import("@/lib/db"));
-    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    const { runMigrations } = await import("@/lib/migrate");
+    await runMigrations(db());
     await db().execute(sql`truncate rooms, players, join_attempts, answers cascade`);
     const { syncModePack } = await import("@/lib/packs");
     await syncModePack(db(), "herd", PACK);

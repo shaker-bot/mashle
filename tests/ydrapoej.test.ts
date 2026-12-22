@@ -186,13 +186,14 @@ describe("the rules", () => {
 
 describe("rooms", async () => {
   const { db } = await import("@/lib/db");
+const { runMigrations } = await import("@/lib/migrate");
   const rooms = await import("@/lib/rooms");
   const y = await import("@/lib/ydrapoej/rooms");
   const { syncModePack } = await import("@/lib/packs");
   const { readToken } = await import("@/lib/auth");
 
   beforeAll(async () => {
-    await db().execute(sql.raw(readFileSync("db/schema.sql", "utf8")));
+    await runMigrations(db());
     await syncModePack(db(), "ydrapoej", boards.map((b) => ({ ...b })));
     await db().execute(sql`delete from used_items where mode = 'ydrapoej'`);
   });
