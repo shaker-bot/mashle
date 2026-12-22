@@ -1,16 +1,19 @@
+// The app's tables. db/schema.sql still creates them, so a change here has to be made there too.
 import { sql } from "drizzle-orm";
 import { type AnyPgColumn, bigserial, boolean, check, foreignKey, index, integer, jsonb, pgTable, primaryKey, text, timestamp, uniqueIndex, uuid } from "drizzle-orm/pg-core";
 import type { Mode, Phase } from "./game";
 import type { Settings } from "./ydrapoej/rooms";
 import type { GameState } from "./ydrapoej/game";
 
-/** The app's tables. db/schema.sql still creates them; these models have to match it. */
+/** Every mode a room can be in. Ydrapoej has its own rules, so it isn't one of the word games' modes. */
+export type AnyMode = Mode | "ydrapoej";
+
 const at = (name: string) => timestamp(name, { withTimezone: true });
 
 export const rooms = pgTable("rooms", {
   code: text().primaryKey(),
   passwordHash: text("password_hash").notNull(),
-  mode: text().$type<Mode>().notNull(),
+  mode: text().$type<AnyMode>().notNull(),
   totalRounds: integer("total_rounds").notNull(),
   phase: text().$type<Phase>().notNull().default("lobby"),
   currentRound: integer("current_round").notNull().default(0),
@@ -75,7 +78,7 @@ export const moves = pgTable("moves", {
 }, (t) => [roomFk("moves", t.roomCode), playerFk("moves", t.playerId), primaryKey({ name: "moves_pkey", columns: [t.roomCode, t.round, t.playerId, t.stage, t.seq] })]).enableRLS();
 
 export const packItems = pgTable("pack_items", {
-  mode: text().$type<Mode | "ydrapoej">().notNull(),
+  mode: text().$type<AnyMode>().notNull(),
   id: text().notNull(),
   data: jsonb().$type<Record<string, unknown>>().notNull(),
   active: boolean().notNull().default(true),
@@ -83,7 +86,7 @@ export const packItems = pgTable("pack_items", {
 }, (t) => [primaryKey({ name: "pack_items_pkey", columns: [t.mode, t.id] })]).enableRLS();
 
 export const usedItems = pgTable("used_items", {
-  mode: text().$type<Mode | "ydrapoej">().notNull(),
+  mode: text().$type<AnyMode>().notNull(),
   id: text().notNull(),
   usedAt: at("used_at").notNull().defaultNow(),
 }, (t) => [primaryKey({ name: "used_items_pkey", columns: [t.mode, t.id] })]).enableRLS();

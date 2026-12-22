@@ -1,6 +1,6 @@
 import { and, count, eq, sql } from "drizzle-orm";
-import type { Orm, Tx } from "./db";
-import { packItems, usedItems } from "./schema";
+import { now, type Db, type Tx } from "./db";
+import { packItems, usedItems, type AnyMode } from "./schema";
 import { AppError } from "./errors";
 import { MODES, type Mode } from "./game";
 import { engineFor } from "./modes";
@@ -9,14 +9,20 @@ import { shuffledSample } from "./modes/shared";
 const NO_CLUES = "No clues are loaded yet. Run npm run db:seed against this database.";
 
 /** Held until the transaction ends, so two games starting together can't be dealt the same question. */
-async function lockMode(tx: Tx, mode: Mode) {
+export async function lockMode(tx: Tx, mode: AnyMode) {
   await tx.execute(sql`select pg_advisory_xact_lock(7331004, hashtext(${mode}))`);
 }
 
 /** Forgets which of a mode's questions have been used. */
-export async function resetUsed(tx: Tx, mode: Mode) {
+export async function resetUsed(tx: Tx, mode: AnyMode) {
   await lockMode(tx, mode);
   await tx.delete(usedItems).where(eq(usedItems.mode, mode));
+}
+
+/** Records that these questions have been dealt. */
+export async function markUsed(tx: Tx, mode: AnyMode, ids: string[]) {
+  await tx.insert(usedItems).values(ids.map((id) => ({ mode, id })))
+    .onConflictDoUpdate({ target: [usedItems.mode, usedItems.id], set: { usedAt: now } });
 }
 
 /**
@@ -43,8 +49,7 @@ export async function dealItems(tx: Tx, mode: Mode, n: number): Promise<string[]
     from = pool.filter((i) => last.has(i.id) || fill.has(i.id));
   }
   const ids = plan(from, count);
-  await tx.insert(usedItems).values(ids.map((id) => ({ mode, id })))
-    .onConflictDoUpdate({ target: [usedItems.mode, usedItems.id], set: { usedAt: sql`now()` } });
+  await markUsed(tx, mode, ids);
   // Only a pack smaller than one game ever repeats a question within it.
   return Array.from({ length: n }, (_, i) => ids[i % ids.length]);
 }
@@ -55,7 +60,7 @@ export interface QuestionCount {
 }
 
 /** How many active questions each mode has, and how many of those are still unused. */
-export async function questionCounts(db: Orm): Promise<Record<Mode, QuestionCount>> {
+export async function questionCounts(db: Db): Promise<Record<Mode, QuestionCount>> {
   const rows = await db
     .select({ mode: packItems.mode, total: count(), unused: sql<number>`(count(*) filter (where ${usedItems.id} is null))::int` })
     .from(packItems)

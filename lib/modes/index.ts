@@ -33,8 +33,8 @@ const krillion: ModeEngine = {
 };
 
 const chainle: ModeEngine = {
-  pool: async (db) => {
-    const rows = await db.select({ id: packItems.id, clues: sql<string[]>`${packItems.data}->'clues'` }).from(packItems)
+  pool: async (conn) => {
+    const rows = await conn.select({ id: packItems.id, clues: sql<string[]>`${packItems.data}->'clues'` }).from(packItems)
       .where(and(eq(packItems.mode, "chainle"), eq(packItems.active, true)));
     return rows.map((r) => ({ id: r.id, group: kindOf(r) }));
   },

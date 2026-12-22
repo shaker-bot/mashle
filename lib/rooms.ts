@@ -1,8 +1,7 @@
 import { randomInt, randomUUID } from "node:crypto";
-import type postgres from "postgres";
-import { eq } from "drizzle-orm";
-import { db, orm } from "./db";
-import { rooms } from "./schema";
+import { and, asc, eq, gt, lt, not, sql } from "drizzle-orm";
+import { bump, db, now, type Tx } from "./db";
+import { joinAttempts, players, rooms, type AnyMode } from "./schema";
 import { hashPassword, issueToken, verifyPassword, type Session } from "./auth";
 import { questionCounts, resetUsed, type QuestionCount } from "./deal";
 import { AppError } from "./errors";
@@ -19,7 +18,7 @@ const ROOM_TTL_HOURS = 24;
 /** Ydrapoej shares rooms, passwords and seats with the word games, but has its own pages and rules (lib/ydrapoej). */
 export const YDRAPOEJ = "ydrapoej";
 type RoomKind = "words" | typeof YDRAPOEJ;
-const kindOfRoom = (mode: string): RoomKind => (mode === YDRAPOEJ ? YDRAPOEJ : "words");
+const kindOfRoom = (mode: AnyMode): RoomKind => (mode === YDRAPOEJ ? YDRAPOEJ : "words");
 
 export interface PublicPlayer {
   id: string;
@@ -93,9 +92,9 @@ export async function createRoom(input: CreateRoomInput) {
 /** Creates a room with its host in it. `setup` can add more rows in the same transaction. */
 export async function openRoom(
   input: Pick<CreateRoomInput, "name" | "password" | "createKey">,
-  mode: Mode | typeof YDRAPOEJ,
+  mode: AnyMode,
   rounds: number,
-  setup?: (tx: postgres.TransactionSql, code: string) => Promise<void>,
+  setup?: (tx: Tx, code: string) => Promise<void>,
 ) {
   const requiredKey = process.env.CREATE_ROOM_KEY;
   if (requiredKey && input.createKey !== requiredKey) throw new AppError(403, "That host key isn't right.");
@@ -103,23 +102,19 @@ export async function openRoom(
   const name = cleanName(input.name);
   const password = cleanPassword(input.password);
   const passwordHash = await hashPassword(password);
-  const sql = db();
 
   // Old rooms are cleared out here so the database never needs a cron job.
-  await sql`delete from rooms where updated_at < now() - make_interval(hours => ${ROOM_TTL_HOURS})`;
-  await sql`delete from join_attempts where at < now() - interval '1 day'`;
+  await db().delete(rooms).where(lt(rooms.updatedAt, sql`now() - make_interval(hours => ${ROOM_TTL_HOURS})`));
+  await db().delete(joinAttempts).where(lt(joinAttempts.at, sql`now() - interval '1 day'`));
 
   const playerId = randomUUID();
   for (let attempt = 0; attempt < 5; attempt++) {
     const code = newCode();
-    const created = await sql.begin(async (tx) => {
-      const rows = await tx`
-        insert into rooms (code, password_hash, mode, total_rounds, host_id)
-        values (${code}, ${passwordHash}, ${mode}, ${rounds}, ${playerId})
-        on conflict (code) do nothing
-        returning code`;
-      if (rows.length === 0) return false;
-      await tx`insert into players (id, room_code, name) values (${playerId}, ${code}, ${name})`;
+    const created = await db().transaction(async (tx) => {
+      const added = await tx.insert(rooms).values({ code, passwordHash, mode, totalRounds: rounds, hostId: playerId })
+        .onConflictDoNothing({ target: rooms.code }).returning({ code: rooms.code });
+      if (added.length === 0) return false;
+      await tx.insert(players).values({ id: playerId, roomCode: code, name });
       await setup?.(tx, code);
       return true;
     });
@@ -132,179 +127,162 @@ export async function joinRoom(rawCode: string, input: { name: unknown; password
   const code = normalizeCode(rawCode);
   const name = cleanName(input.name);
   const password = typeof input.password === "string" ? input.password : "";
-  const sql = db();
 
-  const [{ failures }] = await sql<{ failures: number }[]>`
-    select count(*)::int as failures from join_attempts
-    where room_code = ${code} and not ok
-      and at > now() - make_interval(mins => ${FAILED_JOIN_WINDOW_MIN})`;
+  const failures = await db().$count(joinAttempts, and(
+    eq(joinAttempts.roomCode, code), not(joinAttempts.ok), gt(joinAttempts.at, sql`now() - make_interval(mins => ${FAILED_JOIN_WINDOW_MIN})`),
+  ));
   if (failures >= MAX_FAILED_JOINS)
     throw new AppError(429, "Too many wrong passwords for this room. Wait a few minutes and try again.");
 
-  const [room] = await sql<{ password_hash: string; phase: Phase; mode: string }[]>`
-    select password_hash, phase, mode from rooms where code = ${code}`;
+  const [room] = await db().select({ passwordHash: rooms.passwordHash, phase: rooms.phase, mode: rooms.mode }).from(rooms).where(eq(rooms.code, code));
   // Same message for a missing room and a wrong password, so codes can't be probed.
-  const ok = room ? await verifyPassword(password, room.password_hash) : false;
-  await sql`insert into join_attempts (room_code, ok) values (${code}, ${ok})`;
+  const ok = room ? await verifyPassword(password, room.passwordHash) : false;
+  await db().insert(joinAttempts).values({ roomCode: code, ok });
   if (!room || !ok) throw new AppError(401, "That room code and password don't match.");
 
   const kind = kindOfRoom(room.mode);
 
   // Rejoining with the same name (new device, cleared browser) takes back that seat.
-  const [existing] = await sql<{ id: string }[]>`
-    select id from players where room_code = ${code} and lower(name) = lower(${name})`;
+  const [existing] = await db().select({ id: players.id }).from(players)
+    .where(and(eq(players.roomCode, code), eq(sql`lower(${players.name})`, sql`lower(${name})`)));
   if (existing) {
-    await sql`update players set last_seen = now() where id = ${existing.id}`;
+    await db().update(players).set({ lastSeen: now }).where(eq(players.id, existing.id));
     return { code, kind, playerId: existing.id, token: issueToken({ room: code, player: existing.id }) };
   }
 
   if (room.phase !== "lobby") throw new AppError(409, "This game has already started. Ask the host to start a new room.");
 
   const playerId = randomUUID();
-  const inserted = await sql.begin(async (tx) => {
-    await tx`select code from rooms where code = ${code} for update`;
-    const [{ n }] = await tx<{ n: number }[]>`select count(*)::int as n from players where room_code = ${code}`;
-    if (n >= MAX_PLAYERS) return false;
-    await tx`insert into players (id, room_code, name) values (${playerId}, ${code}, ${name})`;
-    await tx`update rooms set version = version + 1, updated_at = now() where code = ${code}`;
+  const inserted = await db().transaction(async (tx) => {
+    await tx.select({ code: rooms.code }).from(rooms).where(eq(rooms.code, code)).for("update");
+    if ((await tx.$count(players, eq(players.roomCode, code))) >= MAX_PLAYERS) return false;
+    await tx.insert(players).values({ id: playerId, roomCode: code, name });
+    await tx.update(rooms).set(bump).where(eq(rooms.code, code));
     return true;
   });
   if (!inserted) throw new AppError(409, `This room is full (${MAX_PLAYERS} players).`);
   return { code, kind, playerId, token: issueToken({ room: code, player: playerId }) };
 }
 
-interface RoomRow {
-  code: string;
-  mode: Mode;
-  total_rounds: number;
-  phase: Phase;
-  current_round: number;
-  phase_ends_at: Date | null;
-  host_id: string;
-  version: number;
-  plan: string[] | null;
-  stage: number;
-}
-
 /** Checks that this player is in the room, and that it's the kind of room the caller is for. */
 export async function requireMember(session: Session | null, rawCode: string, kind: RoomKind | "any" = "words") {
   const code = normalizeCode(rawCode);
   if (!session || session.room !== code) throw new AppError(401, "Join this room first.");
-  const sql = db();
-  const [room] = await sql<RoomRow[]>`
-    select code, mode, total_rounds, phase, current_round, phase_ends_at, host_id, version, plan, stage
-    from rooms where code = ${code}`;
+  const [room] = await db().select().from(rooms).where(eq(rooms.code, code));
   if (!room) throw new AppError(404, "This room has closed.");
   if (kind !== "any" && kindOfRoom(room.mode) !== kind) throw new AppError(421, "This room is playing a different game.");
-  const [me] = await sql<{ id: string }[]>`
-    select id from players where id = ${session.player} and room_code = ${code}`;
+  const [me] = await db().select({ id: players.id }).from(players).where(and(eq(players.id, session.player), eq(players.roomCode, code)));
   if (!me) throw new AppError(401, "You're no longer in this room. Join again.");
-  return { sql, room, playerId: me.id, isHost: room.host_id === me.id };
+  return { room, playerId: me.id, isHost: room.hostId === me.id };
+}
+
+/** requireMember for the word games, whose rooms always have one of their modes. */
+async function requireWordsMember(session: Session | null, rawCode: string) {
+  const { room, ...rest } = await requireMember(session, rawCode);
+  return { ...rest, room: { ...room, mode: room.mode as Mode } };
 }
 
 export async function getRoomState(session: Session | null, rawCode: string): Promise<RoomState> {
   await advanceIfDue(normalizeCode(rawCode));
-  const { sql, room, playerId, isHost } = await requireMember(session, rawCode);
-  await sql`update players set last_seen = now() where id = ${playerId}`;
-  const players = await sql<{ id: string; name: string; score: number; online: boolean }[]>`
-    select id, name, score, (last_seen > now() - interval '8 seconds') as online
-    from players where room_code = ${room.code}
-    order by joined_at`;
-  const [{ now }] = await sql<{ now: Date }[]>`select now()`;
-  const views = await roundViews(room.code, room.mode, room.phase, room.current_round, room.plan, playerId, room.stage);
+  const { room, playerId, isHost } = await requireWordsMember(session, rawCode);
+  await db().update(players).set({ lastSeen: now }).where(eq(players.id, playerId));
+  const seats = await db().select({
+    id: players.id, name: players.name, score: players.score,
+    online: sql<boolean>`${players.lastSeen} > now() - interval '8 seconds'`,
+    now: now.mapWith(players.lastSeen),
+  }).from(players).where(eq(players.roomCode, room.code)).orderBy(asc(players.joinedAt));
+  const views = await roundViews(room.code, room.mode, room.phase, room.currentRound, room.plan, playerId, room.stage);
   return {
     code: room.code,
     mode: room.mode,
-    totalRounds: room.total_rounds,
+    totalRounds: room.totalRounds,
     phase: room.phase,
-    currentRound: room.current_round,
-    phaseEndsAt: room.phase_ends_at ? room.phase_ends_at.toISOString() : null,
+    currentRound: room.currentRound,
+    phaseEndsAt: room.phaseEndsAt ? room.phaseEndsAt.toISOString() : null,
     version: room.version,
-    serverNow: now.toISOString(),
-    players: players.map((p) => ({ ...p, isHost: p.id === room.host_id })),
+    serverNow: (seats[0]?.now ?? new Date()).toISOString(),
+    players: seats.map(({ now: _, ...p }) => ({ ...p, isHost: p.id === room.hostId })),
     you: { id: playerId, isHost },
     ...views,
   };
 }
 
 export async function updateSettings(session: Session | null, rawCode: string, input: { mode?: unknown; rounds?: unknown }) {
-  const { sql, room, isHost } = await requireMember(session, rawCode);
+  const { room, isHost } = await requireWordsMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can change the settings.");
   if (room.phase !== "lobby") throw new AppError(409, "Settings are locked once the game starts.");
   const mode = input.mode === undefined ? room.mode : cleanMode(input.mode);
-  const rounds = input.rounds === undefined ? room.total_rounds : cleanRounds(input.rounds);
-  await sql`
-    update rooms set mode = ${mode}, total_rounds = ${rounds}, version = version + 1, updated_at = now()
-    where code = ${room.code}`;
+  const rounds = input.rounds === undefined ? room.totalRounds : cleanRounds(input.rounds);
+  await db().update(rooms).set({ mode, totalRounds: rounds, ...bump }).where(eq(rooms.code, room.code));
 }
 
 export async function startGame(session: Session | null, rawCode: string) {
-  const { sql, room, isHost } = await requireMember(session, rawCode);
+  const { room, isHost } = await requireWordsMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can start the game.");
-  await orm().transaction(async (tx) => {
+  await db().transaction(async (tx) => {
     const [locked] = await tx.select().from(rooms).where(eq(rooms.code, room.code)).for("update");
     if (locked.phase !== "lobby") throw new AppError(409, "The game has already started.");
-    await beginGame(tx, room.code, locked.mode, locked.totalRounds);
+    await beginGame(tx, room.code, locked.mode as Mode, locked.totalRounds);
   });
 }
 
 /** How many of the room's mode's questions haven't come up yet, across every room on the site. */
 export async function questionsLeft(session: Session | null, rawCode: string): Promise<QuestionCount> {
-  const { sql, room } = await requireMember(session, rawCode);
-  return (await questionCounts(orm()))[room.mode];
+  const { room } = await requireWordsMember(session, rawCode);
+  return (await questionCounts(db()))[room.mode];
 }
 
 /** Makes every question of the room's mode available again, for every room on the site. */
 export async function resetQuestions(session: Session | null, rawCode: string) {
-  const { sql, room, isHost } = await requireMember(session, rawCode);
+  const { room, isHost } = await requireWordsMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can reset the questions.");
   if (room.phase !== "lobby") throw new AppError(409, "Go back to the lobby to reset the questions.");
-  await orm().transaction((tx) => resetUsed(tx, room.mode));
+  await db().transaction((tx) => resetUsed(tx, room.mode));
 }
 
 export async function answer(session: Session | null, rawCode: string, input: { round?: unknown; answer?: unknown }) {
-  const { room, playerId } = await requireMember(session, rawCode);
+  const { room, playerId } = await requireWordsMember(session, rawCode);
   await submitAnswer(room.code, room.mode, playerId, input.round, input.answer);
 }
 
 export async function move(session: Session | null, rawCode: string, input: { round?: unknown; stage?: unknown; input?: unknown }) {
-  const { room, playerId } = await requireMember(session, rawCode);
+  const { room, playerId } = await requireWordsMember(session, rawCode);
   return makeMove(room.code, room.mode, playerId, input.round, input.stage, input.input);
 }
 
 export async function nextRound(session: Session | null, rawCode: string) {
-  const { room, isHost } = await requireMember(session, rawCode);
+  const { room, isHost } = await requireWordsMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can skip ahead.");
   await skipReveal(room.code);
 }
 
 export async function returnToLobby(session: Session | null, rawCode: string) {
-  const { room, isHost } = await requireMember(session, rawCode);
+  const { room, isHost } = await requireWordsMember(session, rawCode);
   if (!isHost) throw new AppError(403, "Only the host can do that.");
   if (room.phase !== "finished") throw new AppError(409, "Finish the game first.");
   await backToLobby(room.code);
 }
 
 export async function leaveRoom(session: Session | null, rawCode: string) {
-  const { sql, room, playerId, isHost } = await requireMember(session, rawCode, "any");
-  await sql.begin(async (tx) => {
-    await tx`delete from players where id = ${playerId}`;
+  const { room, playerId, isHost } = await requireMember(session, rawCode, "any");
+  await db().transaction(async (tx) => {
+    await tx.delete(players).where(eq(players.id, playerId));
+    const thisRoom = eq(rooms.code, room.code);
     if (isHost) {
       // Hand the room to whoever joined next; close it if nobody is left.
-      const [next] = await tx<{ id: string }[]>`
-        select id from players where room_code = ${room.code} order by joined_at limit 1`;
-      if (next) await tx`update rooms set host_id = ${next.id}, version = version + 1, updated_at = now() where code = ${room.code}`;
-      else await tx`delete from rooms where code = ${room.code}`;
+      const [next] = await tx.select({ id: players.id }).from(players).where(eq(players.roomCode, room.code)).orderBy(asc(players.joinedAt)).limit(1);
+      if (next) await tx.update(rooms).set({ hostId: next.id, ...bump }).where(thisRoom);
+      else await tx.delete(rooms).where(thisRoom);
     } else {
-      await tx`update rooms set version = version + 1, updated_at = now() where code = ${room.code}`;
+      await tx.update(rooms).set(bump).where(thisRoom);
     }
   });
 }
 
 export async function kickPlayer(session: Session | null, rawCode: string, targetId: unknown) {
-  const { sql, room, playerId, isHost } = await requireMember(session, rawCode, "any");
+  const { room, playerId, isHost } = await requireMember(session, rawCode, "any");
   if (!isHost) throw new AppError(403, "Only the host can remove players.");
   if (typeof targetId !== "string" || !/^[0-9a-f-]{36}$/i.test(targetId) || targetId === playerId) throw new AppError(400, "Pick another player to remove.");
-  await sql`delete from players where id = ${targetId} and room_code = ${room.code}`;
-  await sql`update rooms set version = version + 1, updated_at = now() where code = ${room.code}`;
+  await db().delete(players).where(and(eq(players.id, targetId), eq(players.roomCode, room.code)));
+  await db().update(rooms).set(bump).where(eq(rooms.code, room.code));
 }

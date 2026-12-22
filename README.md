@@ -55,6 +55,8 @@ Any Postgres works (Neon from the Vercel marketplace is fine too).
   (8 failures in 10 minutes locks joining for a while), and a missing room returns the same error as a wrong password.
 - Players get a signed session token (HMAC with `SESSION_SECRET`), kept in the browser. Rejoining with the same name
   and the room password takes back the same seat.
+- The database code uses [Drizzle](https://orm.drizzle.team). `lib/schema.ts` describes every table. `db/schema.sql` still creates
+  them, so a table change goes in both files.
 - Clients poll room state about once a second, which is plenty for 10 players and needs no websocket service.
 - Rooms idle for 24 hours are deleted the next time someone creates a room.
 

@@ -1,7 +1,9 @@
-import { db, ensureSchema, orm } from "@/lib/db";
+import { and, eq } from "drizzle-orm";
+import { db, ensureSchema } from "@/lib/db";
 import { questionCounts } from "@/lib/deal";
-import { setupHint } from "@/lib/errors";
+import { originalError, setupHint } from "@/lib/errors";
 import { YDRAPOEJ } from "@/lib/rooms";
+import { packItems } from "@/lib/schema";
 import { MODES, MODE_NAMES, type Mode } from "@/lib/game";
 
 export const dynamic = "force-dynamic";
@@ -25,14 +27,14 @@ const noStore = { "cache-control": "no-store" };
 export async function GET() {
   try {
     await ensureSchema();
-    const counts = await questionCounts(orm());
+    const counts = await questionCounts(db());
     const modes = Object.fromEntries(
       MODES.map((m) => {
         const { total: available, unused } = counts[m];
         return [m, { name: MODE_NAMES[m], ready: available > 0, available, unused, of: ITEM_KIND[m] }];
       }),
     );
-    const [{ boards }] = await db()<{ boards: number }[]>`select count(*)::int as boards from pack_items where mode = ${YDRAPOEJ} and active`;
+    const boards = await db().$count(packItems, and(eq(packItems.mode, YDRAPOEJ), eq(packItems.active, true)));
     const empty = MODES.filter((m) => !counts[m].total).map((m) => MODE_NAMES[m]);
     if (!boards) empty.push("Ydrapoej");
     const body = {
@@ -44,7 +46,7 @@ export async function GET() {
     };
     return Response.json(body, { status: empty.length ? 503 : 200, headers: noStore });
   } catch (e) {
-    console.error(e);
+    console.error(originalError(e));
     return Response.json({ ok: false, problem: setupHint(e) ?? "Unknown database error. See the server logs." }, { status: 503, headers: noStore });
   }
 }

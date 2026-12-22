@@ -4,10 +4,13 @@
 // With --if-configured it skips quietly when DATABASE_URL isn't set, and on Vercel it only runs for
 // production builds, so a preview build of a branch can't overwrite the live clues.
 import { readdirSync, readFileSync } from "node:fs";
+import { sql } from "drizzle-orm";
+import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import { parseKrillionPack } from "../lib/modes/krillion-pack.ts";
 import { parseBoards } from "../lib/ydrapoej/pack.ts";
-import { dropOldTables, syncModePack, type PackItem } from "../lib/packs.ts";
+import { syncModePack, type PackItem } from "../lib/packs.ts";
+import type { AnyMode } from "../lib/schema.ts";
 
 const optional = process.argv.includes("--if-configured");
 const url = process.env.DATABASE_URL;
@@ -28,7 +31,7 @@ const read = (p: string) => readFileSync(new URL(`../${p}`, import.meta.url), "u
 const json = (p: string) => JSON.parse(read(p)) as PackItem[];
 
 /** Where each mode's content comes from. */
-const PACKS: Record<string, () => PackItem[]> = {
+const PACKS: Record<AnyMode, () => PackItem[]> = {
   krillion: () => parseKrillionPack(read("data/krillion.txt")).map((c) => ({ ...c })),
   chainle: () => json("data/chainle.json"),
   hotcold: () => json("data/packs/hotcold.json"),
@@ -42,15 +45,13 @@ const PACKS: Record<string, () => PackItem[]> = {
       .flatMap((f) => parseBoards(read(`data/ydrapoej/${f}`)).map((b) => ({ ...b }))),
 };
 
-const sql = postgres(url, { prepare: false, max: 1, onnotice: () => {} });
+const db = drizzle(postgres(url, { prepare: false, max: 1, onnotice: () => {} }));
 try {
-  await sql.unsafe(read("db/schema.sql"));
-  for (const [mode, load] of Object.entries(PACKS)) {
-    const c = await syncModePack(sql, mode, load());
+  await db.execute(sql.raw(read("db/schema.sql")));
+  for (const [mode, load] of Object.entries(PACKS) as [AnyMode, () => PackItem[]][]) {
+    const c = await syncModePack(db, mode, load());
     console.log(`${mode}: ${c.total} in pack, ${c.changed} added or updated, ${c.deactivated} retired`);
   }
-  const dropped = await dropOldTables(sql);
-  if (dropped.length) console.log(`Dropped ${dropped.join(" and ")}: their questions are all in pack_items`);
 } finally {
-  await sql.end();
+  await db.$client.end();
 }
