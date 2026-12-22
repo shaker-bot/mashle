@@ -1,54 +1,55 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import type { ChainlePuzzle } from "@/lib/modes/chainle";
-import type { KrillionClue } from "@/lib/modes/krillion";
+import type { PackItem } from "@/lib/packs";
 
 process.env.DATABASE_URL ??= "postgres://mashle:mashle@localhost:5432/mashle";
 
 const { db } = await import("@/lib/db");
-const { syncPacks } = await import("@/lib/packs");
+const { copyOldTables, syncModePack } = await import("@/lib/packs");
 const { dealItems } = await import("@/lib/deal");
 const { engineFor } = await import("@/lib/modes");
 
-const k = (id: string, clue = id): KrillionClue => ({ id, clue, answers: { "1": ["apple|apples"], "2": ["plum"] } });
-const c = (id: string, clues: string[]): ChainlePuzzle => ({ id, clues, best: "x", answers: { x: 1000, y: 500 } });
+const k = (id: string, clue = id): PackItem => ({ id, clue, answers: { "1": ["apple|apples"], "2": ["plum"] } });
+const c = (id: string, clues: string[]): PackItem => ({ id, clues, best: "x", answers: { x: 1000, y: 500 } });
+const rowsOf = (mode: string) => db()`select id, data, active from pack_items where mode = ${mode} order by id`;
 
 beforeAll(async () => {
   await db().unsafe(readFileSync("db/schema.sql", "utf8"));
-  await db()`truncate krillion_clues, chainle_puzzles`;
+  await db()`truncate pack_items, used_items`;
 });
 afterAll(async () => {
+  await db()`drop table if exists krillion_clues, chainle_puzzles`;
+  await db()`truncate pack_items, used_items`;
   await db().end();
 });
 
-describe("clue tables", () => {
+describe("question table", () => {
   it("inserts, skips unchanged rows, and retires removed ones", async () => {
-    let r = await syncPacks(db(), [k("a"), k("b")], [c("p", ["one", "two"]), c("q", ["solo"])]);
-    expect(r.krillion).toEqual({ changed: 2, deactivated: 0, total: 2 });
-    expect(r.chainle).toEqual({ changed: 2, deactivated: 0, total: 2 });
+    expect(await syncModePack(db(), "krillion", [k("a"), k("b")])).toEqual({ changed: 2, deactivated: 0, total: 2 });
+    expect((await syncModePack(db(), "krillion", [k("a"), k("b")])).changed).toBe(0);
 
-    r = await syncPacks(db(), [k("a"), k("b")], [c("p", ["one", "two"]), c("q", ["solo"])]);
-    expect([r.krillion.changed, r.chainle.changed]).toEqual([0, 0]);
+    expect(await syncModePack(db(), "krillion", [k("a", "A changed")])).toEqual({ changed: 1, deactivated: 1, total: 1 });
+    expect((await rowsOf("krillion")).map((x) => [x.id, x.data.clue, x.active])).toEqual([["a", "A changed", true], ["b", "b", false]]);
 
-    r = await syncPacks(db(), [k("a", "A changed")], [c("p", ["one", "two"]), c("q", ["solo"])]);
-    expect(r.krillion).toEqual({ changed: 1, deactivated: 1, total: 1 });
-    const rows = await db()`select id, clue, active from krillion_clues order by id`;
-    expect(rows.map((x) => [x.id, x.clue, x.active])).toEqual([["a", "A changed", true], ["b", "b", false]]);
-
-    r = await syncPacks(db(), [k("a", "A changed"), k("b")], [c("p", ["one", "two"]), c("q", ["solo"])]);
-    expect(r.krillion.changed).toBe(1);
-    expect((await db()`select count(*)::int as n from krillion_clues where active`)[0].n).toBe(2);
+    expect((await syncModePack(db(), "krillion", [k("a", "A changed"), k("b")])).changed).toBe(1);
+    expect((await rowsOf("krillion")).every((x) => x.active)).toBe(true);
   });
 
-  it("stores the Chainle round kind and answers as given", async () => {
-    await syncPacks(db(), [k("a")], [c("p", ["one", "two"]), c("q", ["solo"]), c("t", ["a", "b", "c"])]);
-    const rows = await db()`select id, kind, clues, answers from chainle_puzzles order by id`;
-    expect(rows.map((x) => [x.id, x.kind])).toEqual([["p", "bridge2"], ["q", "closest"], ["t", "bridge3"]]);
-    expect(rows[0].clues).toEqual(["one", "two"]);
-    expect(rows[0].answers).toEqual({ x: 1000, y: 500 });
+  it("keeps modes apart, even with the same id", async () => {
+    await syncModePack(db(), "chainle", [c("a", ["one", "two"])]);
+    await syncModePack(db(), "chainle", []);
+    expect((await rowsOf("krillion")).filter((x) => x.active)).toHaveLength(2);
   });
 
-  it("plays from the tables, including retired items a game already picked", async () => {
+  it("groups Chainle puzzles by how many clues they have", async () => {
+    await syncModePack(db(), "chainle", [c("p", ["one", "two"]), c("q", ["solo"]), c("t", ["a", "b", "c"])]);
+    const pool = await engineFor("chainle")!.pool(db());
+    expect(Object.fromEntries(pool.map((i) => [i.id, i.group]))).toEqual({ p: "bridge2", q: "closest", t: "bridge3" });
+    expect(await engineFor("chainle")!.prompt("p")).toMatchObject({ clues: ["one", "two"], kind: "bridge2" });
+  });
+
+  it("plays retired items a game already picked", async () => {
+    await syncModePack(db(), "krillion", [k("a")]);
     const engine = engineFor("krillion")!;
     expect(await db().begin((tx) => dealItems(tx, "krillion", 3))).toEqual(["a", "a", "a"]);
     const scored = await engine.score("b", [{ playerId: "p1", raw: "apples" }]);
@@ -57,7 +58,28 @@ describe("clue tables", () => {
   });
 
   it("explains an empty database", async () => {
-    await db()`truncate krillion_clues`;
+    await db()`delete from pack_items where mode = 'krillion'`;
     await expect(db().begin((tx) => dealItems(tx, "krillion", 6))).rejects.toThrow(/db:seed/);
+  });
+});
+
+describe("the old Krillion and Chainle tables", () => {
+  it("does nothing when they don't exist", async () => {
+    await db()`drop table if exists krillion_clues, chainle_puzzles`;
+    expect(await copyOldTables(db())).toBe(0);
+  });
+
+  it("copies questions that are only there, as retired, and leaves the rest alone", async () => {
+    await db()`create table krillion_clues (id text primary key, clue text not null, answers jsonb not null, active boolean not null default true)`;
+    await db()`create table chainle_puzzles (id text primary key, clues text[] not null, best text not null, answers jsonb not null, active boolean not null default true)`;
+    await db()`insert into krillion_clues (id, clue, answers) values ('a', 'Old wording', '{}'), ('gone-k', 'Gone', '{"1": ["fig"]}')`;
+    await db()`insert into chainle_puzzles (id, clues, best, answers) values ('gone-c', '{red,blue}', 'x', '{"x": 1000}')`;
+    await syncModePack(db(), "krillion", [k("a")]);
+
+    expect(await copyOldTables(db())).toBe(2);
+    expect(await copyOldTables(db())).toBe(0);
+    expect((await rowsOf("krillion")).map((x) => [x.id, x.data.clue, x.active])).toEqual([["a", "a", true], ["gone-k", "Gone", false]]);
+    expect((await engineFor("krillion")!.score("gone-k", [{ playerId: "p", raw: "fig" }]))[0].points).toBe(10);
+    expect((await engineFor("chainle")!.score("gone-c", [{ playerId: "p", raw: "x" }]))[0].points).toBe(1000);
   });
 });

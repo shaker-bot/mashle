@@ -46,27 +46,8 @@ create table if not exists answers (
   primary key (room_code, round, player_id)
 );
 
--- Step 4: clue banks. The files in data/ are the master copy; `npm run db:seed` (run by `npm run build`)
--- copies them in. Rows removed from the files are kept but marked inactive, so games in progress still work.
-create table if not exists krillion_clues (
-  id          text primary key,
-  clue        text not null,
-  answers     jsonb not null,   -- {"1": ["apple", "tv|television"], ..., "5": [...]}
-  active      boolean not null default true,
-  updated_at  timestamptz not null default now()
-);
-
-create table if not exists chainle_puzzles (
-  id          text primary key,
-  clues       text[] not null check (cardinality(clues) between 1 and 3),
-  kind        text generated always as (
-                case cardinality(clues) when 1 then 'closest' when 2 then 'bridge2' else 'bridge3' end
-              ) stored,
-  best        text not null,
-  answers     jsonb not null,   -- {"word": points 0-1000, ...}, precomputed by scripts/build_chainle.py
-  active      boolean not null default true,
-  updated_at  timestamptz not null default now()
-);
+-- Step 4 put Krillion and Chainle content in tables of their own (krillion_clues, chainle_puzzles). It now lives in
+-- pack_items with every other mode's (step 5). Databases from before that still have the old tables, unused.
 
 -- Step 5: more modes, rounds with more than one stage (a vote), and moves made during a round.
 -- Only rewrites the mode check when it's out of date, so a cold start doesn't lock the rooms table.
@@ -95,7 +76,9 @@ create table if not exists moves (
   primary key (room_code, round, player_id, stage, seq)
 );
 
--- Content for the newer modes, one row per puzzle, prompt or word, copied in from data/packs/<mode>.json.
+-- Every mode's content, one row per clue, puzzle, prompt or word. The files in data/ are the master copy; `npm run
+-- db:seed` (run by `npm run build`) copies them in. Rows removed from the files are kept but marked inactive, so games
+-- in progress still work.
 -- Rows whose id starts with "_" hold shared data for a mode (such as a word list) and are never dealt as rounds.
 create table if not exists pack_items (
   mode        text not null,
@@ -122,8 +105,6 @@ alter table rooms enable row level security;
 alter table players enable row level security;
 alter table join_attempts enable row level security;
 alter table answers enable row level security;
-alter table krillion_clues enable row level security;
-alter table chainle_puzzles enable row level security;
 alter table moves enable row level security;
 alter table pack_items enable row level security;
 alter table used_items enable row level security;
