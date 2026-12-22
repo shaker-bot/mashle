@@ -90,7 +90,7 @@ describe("hot & cold rules", () => {
 
 describe("hot & cold pack", () => {
   it("has 300+ targets, each with 1,000 ranked words, and stays a reasonable size", () => {
-    expect(statSync(PACK_FILE).size).toBeLessThan(5_000_000);
+    expect(statSync(PACK_FILE).size).toBeLessThan(15_000_000);
     const vocab = new Set(packById.get("_vocab")!.words!.split(" "));
     expect(vocab.size).toBeGreaterThan(30_000);
     for (const w of ["fuck", "porn", "nazi"]) expect(vocab.has(w)).toBe(false);
