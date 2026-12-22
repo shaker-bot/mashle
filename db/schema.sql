@@ -106,6 +106,15 @@ create table if not exists pack_items (
   primary key (mode, id)
 );
 
+-- Step 6: questions already dealt, so none comes back until its mode has used them all (see lib/deal.ts).
+-- Kept apart from the content tables so that re-seeding them never touches it.
+create table if not exists used_items (
+  mode        text not null,
+  id          text not null,
+  used_at     timestamptz not null default now(),
+  primary key (mode, id)
+);
+
 -- Supabase serves the public schema through its web API to anyone holding the project's anon key.
 -- With row-level security on and no policies, that API sees nothing; the app connects as the table
 -- owner, which isn't affected.
@@ -117,3 +126,4 @@ alter table krillion_clues enable row level security;
 alter table chainle_puzzles enable row level security;
 alter table moves enable row level security;
 alter table pack_items enable row level security;
+alter table used_items enable row level security;

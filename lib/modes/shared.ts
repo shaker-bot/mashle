@@ -1,6 +1,6 @@
 import { randomInt } from "node:crypto";
+import type postgres from "postgres";
 import { db } from "../db";
-import { AppError } from "../errors";
 import type { Mode } from "../game";
 
 /** A guess, check or vote a player made during a round (see the moves table). */
@@ -59,10 +59,22 @@ export interface ViewContext {
   everyone: Submission[];
 }
 
+/** A question that can be dealt as a round. */
+export interface PoolItem {
+  id: string;
+  /** The mode's own grouping (Chainle's round kind, a ladder's level, a Hot & Cold category), for `plan`. */
+  group?: string;
+}
+
 /** What the server needs from each game mode. Prompts, views and reveals go to the browser as-is. */
 export interface ModeEngine {
-  /** Picks n item ids for a game, one per round. */
-  pick(n: number): Promise<string[]>;
+  /** Every active question. Must read through `sql`, since dealing calls this inside its transaction. */
+  pool(sql: postgres.Sql | postgres.TransactionSql): Promise<PoolItem[]>;
+  /**
+   * Optional: picks n of the given questions (at least n, all different) and puts them in playing order.
+   * It must always return n, even when the groups it would like are used up. Default: a random sample.
+   */
+  plan?(items: PoolItem[], n: number): string[];
   /** What every player sees during the round. Must not give the answer away. */
   prompt(itemId: string): Promise<Record<string, unknown>>;
   score(itemId: string, subs: Submission[]): Promise<Scored[]>;
@@ -73,15 +85,26 @@ export interface ModeEngine {
   view?(itemId: string, ctx: ViewContext): Promise<Record<string, unknown>>;
 }
 
+/** Up to n of the items, in random order. */
 export function shuffledSample<T>(items: T[], n: number): T[] {
   const a = [...items];
   for (let i = a.length - 1; i > 0; i--) {
     const j = randomInt(i + 1);
     [a[i], a[j]] = [a[j], a[i]];
   }
-  const out: T[] = [];
-  while (out.length < n && a.length) out.push(a[out.length % a.length]);
-  return out;
+  return a.slice(0, Math.max(0, n));
+}
+
+/**
+ * One question per entry in `mix` (a list of groups, in playing order). When a group runs short, questions from the
+ * other groups take its place, so every question gets used before any repeats.
+ */
+export function pickMix(items: PoolItem[], mix: string[]): string[] {
+  const order = [...new Set(mix)];
+  const picked = order.flatMap((g) => shuffledSample(items.filter((i) => i.group === g), mix.filter((m) => m === g).length));
+  const rest = items.filter((i) => !picked.includes(i));
+  picked.push(...shuffledSample(rest, mix.length - picked.length));
+  return picked.sort((a, b) => order.indexOf(a.group ?? "") - order.indexOf(b.group ?? "")).map((i) => i.id);
 }
 
 /** Content lives in the database (see lib/packs.ts); each server instance caches the items it has used. */
@@ -99,14 +122,14 @@ export function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
   return item;
 }
 
-export const NO_CLUES = "No clues are loaded yet. Run npm run db:seed against this database.";
-
-/** Ids of the active items in a mode's pack that can be dealt as rounds (ids starting with "_" are shared data). */
-export async function packIds(mode: Mode): Promise<string[]> {
-  const rows = await db()<{ id: string }[]>`
-    select id from pack_items where mode = ${mode} and active and left(id, 1) <> '_'`;
-  if (rows.length === 0) throw new AppError(503, NO_CLUES);
-  return rows.map((r) => r.id);
+/**
+ * The active items in a mode's pack that can be dealt as rounds (ids starting with "_" are shared data).
+ * `groupField` names the field of the item to use as its group.
+ */
+export function packPool(mode: Mode, groupField = ""): ModeEngine["pool"] {
+  return async (sql) => sql<PoolItem[]>`
+    select id, coalesce(data->>${groupField}, '') as "group" from pack_items
+    where mode = ${mode} and active and left(id, 1) <> '_'`;
 }
 
 /** One item from a mode's pack (the object from data/packs/<mode>.json). Inactive items are still served. */

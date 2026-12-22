@@ -1,4 +1,3 @@
-import { db } from "../db";
 import { AppError } from "../errors";
 import {
   judgeGuess,
@@ -10,7 +9,7 @@ import {
   type Target,
   type Vocab,
 } from "./hotcold-core";
-import { cached, NO_CLUES, packItem, shuffledSample, type ModeEngine, type Move } from "./shared";
+import { cached, packItem, packPool, shuffledSample, type ModeEngine, type Move } from "./shared";
 
 const HARD = /^(An action|A describing word)/;
 
@@ -58,13 +57,8 @@ function guessesOf(moves: Move[] | undefined): ShownGuess[] {
 }
 
 export const engine: ModeEngine = {
-  pick: async (n) => {
-    const rows = await db()<{ id: string; category: string }[]>`
-      select id, coalesce(data->>'category', '') as category from pack_items
-      where mode = 'hotcold' and active and left(id, 1) <> '_'`;
-    if (rows.length === 0) throw new AppError(503, NO_CLUES);
-    return planRounds(rows, n);
-  },
+  pool: packPool("hotcold", "category"),
+  plan: (items, n) => planRounds(items.map((i) => ({ id: i.id, category: i.group ?? "" })), n),
 
   prompt: async (id) => ({ category: (await target(id)).category, guesses: MAX_GUESSES }),
 

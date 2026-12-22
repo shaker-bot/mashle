@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ModePicker } from "./ModePicker";
+import { QuestionsLeft } from "./QuestionsLeft";
 import { RoundsStepper } from "./RoundsStepper";
 import { Rules } from "./Rules";
 import { Avatar } from "./Avatar";
@@ -76,6 +77,7 @@ export function Lobby({ state, token, refresh, onLeft }: { state: RoomState; tok
                 <span className="label">Rounds</span>
                 <RoundsStepper value={state.totalRounds} disabled={!host || busy} onChange={(n) => act("settings", { rounds: n })} />
               </div>
+              {host && <QuestionsLeft key={state.mode} code={state.code} mode={state.mode} token={token} />}
             </div>
           </section>
         </div>

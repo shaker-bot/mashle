@@ -1,4 +1,3 @@
-import { db } from "../db";
 import { AppError } from "../errors";
 import { meta } from "./ladder.meta";
 import {
@@ -11,7 +10,7 @@ import {
   UNDO,
   type LadderPuzzle,
 } from "./ladder-core";
-import { cached, NO_CLUES, packItem, shuffledSample, type ModeEngine } from "./shared";
+import { cached, packItem, packPool, pickMix, type ModeEngine } from "./shared";
 
 interface LadderDict {
   /** Accepted words by length, space-separated: {"3": "ace act ...", "4": ..., "5": ...}. */
@@ -42,24 +41,8 @@ function distances(p: LadderPuzzle): Promise<Map<string, number>> {
 }
 
 export const engine: ModeEngine = {
-  pick: async (n) => {
-    const rows = await db()<{ id: string; level: string | null }[]>`
-      select id, data->>'level' as level from pack_items where mode = 'ladder' and active and left(id, 1) <> '_'`;
-    if (rows.length === 0) throw new AppError(503, NO_CLUES);
-    const byLevel = new Map<number, string[]>();
-    for (const r of rows) {
-      const lv = Number(r.level) || 2;
-      byLevel.set(lv, [...(byLevel.get(lv) ?? []), r.id]);
-    }
-    const plan = planLevels(n);
-    const out: string[] = [];
-    for (const lv of [1, 2, 3]) {
-      const want = plan.filter((x) => x === lv).length;
-      const pool = (byLevel.get(lv) ?? []).filter((id) => !out.includes(id));
-      out.push(...shuffledSample(pool.length ? pool : rows.map((r) => r.id), want));
-    }
-    return out;
-  },
+  pool: packPool("ladder", "level"),
+  plan: (items, n) => pickMix(items, planLevels(n).map(String)),
 
   prompt: async (id) => {
     const p = await puzzle(id);

@@ -1,5 +1,6 @@
 import type postgres from "postgres";
 import { db } from "./db";
+import { dealItems } from "./deal";
 import { AppError } from "./errors";
 import { MODE_META, type Mode, type Phase } from "./game";
 import { engineFor, type Move, type Submission } from "./modes";
@@ -25,9 +26,7 @@ interface LockedRoom {
 type Tx = postgres.TransactionSql;
 
 export async function beginGame(tx: Tx, code: string, mode: Mode, totalRounds: number) {
-  const engine = engineFor(mode);
-  if (!engine) throw new AppError(409, "This mode isn't playable yet.");
-  const plan = await engine.pick(totalRounds);
+  const plan = await dealItems(tx, mode, totalRounds);
   await tx`delete from answers where room_code = ${code}`;
   await tx`delete from moves where room_code = ${code}`;
   await tx`update players set score = 0 where room_code = ${code}`;

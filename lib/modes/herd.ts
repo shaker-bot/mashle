@@ -1,5 +1,5 @@
 import { groupsFromScored, scoreHerd, type HerdCommon, type HerdItem } from "./herd-match";
-import { cached, packIds, packItem, shuffledSample, type ModeEngine } from "./shared";
+import { cached, packItem, packPool, type ModeEngine } from "./shared";
 
 const item = (id: string) => packItem<HerdItem>("herd", id);
 
@@ -14,7 +14,7 @@ function common(): Promise<HerdCommon> {
 }
 
 export const engine: ModeEngine = {
-  pick: async (n) => shuffledSample(await packIds("herd"), n),
+  pool: packPool("herd"),
   prompt: async (id) => ({ prompt: (await item(id)).prompt }),
   score: async (id, subs) => scoreHerd(await item(id), subs, await common()).scored,
   revealExtra: async (id, scored) => {
