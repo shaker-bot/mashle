@@ -1,4 +1,5 @@
 import { db, ensureSchema } from "@/lib/db";
+import { questionCounts } from "@/lib/deal";
 import { setupHint } from "@/lib/errors";
 import { MODES, MODE_NAMES, type Mode } from "@/lib/game";
 
@@ -23,20 +24,14 @@ const noStore = { "cache-control": "no-store" };
 export async function GET() {
   try {
     await ensureSchema();
-    const rows = await db()<{ mode: string; n: number }[]>`
-      select 'krillion' as mode, count(*)::int as n from krillion_clues where active
-      union all
-      select 'chainle', count(*)::int from chainle_puzzles where active
-      union all
-      select mode, count(*)::int from pack_items where active and left(id, 1) <> '_' group by mode`;
-    const counts = new Map(rows.map((r) => [r.mode, r.n]));
+    const counts = await questionCounts(db());
     const modes = Object.fromEntries(
       MODES.map((m) => {
-        const available = counts.get(m) ?? 0;
-        return [m, { name: MODE_NAMES[m], ready: available > 0, available, of: ITEM_KIND[m] }];
+        const { total: available, unused } = counts[m];
+        return [m, { name: MODE_NAMES[m], ready: available > 0, available, unused, of: ITEM_KIND[m] }];
       }),
     );
-    const empty = MODES.filter((m) => !counts.get(m)).map((m) => MODE_NAMES[m]);
+    const empty = MODES.filter((m) => !counts[m].total).map((m) => MODE_NAMES[m]);
     const body = {
       ok: empty.length === 0,
       database: "connected",

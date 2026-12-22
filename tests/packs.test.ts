@@ -7,6 +7,7 @@ process.env.DATABASE_URL ??= "postgres://mashle:mashle@localhost:5432/mashle";
 
 const { db } = await import("@/lib/db");
 const { syncPacks } = await import("@/lib/packs");
+const { dealItems } = await import("@/lib/deal");
 const { engineFor } = await import("@/lib/modes");
 
 const k = (id: string, clue = id): KrillionClue => ({ id, clue, answers: { "1": ["apple|apples"], "2": ["plum"] } });
@@ -49,7 +50,7 @@ describe("clue tables", () => {
 
   it("plays from the tables, including retired items a game already picked", async () => {
     const engine = engineFor("krillion")!;
-    expect(await engine.pick(3)).toEqual(["a", "a", "a"]);
+    expect(await db().begin((tx) => dealItems(tx, "krillion", 3))).toEqual(["a", "a", "a"]);
     const scored = await engine.score("b", [{ playerId: "p1", raw: "apples" }]);
     expect(scored[0].points).toBe(10);
     expect(await engine.prompt("b")).toEqual({ clue: "b" });
@@ -57,6 +58,6 @@ describe("clue tables", () => {
 
   it("explains an empty database", async () => {
     await db()`truncate krillion_clues`;
-    await expect(engineFor("krillion")!.pick(6)).rejects.toThrow(/db:seed/);
+    await expect(db().begin((tx) => dealItems(tx, "krillion", 6))).rejects.toThrow(/db:seed/);
   });
 });

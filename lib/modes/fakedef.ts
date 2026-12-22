@@ -1,11 +1,11 @@
 import { AppError } from "../errors";
 import { buildBallot, revealOptions, scoreBallot, VOTE_STAGE, voteOf, voteProblem, type FakedefItem } from "./fakedef-logic";
-import { packIds, packItem, shuffledSample, type ModeEngine } from "./shared";
+import { packItem, packPool, type ModeEngine } from "./shared";
 
 const item = (id: string) => packItem<FakedefItem>("fakedef", id);
 
 export const engine: ModeEngine = {
-  pick: async (n) => shuffledSample(await packIds("fakedef"), n),
+  pool: packPool("fakedef"),
 
   // Never the definition: that only appears on the ballot and in the reveal.
   prompt: async (id) => {

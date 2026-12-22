@@ -1,6 +1,7 @@
 import { randomInt, randomUUID } from "node:crypto";
 import { db } from "./db";
 import { hashPassword, issueToken, verifyPassword, type Session } from "./auth";
+import { questionCounts, resetUsed, type QuestionCount } from "./deal";
 import { AppError } from "./errors";
 import { advanceIfDue, backToLobby, beginGame, makeMove, roundViews, skipReveal, submitAnswer, type RevealView, type RoundView } from "./play";
 import { MAX_PLAYERS, MAX_ROUNDS, MIN_ROUNDS, MODES, type Mode, type Phase } from "./game";
@@ -225,6 +226,20 @@ export async function startGame(session: Session | null, rawCode: string) {
     if (locked.phase !== "lobby") throw new AppError(409, "The game has already started.");
     await beginGame(tx, room.code, locked.mode, locked.total_rounds);
   });
+}
+
+/** How many of the room's mode's questions haven't come up yet, across every room on the site. */
+export async function questionsLeft(session: Session | null, rawCode: string): Promise<QuestionCount> {
+  const { sql, room } = await requireMember(session, rawCode);
+  return (await questionCounts(sql))[room.mode];
+}
+
+/** Makes every question of the room's mode available again, for every room on the site. */
+export async function resetQuestions(session: Session | null, rawCode: string) {
+  const { sql, room, isHost } = await requireMember(session, rawCode);
+  if (!isHost) throw new AppError(403, "Only the host can reset the questions.");
+  if (room.phase !== "lobby") throw new AppError(409, "Go back to the lobby to reset the questions.");
+  await sql.begin((tx) => resetUsed(tx, room.mode));
 }
 
 export async function answer(session: Session | null, rawCode: string, input: { round?: unknown; answer?: unknown }) {

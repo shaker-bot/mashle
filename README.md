@@ -44,6 +44,14 @@ Any Postgres works (Neon from the Vercel marketplace is fine too).
 - Clients poll room state about once a second, which is plenty for 10 players and needs no websocket service.
 - Rooms idle for 24 hours are deleted the next time someone creates a room.
 
+## No repeats until every question is used
+
+Starting a game picks random questions from the ones that haven't come up yet and records them in the `used_items` table.
+This is tracked per mode across the whole site, not per room, and two games starting at once never share a question. Once
+a mode runs out, its list clears itself and starts over. The host can also clear it early from the lobby (**Start over**
+under Settings). Questions count as used when the game starts, even if it's abandoned partway. Re-seeding doesn't touch
+the list, so newly added questions start out unused. `/api/health` shows how many are left (`modes.<mode>.unused`).
+
 ## Clue packs
 
 The four newer modes keep their content in `data/packs/<mode>.json` (an array of `{ id, ... }` objects), which

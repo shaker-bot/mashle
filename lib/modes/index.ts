@@ -1,6 +1,5 @@
-import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainleKind, type ChainlePuzzle } from "./chainle";
+import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainlePuzzle } from "./chainle";
 import { db } from "../db";
-import { AppError } from "../errors";
 import type { Mode } from "../game";
 import { answerKey } from "../text";
 import { rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
@@ -8,18 +7,9 @@ import { engine as fakedef } from "./fakedef";
 import { engine as herd } from "./herd";
 import { engine as hotcold } from "./hotcold";
 import { engine as ladder } from "./ladder";
-import { cached, NO_CLUES, shuffledSample, type ModeEngine } from "./shared";
+import { cached, pickMix, type ModeEngine, type PoolItem } from "./shared";
 
-export type { ModeEngine, Move, MoveContext, MoveOutcome, Scored, Submission, ViewContext } from "./shared";
-
-async function activeIds(table: "krillion_clues" | "chainle_puzzles"): Promise<{ id: string; kind?: ChainleKind }[]> {
-  const rows =
-    table === "krillion_clues"
-      ? await db()<{ id: string }[]>`select id from krillion_clues where active`
-      : await db()<{ id: string; kind: ChainleKind }[]>`select id, kind from chainle_puzzles where active`;
-  if (rows.length === 0) throw new AppError(503, NO_CLUES);
-  return rows;
-}
+export type { ModeEngine, Move, MoveContext, MoveOutcome, PoolItem, Scored, Submission, ViewContext } from "./shared";
 
 // Inactive rows are still served: a game in progress may have picked one before it was retired.
 function krillionClue(id: string): Promise<KrillionClue> {
@@ -39,7 +29,7 @@ function chainlePuzzle(id: string): Promise<ChainlePuzzle> {
 }
 
 const krillion: ModeEngine = {
-  pick: async (n) => shuffledSample((await activeIds("krillion_clues")).map((r) => r.id), n),
+  pool: async (sql) => sql<PoolItem[]>`select id from krillion_clues where active`,
   prompt: async (id) => ({ clue: (await krillionClue(id)).clue }),
   score: async (id, subs) =>
     scoreRound(await krillionClue(id), subs).map((r) => ({
@@ -56,17 +46,8 @@ const krillion: ModeEngine = {
 };
 
 const chainle: ModeEngine = {
-  pick: async (n) => {
-    const byKind = new Map<ChainleKind, string[]>();
-    for (const r of await activeIds("chainle_puzzles")) byKind.set(r.kind!, [...(byKind.get(r.kind!) ?? []), r.id]);
-    const mix = roundMix(n);
-    const out: string[] = [];
-    for (const kind of ["bridge2", "bridge3", "closest"] as const) {
-      const want = mix.filter((k) => k === kind).length;
-      out.push(...shuffledSample(byKind.get(kind) ?? [], want));
-    }
-    return out;
-  },
+  pool: async (sql) => sql<PoolItem[]>`select id, kind as "group" from chainle_puzzles where active`,
+  plan: (items, n) => pickMix(items, roundMix(n)),
   prompt: async (id) => {
     const p = await chainlePuzzle(id);
     return { clues: p.clues, kind: kindOf(p), label: KIND_LABELS[kindOf(p)] };
