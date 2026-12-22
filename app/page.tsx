@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useState } from "react";
+import { CreateRoomForm } from "@/components/CreateRoomForm";
 import { ModePicker } from "@/components/ModePicker";
 import { RoundsStepper } from "@/components/RoundsStepper";
 import { JoinForm } from "@/components/JoinForm";
 import { TileField } from "@/components/TileField";
-import { api, rememberName, rememberedName, saveSession } from "@/lib/client";
+import { YdraBanner } from "@/components/ydrapoej/Banner";
 import { DEFAULT_ROUNDS, MODE_NAMES, type Mode } from "@/lib/game";
 
 export default function Home() {
@@ -37,6 +37,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <YdraBanner />
       <section className="games enter enter-3" aria-labelledby="games-title">
         <h2 id="games-title">The games</h2>
         <p className="hint">The host picks one game per room. Every game runs 6 to 10 rounds.</p>
@@ -64,44 +65,10 @@ const GAMES: { mode: Mode; how: string; example: React.ReactNode }[] = [
 ];
 
 function HostForm() {
-  const router = useRouter();
-  const [name, setName] = useState("");
   const [mode, setMode] = useState<Mode>("krillion");
   const [rounds, setRounds] = useState(DEFAULT_ROUNDS);
-  const [password, setPassword] = useState("");
-  const [createKey, setCreateKey] = useState("");
-  const [keyRequired, setKeyRequired] = useState(false);
-  const [error, setError] = useState("");
-  const [busy, setBusy] = useState(false);
-
-  useEffect(() => {
-    setName(rememberedName());
-    api<{ hostKeyRequired: boolean }>("/api/config").then((c) => setKeyRequired(c.hostKeyRequired)).catch(() => {});
-  }, []);
-
-  async function submit(e: React.FormEvent) {
-    e.preventDefault();
-    setBusy(true);
-    setError("");
-    try {
-      const r = await api<{ code: string; playerId: string; token: string }>("/api/rooms", {
-        body: { name, password, mode, rounds, createKey },
-      });
-      rememberName(name.trim());
-      saveSession(r.code, { token: r.token, playerId: r.playerId });
-      router.push(`/room/${r.code}`);
-    } catch (err) {
-      setError((err as Error).message);
-      setBusy(false);
-    }
-  }
-
   return (
-    <form className={`stack mode-${mode}`} onSubmit={submit}>
-      <div className="field">
-        <label htmlFor="host-name">Your name</label>
-        <input id="host-name" type="text" value={name} maxLength={20} autoComplete="nickname" onChange={(e) => setName(e.target.value)} required />
-      </div>
+    <CreateRoomForm endpoint="/api/rooms" roomPath="/room" extra={{ mode, rounds }} className={`mode-${mode}`}>
       <div className="field">
         <span className="label">Game</span>
         <ModePicker value={mode} onChange={setMode} />
@@ -113,23 +80,6 @@ function HostForm() {
           <span className="hint">Between 6 and 10.</span>
         </div>
       </div>
-      <div className="field">
-        <label htmlFor="host-pw">Room password</label>
-        <input id="host-pw" type="password" value={password} minLength={4} maxLength={64} autoComplete="new-password" onChange={(e) => setPassword(e.target.value)} required />
-        <span className="hint">Share this with the people you invite. Anyone joining needs it.</span>
-      </div>
-      {keyRequired && (
-        <div className="field">
-          <label htmlFor="host-key">Host key</label>
-          <input id="host-key" type="password" value={createKey} autoComplete="off" onChange={(e) => setCreateKey(e.target.value)} required />
-          <span className="hint">Hosting on this site is limited to people with the host key.</span>
-        </div>
-      )}
-      {error && <p className="error" role="alert">{error}</p>}
-      <button className="btn btn-accent btn-big" disabled={busy}>
-        {busy && <span className="spinner" aria-hidden />}
-        {busy ? "Opening your room…" : "Create room"}
-      </button>
-    </form>
+    </CreateRoomForm>
   );
 }

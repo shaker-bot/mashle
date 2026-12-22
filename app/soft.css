@@ -279,3 +279,32 @@ dialog.sheet { border: 0; border-radius: var(--radius); }
 /* Gentler, slower entrances. */
 .enter { animation-duration: 0.7s; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Ydrapoej: its own page (app/ydrapoej), reached from this banner. The tiles are its game board's. */
+:root { --ydra: #3a47a3; --ydra-field: #dfe2f6; --ydra-tile: #2c3891; --ydra-gold: #ffd884; }
+@media (prefers-color-scheme: dark) { :root { --ydra: #aab4f5; --ydra-field: #262b47; --ydra-tile: #333f9c; } }
+.mode-ydra { --accent: var(--ydra); --field: var(--ydra-field); }
+.ydra-banner {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 18px 24px; margin-top: 28px; padding: 24px;
+  border-radius: var(--radius); background: var(--field); color: var(--ink); text-decoration: none;
+  transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
+}
+.ydra-banner:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.ydra-banner-text { display: flex; flex-direction: column; gap: 4px; }
+.ydra-banner-text strong { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.1; color: var(--accent); }
+.ydra-banner .ydra-tiles { grid-column: 1 / -1; grid-row: 2; }
+.ydra-banner-go { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--ydra-tile); color: var(--ydra-gold); }
+.ydra-banner-go svg { width: 20px; height: 20px; }
+@media (min-width: 900px) {
+  .ydra-banner { grid-template-columns: minmax(0, 1fr) auto auto; padding: 28px 32px; }
+  .ydra-banner .ydra-tiles { grid-column: 2; grid-row: 1; width: 440px; }
+}
+.ydra-tiles { display: grid; grid-template-columns: repeat(8, 1fr); gap: clamp(4px, 1vw, 7px); perspective: 700px; max-width: 520px; }
+.ydra-tile { position: relative; aspect-ratio: 1; container-type: inline-size; transform-style: preserve-3d; transition: transform 0.6s var(--ease-out); transition-delay: calc(var(--i) * 45ms); }
+.ydra-tile > span {
+  position: absolute; inset: 0; display: grid; place-items: center; border-radius: 22%; backface-visibility: hidden;
+  background: var(--ydra-tile); color: var(--ydra-gold); font-weight: 750; font-size: 58cqw; line-height: 1;
+}
+.ydra-tile > span + span { transform: rotateY(180deg); }
+:is(.ydra-banner, .ydra-hero-title):is(:hover, :focus-visible) .ydra-tile { transform: rotateY(180deg); }
+@media (prefers-reduced-motion: reduce) { .ydra-tile { transition: none; } }

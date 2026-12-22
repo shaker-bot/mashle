@@ -1,4 +1,5 @@
 import { randomInt, randomUUID } from "node:crypto";
+import type postgres from "postgres";
 import { db } from "./db";
 import { hashPassword, issueToken, verifyPassword, type Session } from "./auth";
 import { questionCounts, resetUsed, type QuestionCount } from "./deal";
@@ -12,6 +13,11 @@ const CODE_LENGTH = 5;
 const MAX_FAILED_JOINS = 8;
 const FAILED_JOIN_WINDOW_MIN = 10;
 const ROOM_TTL_HOURS = 24;
+
+/** Ydrapoej shares rooms, passwords and seats with the word games, but has its own pages and rules (lib/ydrapoej). */
+export const YDRAPOEJ = "ydrapoej";
+type RoomKind = "words" | typeof YDRAPOEJ;
+const kindOfRoom = (mode: string): RoomKind => (mode === YDRAPOEJ ? YDRAPOEJ : "words");
 
 export interface PublicPlayer {
   id: string;
@@ -79,13 +85,21 @@ export interface CreateRoomInput {
 }
 
 export async function createRoom(input: CreateRoomInput) {
+  return openRoom(input, cleanMode(input.mode), cleanRounds(input.rounds));
+}
+
+/** Creates a room with its host in it. `setup` can add more rows in the same transaction. */
+export async function openRoom(
+  input: Pick<CreateRoomInput, "name" | "password" | "createKey">,
+  mode: Mode | typeof YDRAPOEJ,
+  rounds: number,
+  setup?: (tx: postgres.TransactionSql, code: string) => Promise<void>,
+) {
   const requiredKey = process.env.CREATE_ROOM_KEY;
   if (requiredKey && input.createKey !== requiredKey) throw new AppError(403, "That host key isn't right.");
 
   const name = cleanName(input.name);
   const password = cleanPassword(input.password);
-  const mode = cleanMode(input.mode);
-  const rounds = cleanRounds(input.rounds);
   const passwordHash = await hashPassword(password);
   const sql = db();
 
@@ -104,6 +118,7 @@ export async function createRoom(input: CreateRoomInput) {
         returning code`;
       if (rows.length === 0) return false;
       await tx`insert into players (id, room_code, name) values (${playerId}, ${code}, ${name})`;
+      await setup?.(tx, code);
       return true;
     });
     if (created) return { code, playerId, token: issueToken({ room: code, player: playerId }) };
@@ -124,19 +139,21 @@ export async function joinRoom(rawCode: string, input: { name: unknown; password
   if (failures >= MAX_FAILED_JOINS)
     throw new AppError(429, "Too many wrong passwords for this room. Wait a few minutes and try again.");
 
-  const [room] = await sql<{ password_hash: string; phase: Phase }[]>`
-    select password_hash, phase from rooms where code = ${code}`;
+  const [room] = await sql<{ password_hash: string; phase: Phase; mode: string }[]>`
+    select password_hash, phase, mode from rooms where code = ${code}`;
   // Same message for a missing room and a wrong password, so codes can't be probed.
   const ok = room ? await verifyPassword(password, room.password_hash) : false;
   await sql`insert into join_attempts (room_code, ok) values (${code}, ${ok})`;
   if (!room || !ok) throw new AppError(401, "That room code and password don't match.");
+
+  const kind = kindOfRoom(room.mode);
 
   // Rejoining with the same name (new device, cleared browser) takes back that seat.
   const [existing] = await sql<{ id: string }[]>`
     select id from players where room_code = ${code} and lower(name) = lower(${name})`;
   if (existing) {
     await sql`update players set last_seen = now() where id = ${existing.id}`;
-    return { code, playerId: existing.id, token: issueToken({ room: code, player: existing.id }) };
+    return { code, kind, playerId: existing.id, token: issueToken({ room: code, player: existing.id }) };
   }
 
   if (room.phase !== "lobby") throw new AppError(409, "This game has already started. Ask the host to start a new room.");
@@ -151,7 +168,7 @@ export async function joinRoom(rawCode: string, input: { name: unknown; password
     return true;
   });
   if (!inserted) throw new AppError(409, `This room is full (${MAX_PLAYERS} players).`);
-  return { code, playerId, token: issueToken({ room: code, player: playerId }) };
+  return { code, kind, playerId, token: issueToken({ room: code, player: playerId }) };
 }
 
 interface RoomRow {
@@ -167,7 +184,8 @@ interface RoomRow {
   stage: number;
 }
 
-async function requireMember(session: Session | null, rawCode: string) {
+/** Checks that this player is in the room, and that it's the kind of room the caller is for. */
+export async function requireMember(session: Session | null, rawCode: string, kind: RoomKind | "any" = "words") {
   const code = normalizeCode(rawCode);
   if (!session || session.room !== code) throw new AppError(401, "Join this room first.");
   const sql = db();
@@ -175,6 +193,7 @@ async function requireMember(session: Session | null, rawCode: string) {
     select code, mode, total_rounds, phase, current_round, phase_ends_at, host_id, version, plan, stage
     from rooms where code = ${code}`;
   if (!room) throw new AppError(404, "This room has closed.");
+  if (kind !== "any" && kindOfRoom(room.mode) !== kind) throw new AppError(421, "This room is playing a different game.");
   const [me] = await sql<{ id: string }[]>`
     select id from players where id = ${session.player} and room_code = ${code}`;
   if (!me) throw new AppError(401, "You're no longer in this room. Join again.");
@@ -266,7 +285,7 @@ export async function returnToLobby(session: Session | null, rawCode: string) {
 }
 
 export async function leaveRoom(session: Session | null, rawCode: string) {
-  const { sql, room, playerId, isHost } = await requireMember(session, rawCode);
+  const { sql, room, playerId, isHost } = await requireMember(session, rawCode, "any");
   await sql.begin(async (tx) => {
     await tx`delete from players where id = ${playerId}`;
     if (isHost) {
@@ -282,7 +301,7 @@ export async function leaveRoom(session: Session | null, rawCode: string) {
 }
 
 export async function kickPlayer(session: Session | null, rawCode: string, targetId: unknown) {
-  const { sql, room, playerId, isHost } = await requireMember(session, rawCode);
+  const { sql, room, playerId, isHost } = await requireMember(session, rawCode, "any");
   if (!isHost) throw new AppError(403, "Only the host can remove players.");
   if (typeof targetId !== "string" || !/^[0-9a-f-]{36}$/i.test(targetId) || targetId === playerId) throw new AppError(400, "Pick another player to remove.");
   await sql`delete from players where id = ${targetId} and room_code = ${room.code}`;
