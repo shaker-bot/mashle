@@ -47,7 +47,7 @@ create table if not exists answers (
 );
 
 -- Step 4 put Krillion and Chainle content in tables of their own (krillion_clues, chainle_puzzles). It now lives in
--- pack_items with every other mode's (step 5). Databases from before that still have the old tables, unused.
+-- pack_items with every other mode's (step 5), and the seed drops the old tables (dropOldTables in lib/packs.ts).
 
 -- Step 5: more modes, rounds with more than one stage (a vote), and moves made during a round.
 -- Only rewrites the mode check when it's out of date, so a cold start doesn't lock the rooms table.

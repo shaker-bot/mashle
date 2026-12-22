@@ -7,7 +7,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import postgres from "postgres";
 import { parseKrillionPack } from "../lib/modes/krillion-pack.ts";
 import { parseBoards } from "../lib/ydrapoej/pack.ts";
-import { copyOldTables, syncModePack, type PackItem } from "../lib/packs.ts";
+import { dropOldTables, syncModePack, type PackItem } from "../lib/packs.ts";
 
 const optional = process.argv.includes("--if-configured");
 const url = process.env.DATABASE_URL;
@@ -49,8 +49,8 @@ try {
     const c = await syncModePack(sql, mode, load());
     console.log(`${mode}: ${c.total} in pack, ${c.changed} added or updated, ${c.deactivated} retired`);
   }
-  const copied = await copyOldTables(sql);
-  if (copied) console.log(`${copied} retired questions copied from the old Krillion and Chainle tables`);
+  const dropped = await dropOldTables(sql);
+  if (dropped.length) console.log(`Dropped ${dropped.join(" and ")}: their questions are all in pack_items`);
 } finally {
   await sql.end();
 }

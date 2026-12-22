@@ -48,27 +48,32 @@ export async function syncModePack(sql: postgres.Sql, mode: string, items: PackI
 }
 
 /**
- * Krillion and Chainle used to have tables of their own. Copies over any question that's only in those, as inactive,
- * so a game that was dealt one before the move can still finish. Run it after syncModePack. Does nothing once the old
- * tables are gone.
+ * Krillion and Chainle used to have tables of their own. Copies any question that's only in those into pack_items, as
+ * inactive so a game that was dealt it can still finish, checks that nothing is missing, then drops them. It all happens
+ * in one transaction, so a failure leaves the old tables as they were. Run it after syncModePack. Returns the names of
+ * the tables dropped, none once they're gone.
  */
-export async function copyOldTables(sql: postgres.Sql): Promise<number> {
-  const [old] = await sql<{ krillion: boolean; chainle: boolean }[]>`
-    select to_regclass('krillion_clues') is not null as krillion, to_regclass('chainle_puzzles') is not null as chainle`;
-  let copied = 0;
-  if (old.krillion) {
-    const res = await sql`
-      insert into pack_items (mode, id, data, active)
-      select 'krillion', id, jsonb_build_object('clue', clue, 'answers', answers), false from krillion_clues
-      on conflict (mode, id) do nothing`;
-    copied += res.count;
-  }
-  if (old.chainle) {
-    const res = await sql`
-      insert into pack_items (mode, id, data, active)
-      select 'chainle', id, jsonb_build_object('clues', clues, 'best', best, 'answers', answers), false from chainle_puzzles
-      on conflict (mode, id) do nothing`;
-    copied += res.count;
-  }
-  return copied;
+export async function dropOldTables(sql: postgres.Sql): Promise<string[]> {
+  return sql.begin(async (tx) => {
+    await tx`select pg_advisory_xact_lock(7331003)`;
+    const old = [
+      { mode: "krillion", table: "krillion_clues", data: tx`jsonb_build_object('clue', clue, 'answers', answers)` },
+      { mode: "chainle", table: "chainle_puzzles", data: tx`jsonb_build_object('clues', clues, 'best', best, 'answers', answers)` },
+    ];
+    const dropped: string[] = [];
+    for (const { mode, table, data } of old) {
+      const [{ exists }] = await tx<{ exists: boolean }[]>`select to_regclass(${table}) is not null as exists`;
+      if (!exists) continue;
+      await tx`
+        insert into pack_items (mode, id, data, active) select ${mode}, id, ${data}, false from ${tx(table)}
+        on conflict (mode, id) do nothing`;
+      const [{ missing }] = await tx<{ missing: number }[]>`
+        select count(*)::int as missing from ${tx(table)} o
+        where not exists (select 1 from pack_items p where p.mode = ${mode} and p.id = o.id)`;
+      if (missing) throw new Error(`${missing} questions in ${table} aren't in pack_items, so it wasn't dropped`);
+      await tx`drop table ${tx(table)}`;
+      dropped.push(table);
+    }
+    return dropped;
+  });
 }

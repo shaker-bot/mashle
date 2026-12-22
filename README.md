@@ -82,9 +82,8 @@ dictionary, Herd's common synonyms) and are never dealt as rounds. Each file the
 (`build_hotcold.py`, `build_herd.py`, `build_ladder.py`, `build_fakedef.py`) that regenerates it from its source list;
 see the top of each script for its inputs.
 
-Databases set up before Krillion and Chainle moved into `pack_items` also have `krillion_clues` and `chainle_puzzles`.
-The app no longer reads them. Seeding copies any retired questions out of them, so they can be dropped once the new
-version has been live for a day.
+Databases set up before Krillion and Chainle moved into `pack_items` had a table for each. Seeding checks that every
+question in them is in `pack_items`, then drops them.
 
 **Krillion** clues live in `data/krillion.txt`, a plain-text file you can edit directly:
 
