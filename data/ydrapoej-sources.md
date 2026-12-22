@@ -117,3 +117,6 @@ here have not been checked one by one.
 - Its name means "tyrant lizard king" ([source](https://en.wikipedia.org/wiki/Tyrannosaurus))
 - To cook food slowly in its own fat, like duck ([source](https://en.wikipedia.org/wiki/Confit))
 - Though called a potato, the sweet potato is really in this flowering vine's family, whose blooms open at dawn ([source](https://en.wikipedia.org/wiki/Sweet_potato))
+
+Checked by computation rather than against a page: every clue in Quick Sums, Roman Numerals, Spelled Backwards and
+Palindromes, the Hidden Animals, the pangram, binary 101, a gross, and the squares on a checkerboard.

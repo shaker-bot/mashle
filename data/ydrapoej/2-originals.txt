@@ -571,7 +571,7 @@
 - YDRAPOEJ => Jeopardy
 - OLLEH => hello
 - ANANAB => banana
-- EDALOCOHC => chocolate
+- ETALOCOHC => chocolate
 - ECNALUBMA, as seen in your rear-view mirror => ambulance
 
 ## Palindromes
