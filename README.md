@@ -103,13 +103,15 @@ question in them is in `pack_items`, then drops them.
 ```
 ## A fruit that is red
 1: apple, strawberry, cherry
-2: raspberry, pomegranate | pomegranite
+3: raspberry, pomegranate | pomegranite
 5: salmonberry
 ```
 
-`##` starts a clue. Lines `1:` to `5:` list accepted answers from most common to rarest (10, 30, 60, 85, 100 points).
-`a | b` lists alternate spellings of one answer. `npm test` checks each clue has 15+ answers, tiers 1 to 3 filled, and no
-answer listed twice.
+`##` starts a clue. Lines `1:` to `6:` list accepted answers on the official scale: Plankton 10, Too Clever 15,
+Schooler 30, Rare 60, Deep Cut 85, One in a Krillion 100. Empty Too Clever or One in a Krillion rows are fine.
+`a | b` lists aliases of one answer, including full names. A `closed` line marks a closed set such as US states.
+`deny:` lists spellings that must not match. An optional `{krillion}` or `{too-clever}` note can follow an answer.
+`npm test` checks each clue has 15+ answers, Plankton and Schooler filled, and no answer listed twice.
 
 **Chainle** puzzles are listed in `data/chainle-puzzles.json` (`{"id": "...", "clues": ["word", "word"], "links": [...]}`,
 1 to 3 clue words). Word vectors alone sometimes crown an odd "best" link (salt + sugar + sand gave "flour"), so each

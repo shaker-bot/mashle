@@ -2,8 +2,7 @@ import { and, eq, sql } from "drizzle-orm";
 import { packItems } from "../schema";
 import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainlePuzzle } from "./chainle";
 import type { Mode } from "../game";
-import { answerKey } from "../text";
-import { rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
+import { krillionKey, rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
 import { engine as fakedef } from "./fakedef";
 import { engine as herd } from "./herd";
 import { engine as hotcold } from "./hotcold";
@@ -23,11 +22,11 @@ const krillion: ModeEngine = {
       playerId: r.playerId,
       points: r.points,
       detail: r.match
-        ? { answer: r.match.answer, tier: r.match.tier, tierName: TIERS[r.match.tier - 1].name, tierPoints: r.match.points, bonus: r.bonus }
+        ? { answer: r.match.answer, tier: r.match.tier, tierName: TIERS[r.match.tier - 1].name, tierPoints: r.match.points }
         : { invalid: r.raw !== null },
     })),
   revealExtra: async (id, scored) => {
-    const given = new Set(scored.map((s) => s.detail.answer).filter((a): a is string => typeof a === "string").map(answerKey));
+    const given = new Set(scored.map((s) => s.detail.answer).filter((a): a is string => typeof a === "string").map(krillionKey));
     return { rare: rareExamples(await krillionClue(id), given) };
   },
 };

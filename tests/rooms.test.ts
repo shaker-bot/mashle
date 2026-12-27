@@ -172,9 +172,11 @@ describe("krillion game flow", () => {
     const { parseKrillionPack } = await import("@/lib/modes/krillion-pack");
     const pack = parseKrillionPack(readFileSync("data/krillion.txt", "utf8"));
     const clue = pack.find((c) => c.id === plan[0])!;
-    await rooms.answer(host, r.code, { round: 1, answer: clue.answers["1"]![0].split("|")[0] });
+    const first = clue.answers["1"]![0];
+    const spelling = typeof first === "string" ? first.split("|")[0] : first.spelling;
+    await rooms.answer(host, r.code, { round: 1, answer: spelling });
     const s = await rooms.getRoomState(host, r.code);
     expect(s.players[0].score).toBe(10);
-    expect(s.reveal?.results[0].detail.tierName).toBe("Common");
+    expect(s.reveal?.results[0].detail.tierName).toBe("Plankton");
   });
 });
