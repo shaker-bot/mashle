@@ -60,9 +60,8 @@ const OLD_RULES: Record<"krillion" | "chainle", RuleSection[]> = {
     {
       heading: "Scoring",
       points: [
-        "Any correct answer scores. Rarer answers score more: Common 10, Familiar 30, Rare 60, Deep cut 85, One in a krillion 100.",
-        "Wrong, misspelled beyond recognition, or blank answers score 0.",
-        "Room bonus: 15 extra points if your correct answer is one nobody else in the room gave. It applies when at least two players answered correctly.",
+        "Any accepted answer scores. Rarer answers score more: Plankton 10, Too Clever 15, Schooler 30, Rare 60, Deep Cut 85, One in a Krillion 100.",
+        "Wrong or blank answers score 0. A small typo still counts when it can only mean one listed answer.",
       ],
     },
     {

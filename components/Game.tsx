@@ -88,7 +88,7 @@ function PlayingRound(props: Props) {
   );
 }
 
-const TIER_CLASS = ["", "t1", "t2", "t3", "t4", "t5"];
+const TIER_CLASS = ["", "t1", "t2", "t3", "t4", "t5", "t6"];
 const VERDICTS: Record<string, string> = { clue: "Uses a clue word", far: "Too far off", invalid: "Not one word" };
 
 function Prompt({ prompt, small }: { prompt: Record<string, unknown>; small?: boolean }) {
@@ -136,7 +136,7 @@ function Reveal({ state, token, refresh }: Props) {
         <ul className="results">
           {results.map((r, i) => {
             const rowStyle = { "--i": i } as React.CSSProperties;
-            const d = r.detail as { answer?: string; tier?: number; tierName?: string; tierPoints?: number; bonus?: number; invalid?: boolean; verdict?: string };
+            const d = r.detail as { answer?: string; tier?: number; tierName?: string; tierPoints?: number; invalid?: boolean; verdict?: string };
             if (ui) {
               return (
                 <li key={r.playerId} className={r.playerId === state.you.id ? "me" : ""} style={rowStyle}>
@@ -171,7 +171,6 @@ function Reveal({ state, token, refresh }: Props) {
                   {r.raw ? <span className={d.answer ? "" : "struck"}>{r.raw}</span> : <span className="hint">No answer</span>}
                   {d.tierName && <span className={`tier ${TIER_CLASS[d.tier ?? 0]}`}>{d.tierName}</span>}
                   {d.invalid && <span className="tier t0">Not accepted</span>}
-                  {!!d.bonus && <span className="bonus">+{d.bonus} room bonus</span>}
                 </span>
                 <span className="pts"><CountUp value={r.points} delay={i * 90 + 300} format /></span>
               </li>

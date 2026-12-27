@@ -447,9 +447,10 @@ dialog.sheet::backdrop { background: rgb(10 10 10 / 0.4); animation: fade-in 0.2
 .tier.t0 { color: var(--muted); font-weight: 500; }
 .tier.t1 { color: var(--muted); }
 .tier.t2 { color: var(--ink); }
-.tier.t3 { color: var(--accent); }
-.tier.t4 { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-.tier.t5 { color: var(--signal); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.tier.t3 { color: var(--ink); }
+.tier.t4 { color: var(--accent); }
+.tier.t5 { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.tier.t6 { color: var(--signal); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .bonus { font-size: 0.88rem; color: var(--signal); font-weight: 600; animation: pop-in 0.35s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 80ms + 550ms); }
 
 .standings { margin-top: 24px; }

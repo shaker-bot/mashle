@@ -56,7 +56,7 @@ export default function Home() {
 }
 
 const GAMES: { mode: Mode; how: string; example: React.ReactNode }[] = [
-  { mode: "krillion", how: "Name something that fits the clue. Rarer answers score more.", example: <>A mammal: <b>platypus</b> is a Deep cut, worth 85.</> },
+  { mode: "krillion", how: "Name something that fits the clue. Rarer answers score more.", example: <>A mammal: <b>platypus</b> is a Deep Cut, worth 85.</> },
   { mode: "chainle", how: "Find one word that links all the clue words.", example: <>Salt and pepper: <b>seasoning</b> scores 1,000.</> },
   { mode: "hotcold", how: "Guess the secret word. Each guess shows how close you are.", example: <>An animal: <b>dog</b> ranks #1 when the secret word is cat.</> },
   { mode: "herd", how: "Give the answer most of the room will give.", example: <>Name a red fruit: <b>apple</b> is the likely crowd pick.</> },
