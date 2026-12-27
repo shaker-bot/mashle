@@ -2,7 +2,8 @@ import { and, eq, sql } from "drizzle-orm";
 import { packItems } from "../schema";
 import { judge, KIND_LABELS, kindOf, roundMix, topAnswers, type ChainlePuzzle } from "./chainle";
 import type { Mode } from "../game";
-import { krillionKey, rareExamples, scoreRound, TIERS, type KrillionClue } from "./krillion";
+import { krillionKey, rareExamples, TIERS, type KrillionClue } from "./krillion";
+import { scoreRoundFromCache } from "./krillion-judge";
 import { engine as fakedef } from "./fakedef";
 import { engine as herd } from "./herd";
 import { engine as hotcold } from "./hotcold";
@@ -18,7 +19,7 @@ const krillion: ModeEngine = {
   pool: packPool("krillion"),
   prompt: async (id) => ({ clue: (await krillionClue(id)).clue }),
   score: async (id, subs) =>
-    scoreRound(await krillionClue(id), subs).map((r) => ({
+    (await scoreRoundFromCache(await krillionClue(id), subs)).map((r) => ({
       playerId: r.playerId,
       points: r.points,
       detail: r.match
