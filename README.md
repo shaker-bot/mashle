@@ -38,6 +38,7 @@ by name or at random from those not played yet.
    - `DATABASE_URL`: the pooler connection string
    - `SESSION_SECRET`: any long random string (40+ characters, e.g. from a password manager)
    - `CREATE_ROOM_KEY` (optional): if set, only people who know it can host rooms
+   - `AI_GATEWAY_API_KEY` (optional): local Krillion live judge. On Vercel, leave this unset and the project OIDC token authenticates AI Gateway.
 4. Deploy. In the project's **Settings → Functions**, set the region to match your Supabase region.
 
 Every production build starts by applying new migrations and copying the clue packs into the database (`npm run build` runs
@@ -112,6 +113,10 @@ Schooler 30, Rare 60, Deep Cut 85, One in a Krillion 100. Empty Too Clever or On
 `a | b` lists aliases of one answer, including full names. A `closed` line marks a closed set such as US states.
 `deny:` lists spellings that must not match. An optional `{krillion}` or `{too-clever}` note can follow an answer.
 `npm test` checks each clue has 15+ answers, Plankton and Schooler filled, and no answer listed twice.
+
+Listed answers keep the sheet tier. On an open clue, an unmatched guess can be judged live through Vercel AI Gateway
+(`openai/gpt-6-luna`, reasoning off). Closed clues skip the model. Verdicts are cached by clue and normalized answer.
+If the Gateway credential is missing, the call times out, or the JSON is invalid, scoring falls back to the sheet.
 
 **Chainle** puzzles are listed in `data/chainle-puzzles.json` (`{"id": "...", "clues": ["word", "word"], "links": [...]}`,
 1 to 3 clue words). Word vectors alone sometimes crown an odd "best" link (salt + sugar + sand gave "flour"), so each

@@ -4,6 +4,7 @@ import { dealItems } from "./deal";
 import { AppError } from "./errors";
 import { MODE_META, type Mode, type Phase } from "./game";
 import { engineFor, type Move, type Submission } from "./modes";
+import { kickoffKrillionJudge, prepareKrillionScoring } from "./modes/krillion-judge";
 import { answers, moves, players, rooms } from "./schema";
 
 /** Seconds the answers stay on screen before the next round starts on its own, unless the mode sets its own. */
@@ -69,6 +70,7 @@ async function scoreCurrentRound(tx: Tx, room: Room) {
  * so the game needs no background worker. The row lock makes sure a round is only scored once.
  */
 export async function advance(code: string) {
+  await prepareKrillionScoring(code);
   for (let step = 0; step < 3; step++) {
     const moved = await db().transaction(async (tx) => {
       const locked = await lockRoom(tx, code);
@@ -139,6 +141,7 @@ export async function submitAnswer(code: string, mode: Mode, playerId: string, r
     const existing = await db().$count(answers, and(eq(answers.roomCode, code), eq(answers.round, Number(round)), eq(answers.playerId, playerId), isNotNull(answers.raw)));
     throw new AppError(409, existing ? "You've already answered this round." : "Time's up for this round.");
   }
+  if (mode === "krillion") await kickoffKrillionJudge(code, Number(round), text);
   await advance(code);
 }
 

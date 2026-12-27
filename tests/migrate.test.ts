@@ -29,6 +29,8 @@ describe("migrations", () => {
 
   it("take over a database that had its tables before there were migrations", async () => {
     await db().execute(sql`drop schema drizzle cascade`);
+    // A pre-migration database only has the tables from 0000_start.
+    await db().execute(sql`drop table if exists krillion_judge_log, krillion_judge_cache`);
     await runMigrations(db());
     expect(await applied()).toBe(files.length);
   });

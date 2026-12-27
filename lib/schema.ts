@@ -96,3 +96,28 @@ export const ydrapoejGames = pgTable("ydrapoej_games", {
   settings: jsonb().$type<Settings>().notNull(),
   state: jsonb().$type<GameState>(),
 }, (t) => [roomFk("ydrapoej_games", t.roomCode)]).enableRLS();
+
+/** Cached live-judge verdicts, keyed by clue and the normalized Krillion answer. */
+export const krillionJudgeCache = pgTable("krillion_judge_cache", {
+  clueId: text("clue_id").notNull(),
+  answerKey: text("answer_key").notNull(),
+  fits: boolean().notNull(),
+  canonical: text().notNull(),
+  tier: integer().notNull(),
+  points: integer().notNull(),
+  raw: text().notNull(),
+  createdAt: at("created_at").notNull().defaultNow(),
+}, (t) => [primaryKey({ name: "krillion_judge_cache_pkey", columns: [t.clueId, t.answerKey] })]).enableRLS();
+
+/** Unmatched guesses and live verdicts, including pack-only fallbacks, for later review. */
+export const krillionJudgeLog = pgTable("krillion_judge_log", {
+  id: bigserial({ mode: "number" }).primaryKey(),
+  clueId: text("clue_id").notNull(),
+  raw: text().notNull(),
+  answerKey: text("answer_key").notNull(),
+  fits: boolean(),
+  canonical: text(),
+  tier: integer(),
+  fallback: boolean().notNull().default(false),
+  at: at("at").notNull().defaultNow(),
+}, (t) => [index("krillion_judge_log_clue_at").on(t.clueId, t.at)]).enableRLS();
