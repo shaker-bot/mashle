@@ -1,5 +1,9 @@
 import { AppError } from "../errors";
 import {
+  hintUnlocked,
+  HINT_COST,
+  HINT_MOVE,
+  isHintMove,
   judgeGuess,
   MAX_GUESSES,
   prepareTarget,
@@ -52,20 +56,34 @@ interface ShownGuess {
 
 function guessesOf(moves: Move[] | undefined): ShownGuess[] {
   return (moves ?? [])
-    .filter((m) => m.stage === 0)
+    .filter((m) => m.stage === 0 && !isHintMove(m))
     .map((m) => ({ word: String(m.result.word ?? m.raw), rank: (m.result.rank as number | null) ?? null, hit: !!m.result.hit }));
+}
+
+function hintOf(moves: Move[] | undefined): string | null {
+  const taken = (moves ?? []).find((m) => m.stage === 0 && isHintMove(m));
+  return taken ? String(taken.result.hint ?? "") || null : null;
 }
 
 export const engine: ModeEngine = {
   pool: packPool("hotcold", "category"),
   plan: (items, n) => planRounds(items.map((i) => ({ id: i.id, category: i.group ?? "" })), n),
 
-  prompt: async (id) => ({ category: (await target(id)).category, guesses: MAX_GUESSES }),
+  prompt: async (id) => {
+    const t = await target(id);
+    return { category: t.category, letters: t.letters, starter: t.starter, guesses: MAX_GUESSES };
+  },
 
   move: async (id, ctx) => {
     const tried = guessesOf(ctx.mine).map((g) => g.word);
-    if (tried.length >= MAX_GUESSES) throw new AppError(409, "You're out of guesses this round.");
     const [t, v] = await Promise.all([target(id), vocab()]);
+    if (ctx.raw === HINT_MOVE) {
+      if (hintOf(ctx.mine)) throw new AppError(409, "You already have the extra clue.");
+      if (!t.hint) throw new AppError(409, "There's no extra clue for this word.");
+      if (!hintUnlocked(guessesOf(ctx.mine))) throw new AppError(409, "The extra clue unlocks once you're stuck.");
+      return { result: { hint: t.hint, left: Math.max(0, MAX_GUESSES - tried.length) } };
+    }
+    if (tried.length >= MAX_GUESSES) throw new AppError(409, "You're out of guesses this round.");
     const r = judgeGuess(t, v, ctx.raw, tried);
     const result = { word: r.word, rank: r.hit ? 0 : r.rank, hit: r.hit, left: r.left };
     if (r.hit) return { result, lockIn: t.word };
@@ -80,7 +98,14 @@ export const engine: ModeEngine = {
   view: async (_id, ctx) => {
     const me = ctx.everyone.find((s) => s.playerId === ctx.playerId);
     const guesses = guessesOf(me?.moves);
-    return { guesses, left: Math.max(0, MAX_GUESSES - guesses.length), done: me?.raw != null };
+    const hint = hintOf(me?.moves);
+    return {
+      guesses,
+      left: Math.max(0, MAX_GUESSES - guesses.length),
+      done: me?.raw != null,
+      hint,
+      hintReady: !hint && hintUnlocked(guesses),
+    };
   },
 
   score: async (id, subs) => {
@@ -91,7 +116,7 @@ export const engine: ModeEngine = {
       return {
         playerId: s.playerId,
         points: r.points,
-        detail: { hit: r.hit, best: r.best, rank: r.rank, guesses: r.guesses },
+        detail: { hit: r.hit, best: r.best, rank: r.rank, guesses: r.guesses, hinted: r.hinted, hintCost: r.hinted ? HINT_COST : 0 },
       };
     });
   },

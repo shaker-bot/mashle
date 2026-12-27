@@ -12,7 +12,11 @@ const { db } = await import("@/lib/db");
 const { runMigrations } = await import("@/lib/migrate");
 const rooms = await import("@/lib/rooms");
 const { readToken } = await import("@/lib/auth");
-const { judgeGuess, prepareTarget, prepareVocab, rankPoints, hitPoints, scoreGuesses, cleanGuess, MAX_GUESSES } = core;
+const {
+  judgeGuess, prepareTarget, prepareVocab, rankPoints, hitPoints, scoreGuesses, cleanGuess,
+  MAX_GUESSES, HINT_COST, HINT_MOVE, hintUnlocked, applyHintCost,
+} = core;
+const { meta } = await import("@/lib/modes/hotcold.meta");
 
 const PACK_FILE = "data/packs/hotcold.json";
 const pack = JSON.parse(readFileSync(PACK_FILE, "utf8")) as ({ id: string } & Partial<HotColdItem> & { words?: string })[];
@@ -40,10 +44,29 @@ describe("hot & cold rules", () => {
   });
 
   it("gives a hit 1,000 plus speed and spare-guess bonuses", () => {
-    expect(hitPoints(0, 1)).toBe(1000 + 200 + 90);
-    expect(hitPoints(75_000, 10)).toBe(1000);
-    expect(hitPoints(37_500, 5)).toBe(1000 + 100 + 50);
-    expect(hitPoints(999_999, 3)).toBe(1070);
+    expect(MAX_GUESSES).toBe(12);
+    expect(meta.stages[0]).toBe(90);
+    expect(hitPoints(0, 1)).toBe(1000 + 200 + 110);
+    expect(hitPoints(90_000, 12)).toBe(1000);
+    expect(hitPoints(45_000, 5)).toBe(1000 + 100 + 70);
+    expect(hitPoints(999_999, 3)).toBe(1090);
+  });
+
+  it("unlocks the extra clue after four guesses, or sooner when the best guess is still cold or past rank 200", () => {
+    expect(hintUnlocked([])).toBe(false);
+    expect(hintUnlocked([{ rank: 40 }])).toBe(false);
+    expect(hintUnlocked([{ rank: 200 }])).toBe(false);
+    expect(hintUnlocked([{ rank: 201 }])).toBe(true);
+    expect(hintUnlocked([{ rank: null }])).toBe(true);
+    expect(hintUnlocked([{ rank: 12 }, { rank: 80 }, { rank: 90 }, { rank: 70 }])).toBe(true);
+  });
+
+  it("takes 150 points for the extra clue and never drops a score below 0", () => {
+    expect(HINT_COST).toBe(150);
+    expect(applyHintCost(700, false)).toBe(700);
+    expect(applyHintCost(700, true)).toBe(550);
+    expect(applyHintCost(50, true)).toBe(0);
+    expect(applyHintCost(0, true)).toBe(0);
   });
 
   it("cleans guesses and refuses anything that isn't one word", () => {
@@ -53,8 +76,8 @@ describe("hot & cold rules", () => {
   });
 
   it("judges hits, ranks, cold words, and refuses non-words, repeats and forms without using a guess", () => {
-    expect(judgeGuess(tiny, tinyVocab, "Canvas", [])).toEqual({ word: "canvas", rank: 3, hit: false, left: 9 });
-    expect(judgeGuess(tiny, tinyVocab, "piano", ["canvas"])).toEqual({ word: "piano", rank: null, hit: false, left: 8 });
+    expect(judgeGuess(tiny, tinyVocab, "Canvas", [])).toEqual({ word: "canvas", rank: 3, hit: false, left: 11 });
+    expect(judgeGuess(tiny, tinyVocab, "piano", ["canvas"])).toEqual({ word: "piano", rank: null, hit: false, left: 10 });
     expect(judgeGuess(tiny, tinyVocab, "paint", []).hit).toBe(true);
     expect(judgeGuess(tiny, tinyVocab, "PAINTS", []).hit).toBe(true);
     expect(judgeGuess(tiny, tinyVocab, "painted", []).hit).toBe(true);
@@ -108,7 +131,34 @@ describe("hot & cold pack", () => {
       for (const [w, rank] of t.top!) expect(near[rank - 1]).toBe(w);
       expect(vocab.has(t.target!)).toBe(true);
       expect(t.category).toBeTruthy();
+      expect(t.letters).toBe(t.target!.length);
+      if (t.starter) {
+        const rank = near.indexOf(t.starter) + 1;
+        expect(rank).toBeGreaterThanOrEqual(80);
+        expect(rank).toBeLessThanOrEqual(180);
+        expect(t.starter.length).toBeGreaterThanOrEqual(4);
+        expect(t.starter).not.toBe(t.target);
+        expect(t.starter.includes(t.target!)).toBe(false);
+        expect(t.hits).not.toContain(t.starter);
+        expect(t.forms).not.toContain(t.starter);
+      }
+      if (t.hint) {
+        const rank = near.indexOf(t.hint) + 1;
+        expect(rank).toBeGreaterThanOrEqual(25);
+        expect(rank).toBeLessThanOrEqual(50);
+        expect(t.hint.length).toBeGreaterThanOrEqual(4);
+        expect(t.hint).not.toBe(t.target);
+        expect(t.hint.includes(t.target!)).toBe(false);
+        expect(t.hint).not.toBe(t.starter);
+        expect(t.hits).not.toContain(t.hint);
+        expect(t.forms).not.toContain(t.hint);
+      }
     }
+    expect(targets.filter((t) => t.starter).length).toBeGreaterThan(targets.length * 0.8);
+    expect(packById.has("apple")).toBe(false);
+    expect(packById.has("pyramid")).toBe(false);
+    expect(packById.has("cross")).toBe(false);
+    expect(packById.get("lamb")!.category).toBe("Food or drink");
   });
 });
 
@@ -135,16 +185,24 @@ describe("hot & cold game", () => {
     await db().execute(sql`update rooms set plan = ${JSON.stringify(plan)}::jsonb where code = ${r.code}`);
 
     let s = await rooms.getRoomState(guest, r.code);
-    expect(s.round?.prompt).toEqual({ category: "Food or drink", guesses: MAX_GUESSES });
+    const pancake = packById.get("pancake")!;
+    expect(s.round?.stageSeconds).toBe(90);
+    expect(s.round?.prompt).toEqual({
+      category: "Food or drink",
+      letters: 7,
+      starter: pancake.starter ?? null,
+      guesses: MAX_GUESSES,
+    });
     expect(JSON.stringify(s.round)).not.toContain("pancake");
+    if (pancake.hint) expect(JSON.stringify(s.round?.prompt)).not.toContain(pancake.hint);
 
     const guess = (who: typeof host, word: string) => rooms.move(who, r.code, { round: 1, stage: 0, input: word });
-    expect(await guess(host, "waffle")).toEqual({ word: "waffle", rank: 1, hit: false, left: 9 });
+    expect(await guess(host, "waffle")).toEqual({ word: "waffle", rank: 1, hit: false, left: 11 });
     await expect(guess(host, "waffle")).rejects.toThrow(/already tried/);
     await expect(guess(host, "wafflz")).rejects.toThrow(/word list/);
     const piano = (await guess(host, "piano")) as { rank: number | null; left: number };
-    expect(piano).toMatchObject({ rank: null, left: 8 });
-    expect(await guess(host, "Pancakes")).toMatchObject({ hit: true, rank: 0, left: 7 });
+    expect(piano).toMatchObject({ rank: null, left: 10 });
+    expect(await guess(host, "Pancakes")).toMatchObject({ hit: true, rank: 0, left: 9 });
     await expect(guess(host, "syrup")).rejects.toThrow(/already locked in/);
 
     // Host's history survives a refresh; the guest can't see it.
@@ -152,26 +210,39 @@ describe("hot & cold game", () => {
     expect(s.round?.yourAnswer).toBe("pancake");
     expect((s.round?.mine.guesses as { word: string }[]).map((g) => g.word)).toEqual(["waffle", "piano", "pancakes"]);
     s = await rooms.getRoomState(guest, r.code);
-    expect(s.round?.mine).toEqual({ guesses: [], left: 10, done: false });
+    expect(s.round?.mine).toMatchObject({ guesses: [], left: 12, done: false, hint: null });
     expect(s.round?.answeredIds).toEqual([s.players[0].id]);
 
-    // The guest uses all ten guesses without finding it, which locks in their closest and ends the round.
-    const words = ["piano", "car", "bread", "syrup", "cake", "tree", "river", "music", "chair", "dog"];
+    // Extra clue stays locked until the player is stuck. A cold first guess unlocks it.
+    await expect(rooms.move(guest, r.code, { round: 1, stage: 0, input: HINT_MOVE })).rejects.toThrow(/extra clue/i);
+    await guess(guest, "piano");
+    s = await rooms.getRoomState(guest, r.code);
+    expect(s.round?.mine).toMatchObject({ hintReady: true, hint: null, left: 11 });
+    const hinted = await rooms.move(guest, r.code, { round: 1, stage: 0, input: HINT_MOVE }) as { hint: string; left: number };
+    expect(hinted.hint).toBe(pancake.hint);
+    expect(hinted.left).toBe(11);
+    await expect(rooms.move(guest, r.code, { round: 1, stage: 0, input: HINT_MOVE })).rejects.toThrow(/already/);
+    s = await rooms.getRoomState(guest, r.code);
+    expect(s.round?.mine).toMatchObject({ hint: pancake.hint, left: 11 });
+    expect(JSON.stringify(s.round)).not.toContain("pancake");
+
+    // The guest uses the rest of the twelve guesses without finding it, which locks in their closest and ends the round.
+    const words = ["car", "bread", "syrup", "cake", "tree", "river", "music", "chair", "dog", "apple", "house"];
     for (const w of words) await guess(guest, w);
     s = await rooms.getRoomState(guest, r.code);
     expect(s.phase).toBe("reveal");
     const byId = new Map(s.reveal!.results.map((x) => [x.playerId, x]));
     const hostRes = byId.get(s.players[0].id)!;
     const guestRes = byId.get(s.players[1].id)!;
-    expect(hostRes.detail).toMatchObject({ hit: true, best: "pancake", guesses: 3 });
-    expect(hostRes.points).toBeGreaterThan(1000 + 70);
-    expect(guestRes.detail).toMatchObject({ hit: false, best: "syrup", rank: 4, guesses: 10 });
-    expect(guestRes.points).toBe(rankPoints(4));
+    expect(hostRes.detail).toMatchObject({ hit: true, best: "pancake", guesses: 3, hinted: false });
+    expect(hostRes.points).toBeGreaterThan(1000 + 90);
+    expect(guestRes.detail).toMatchObject({ hit: false, best: "syrup", rank: 4, guesses: 12, hinted: true, hintCost: HINT_COST });
+    expect(guestRes.points).toBe(rankPoints(4) - HINT_COST);
     expect(guestRes.raw).toBe("syrup");
     expect(s.reveal!.extra).toMatchObject({ target: "pancake", category: "Food or drink" });
     // The closest words skip plurals of words already shown (waffles is #2), and keep their real ranks.
     expect((s.reveal!.extra.top as unknown[]).slice(0, 2)).toEqual([{ word: "waffle", rank: 1 }, { word: "cakes", rank: 3 }]);
-    expect(s.players.map((p) => p.score)).toEqual([hostRes.points, rankPoints(4)]);
+    expect(s.players.map((p) => p.score)).toEqual([hostRes.points, rankPoints(4) - HINT_COST]);
 
     // Round 2 runs out of time with a guess or two in: best rank counts, no guesses scores 0.
     await rooms.nextRound(host, r.code);

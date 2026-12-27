@@ -571,8 +571,18 @@ dialog.sheet::backdrop { background: rgb(10 10 10 / 0.4); animation: fade-in 0.2
 .hotcold-prompt .clue { margin-bottom: 22px; }
 .hotcold-prompt .hotcold-target { color: var(--accent); }
 
+.hotcold-clues {
+  list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 8px 18px;
+}
+.hotcold-clues li { display: flex; flex-direction: column; gap: 2px; min-width: 7rem; }
+.hotcold-clue-k { font-size: 0.82rem; color: var(--muted); font-weight: 500; }
+.hotcold-clues li span:last-child { font-family: var(--font-title); font-stretch: 75%; font-weight: 560; font-size: 1.15rem; }
+
+.hotcold-hint-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+.hotcold-hint-row .btn { min-height: 40px; }
+
 .hotcold-left { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
-.hotcold-pips { display: inline-flex; gap: 4px; }
+.hotcold-pips { display: inline-flex; gap: 4px; flex-wrap: wrap; }
 .hotcold-pips span { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--rule-strong); transition: background 0.3s, border-color 0.3s; }
 .hotcold-pips span[data-used="true"] { background: var(--rule-strong); }
 
@@ -587,23 +597,30 @@ dialog.sheet::backdrop { background: rgb(10 10 10 / 0.4); animation: fade-in 0.2
 }
 .hotcold-meter[data-empty="true"] .hotcold-meter-fill { opacity: 0; }
 .hotcold-meter > .hint { margin-top: 10px; }
-.hotcold-meter-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 10px; animation: rise 0.45s var(--ease-out) both; }
+.hotcold-meter-read { display: grid; gap: 6px; margin-top: 10px; animation: rise 0.45s var(--ease-out) both; }
+.hotcold-best { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .hotcold-meter-word { font-family: var(--font-title); font-stretch: 75%; font-weight: 560; font-size: 1.5rem; line-height: 1.1; }
-.hotcold-meter-rank { font-variant-numeric: tabular-nums; color: var(--hc); font-weight: 600; }
-.hotcold-meter-label { margin-left: auto; font-size: 0.88rem; font-weight: 600; color: var(--hc); }
+.hotcold-meter-rank { font-variant-numeric: tabular-nums; color: var(--muted); font-weight: 500; font-size: 0.82rem; }
+.hotcold-meter-label { font-size: 1.05rem; font-weight: 650; color: var(--hc); }
+.hotcold-latest, .hotcold-trend { margin: 0; }
+.hotcold-latest { color: var(--muted); }
+.hotcold-latest .hotcold-meter-rank { margin-left: 8px; }
+.hotcold-trend { font-weight: 600; }
 
 .hotcold-history { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 6px; }
 .hotcold-history li {
-  display: grid; grid-template-columns: minmax(0, 9em) 1fr 4.5em; align-items: center; gap: 12px;
+  display: grid; grid-template-columns: minmax(0, 8em) 1fr 5.6em 3.4em; align-items: center; gap: 10px;
   padding: 7px 12px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--hc) 7%, var(--card));
   border: 1px solid color-mix(in srgb, var(--hc) 18%, var(--rule)); animation: rise 0.4s var(--ease-out) both;
 }
 .hotcold-history li[data-latest="true"] { border-color: color-mix(in srgb, var(--hc) 55%, var(--rule)); }
+.hotcold-history li[data-best="true"] { box-shadow: inset 3px 0 0 var(--hc); }
 .hotcold-history li[data-hit="true"] { background: color-mix(in srgb, var(--hc) 14%, var(--card)); }
 .hotcold-word { font-size: 1.02rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hotcold-bar { height: 6px; border-radius: 999px; background: color-mix(in srgb, var(--rule) 70%, transparent); overflow: hidden; }
 .hotcold-bar span { display: block; height: 100%; width: calc(var(--heat, 0) * 1%); min-width: 4px; border-radius: 999px; background: var(--hc); transform-origin: left; animation: grow 0.7s var(--ease-out) both; }
-.hotcold-rank { font-variant-numeric: tabular-nums; font-size: 0.9rem; color: var(--hc); text-align: right; font-weight: 600; }
+.hotcold-heat { font-weight: 650; color: var(--hc); }
+.hotcold-rank { font-variant-numeric: tabular-nums; font-size: 0.78rem; color: var(--muted); text-align: right; font-weight: 500; }
 .results .hotcold-rank { font-size: 0.85rem; }
 .locked-answer .hotcold-rank { font-size: 1rem; margin-left: 6px; }
 
@@ -619,8 +636,9 @@ dialog.sheet::backdrop { background: rgb(10 10 10 / 0.4); animation: fade-in 0.2
   display: inline-grid; place-items: center; background: var(--hc); color: var(--card);
 }
 @media (max-width: 520px) {
-  .hotcold-history li { grid-template-columns: minmax(0, 1fr) 30% 4.2em; gap: 10px; }
+  .hotcold-history li { grid-template-columns: minmax(0, 1fr) 22% 5.2em 3em; gap: 8px; }
   .hotcold-meter-word { font-size: 1.3rem; }
+  .hotcold-clues { gap: 10px 14px; }
 }
 
 /* ---- herd mode ---- */

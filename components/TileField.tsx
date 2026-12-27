@@ -9,7 +9,7 @@ type Word = { text: string; col: number; row: number; down?: boolean; mode: stri
 const WORDS: Word[] = [
   { text: "SEASONING", col: 0, row: 2, mode: "chainle" }, // salt + pepper
   { text: "PLATYPUS", col: 2, row: 0, down: true, mode: "krillion" }, // a mammal, Deep cut
-  { text: "DOG", col: 4, row: 1, down: true, mode: "hotcold" }, // #1 when the word is cat
+  { text: "DOG", col: 4, row: 1, down: true, mode: "hotcold" }, // Burning when the word is cat
   { text: "APPLE", col: 1, row: 5, mode: "herd" }, // a red fruit
   { text: "WARM", col: 7, row: 4, down: true, mode: "ladder" }, // cold to warm
 ];

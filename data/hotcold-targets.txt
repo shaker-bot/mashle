@@ -3,10 +3,13 @@
 # Family-friendly, well known, not too abstract. Mostly concrete nouns, plus some verbs and adjectives
 # for harder rounds. Avoid hot/cold/warm (confusing in this game), words with a rude second meaning, and words
 # whose main sense in news text is something else (fox the TV network, star the celebrity): the neighbours
-# come from news text, so check the printed neighbours after a rebuild.
+# come from news text, so check the printed neighbours after a rebuild. Retired for that reason: apple
+# (computers), pyramid (schemes), cross (across / football). Lamb, olive, fig and donkey stay, filed
+# under the sense their neighbours follow.
 # Run scripts/build_hotcold.py after editing.
 
 ## An animal
+donkey
 dog
 cat
 horse
@@ -113,7 +116,6 @@ reindeer
 mammoth
 
 ## Food or drink
-apple
 banana
 orange
 lemon
@@ -137,6 +139,9 @@ milk
 honey
 sugar
 salt
+lamb
+olive
+fig
 pepper
 rice
 pasta
@@ -339,7 +344,6 @@ bridge
 tower
 school
 library
-hospital
 airport
 museum
 kitchen
@@ -472,7 +476,6 @@ map
 compass
 camera
 telephone
-computer
 television
 radio
 guitar
@@ -918,10 +921,8 @@ striped
 ark
 angel
 apostle
-lamb
 temple
 altar
-cross
 disciple
 miracle
 prayer
@@ -930,9 +931,6 @@ sermon
 prophecy
 flood
 plague
-olive
-fig
-donkey
 serpent
 tomb
 resurrection
@@ -957,7 +955,6 @@ cathedral
 
 ## Something from history
 pharaoh
-pyramid
 mummy
 gladiator
 emperor
@@ -1077,6 +1074,7 @@ matrix
 vector
 
 ## Computers and technology
+computer
 software
 hardware
 internet
@@ -1188,6 +1186,7 @@ purse
 handbag
 
 ## A place to go
+hospital
 courthouse
 factory
 warehouse

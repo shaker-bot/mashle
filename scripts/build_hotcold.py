@@ -22,11 +22,15 @@ Output:
     top    the 10 closest words shown in the reveal, as [word, rank] (skipping plurals of words already shown,
            and a few words not for a family room).
     forms  words built on the target (painter for paint); the game refuses them with a hint, using no guess.
+    letters  length of the secret, shown at the start of the round.
+    starter  a related word from ranks 80 to 180, labelled as related, not the answer. Omitted if none is safe.
+    hint     a closer related word from ranks 25 to 50, for the optional extra clue. Omitted if none is safe.
     words  (_vocab only) every accepted guess, most common first: real words among GloVe's top VOCAB_SIZE,
            minus blocked words. A real word outside a target's near list is "cold".
 
 Usage:
   python3 -I scripts/build_hotcold.py --glove /tmp/hotcold-dl/glove300.gz --words /tmp/hotcold-dl/words/package/index.json
+  python3 -I scripts/build_hotcold.py --refresh-clues   # add letters/starter/hint to the current pack, no GloVe
 """
 import argparse
 import gzip
@@ -45,6 +49,19 @@ VOCAB_SIZE = 60000  # GloVe lines (most frequent first) that can be guesses; pas
 TOP_K = 1000  # ranked words kept per target; anything further is "cold"
 FORM_SIM = 0.4  # a word built on the target this close is a "form" (paint -> painter); further, a plain word (moth -> mother)
 DERIVED = ("er", "ers", "ing", "ings", "ed", "y", "ie", "ies", "ish", "ness", "ful", "less", "ly", "like", "ier", "iest", "ily", "s", "es")
+STARTER_RANKS = (80, 180)  # middle of the near list: a neighbourhood, not a synonym
+HINT_RANKS = (25, 50)  # closer than the starter, still not the answer
+COMMON_CUTOFF = 18000  # prefer everyday words: GloVe frequency rank under this
+FILLER_CUTOFF = 1200  # skip ultra-common news words such as "show", "named", "today"
+# News-text filler that shows up near almost everything and doesn't point at a neighbourhood.
+GENERIC = set("""
+time times year years day days week weeks month months people person way ways thing things part parts
+good great little right left long high small large early later next last first many much even still
+also just only well back area areas city world life home work place point case fact kind sort type
+number group state country government company family years using taken take come came going went
+make made making want wants tell told think thought know known look looking looked
+girl boy man woman men women child children guy guys kid kids
+""".split())
 
 # On top of Chainle's list: rude or adult words that can't be guessed at all (they're "not a word").
 BLOCKED = CHAINLE_BLOCKED | set("""
@@ -172,7 +189,57 @@ def reveal_top(near, n=10):
     return out
 
 
-def build_target(t, category, words, vecs, index, cand_mask):
+def safe_clue(w, target, blocked):
+    """A related word we can show: everyday length, not the secret, not built on it, not a reveal-hidden word."""
+    if len(w) < 4 or w == target or w in blocked or w in HIDDEN or w in GENERIC:
+        return False
+    if target in w or w in target:
+        return False
+    return True
+
+
+def pick_clue(near, ranks, target, blocked, freq, skip=(), everyday=(), allow_filler=False):
+    """A safe word in the rank band, or None. `skip` keeps the hint different from the starter."""
+    lo, hi = ranks
+    skip = set(skip)
+    everyday = set(everyday)
+    cands = []
+    for rank in range(lo, hi + 1):
+        if rank > len(near):
+            break
+        w = near[rank - 1]
+        if w in skip or not safe_clue(w, target, blocked):
+            continue
+        f = freq.get(w, 10**9)
+        if not allow_filler and f < FILLER_CUTOFF:
+            continue
+        # Prefer other secrets in the same category, then common words, then closer ranks.
+        cands.append((0 if w in everyday else 1, 0 if f < COMMON_CUTOFF else 1, rank, f, w))
+    if not cands:
+        return None if allow_filler else pick_clue(near, ranks, target, blocked, freq, skip, everyday, True)
+    cands.sort()
+    return cands[0][4]
+
+
+def add_clues(item, freq, everyday=()):
+    near = item["near"].split() if isinstance(item["near"], str) else item["near"]
+    blocked = set(item.get("hits") or []) | set(item.get("forms") or [])
+    target = item["target"]
+    starter = pick_clue(near, STARTER_RANKS, target, blocked, freq, everyday=everyday)
+    hint = pick_clue(near, HINT_RANKS, target, blocked, freq, skip=(starter,) if starter else (), everyday=everyday)
+    item["letters"] = len(target)
+    if starter:
+        item["starter"] = starter
+    else:
+        item.pop("starter", None)
+    if hint:
+        item["hint"] = hint
+    else:
+        item.pop("hint", None)
+    return item
+
+
+def build_target(t, category, words, vecs, index, cand_mask, everyday=()):
     sims = vecs @ vecs[index[t]]
     verb = category.startswith("An action")
     adjective = category.startswith("A describing")
@@ -203,7 +270,7 @@ def build_target(t, category, words, vecs, index, cand_mask):
     # Hit forms further off than the scan went (rare) still count.
     hits += [w for w in exact_hits if w in index and w not in hits and w != t]
     top = reveal_top(near)
-    return {
+    item = {
         "id": t,
         "target": t,
         "category": category,
@@ -212,21 +279,11 @@ def build_target(t, category, words, vecs, index, cand_mask):
         "hits": sorted(hits),
         "forms": sorted(forms),
     }
+    freq = {w: i for i, w in enumerate(words)}
+    return add_clues(item, freq, everyday)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--glove", required=True)
-    ap.add_argument("--words", required=True)
-    ap.add_argument("--show", type=int, default=12, help="neighbours to print per target, for checking by eye")
-    args = ap.parse_args()
-    english = set(json.load(open(args.words)))
-    words, vecs = load(args.glove, english)
-    index = {w: i for i, w in enumerate(words)}
-    # Near-list candidates: real words of 3+ letters that aren't function words (ox and tv aside, 1-2 letter
-    # words are mostly abbreviations). They can all still be guessed; they're just never ranked.
-    cand_mask = np.array([len(w) >= 3 and w not in STOPWORDS for w in words])
-
+def load_targets():
     targets = []
     seen = set()
     category = None
@@ -248,24 +305,83 @@ def main():
             continue
         seen.add(t)
         targets.append((t, category))
+    return targets
 
-    missing = [t for t, _ in targets if t not in index]
-    if missing:
-        raise SystemExit(f"targets not in the vocabulary: {missing}")
-    items = [{"id": "_vocab", "words": " ".join(words)}]
-    for t, category in targets:
-        item = build_target(t, category, words, vecs, index, cand_mask)
-        items.append(item)
-        if args.show:
-            print(f"{t:>14}: {' '.join(item['near'].split()[: args.show])}  | hits {item['hits']} forms {item['forms']}")
 
+def write_pack(items, target_count, word_count):
     out = os.path.join(ROOT, "data", "packs", "hotcold.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w") as f:
         f.write("[\n")
         f.write(",\n".join(json.dumps(it, separators=(",", ":")) for it in items))
         f.write("\n]\n")
-    print(f"{len(targets)} targets, {len(words)} accepted words, {os.path.getsize(out) / 1e6:.1f} MB -> {out}")
+    print(f"{target_count} targets, {word_count} accepted words, {os.path.getsize(out) / 1e6:.1f} MB -> {out}")
+
+
+def refresh_clues(show):
+    """Rebuild letters/starter/hint (and categories) from the current pack and targets file, without GloVe."""
+    path = os.path.join(ROOT, "data", "packs", "hotcold.json")
+    pack = json.load(open(path))
+    vocab = next(p["words"] for p in pack if p["id"] == "_vocab").split()
+    freq = {w: i for i, w in enumerate(vocab)}
+    by_id = {p["id"]: p for p in pack if p["id"] != "_vocab"}
+    items = [next(p for p in pack if p["id"] == "_vocab")]
+    missing = []
+    targets = load_targets()
+    by_category = {}
+    for t, category in targets:
+        by_category.setdefault(category, set()).add(t)
+    for t, category in targets:
+        item = by_id.get(t)
+        if not item:
+            missing.append(t)
+            continue
+        item["category"] = category
+        add_clues(item, freq, by_category.get(category, ()))
+        items.append(item)
+        if show:
+            print(f"{t:>14}: starter {item.get('starter', '-'):<14} hint {item.get('hint', '-'):<14}  | {item['near'].split()[:show]}")
+    if missing:
+        raise SystemExit(f"targets missing from the pack (rebuild with GloVe): {missing}")
+    write_pack(items, len(items) - 1, len(vocab))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--glove")
+    ap.add_argument("--words")
+    ap.add_argument("--refresh-clues", action="store_true", help="add letters/starter/hint to the current pack")
+    ap.add_argument("--show", type=int, default=12, help="neighbours to print per target, for checking by eye")
+    args = ap.parse_args()
+    if args.refresh_clues:
+        refresh_clues(args.show)
+        return
+    if not args.glove or not args.words:
+        raise SystemExit("need --glove and --words, or --refresh-clues")
+    english = set(json.load(open(args.words)))
+    words, vecs = load(args.glove, english)
+    index = {w: i for i, w in enumerate(words)}
+    # Near-list candidates: real words of 3+ letters that aren't function words (ox and tv aside, 1-2 letter
+    # words are mostly abbreviations). They can all still be guessed; they're just never ranked.
+    cand_mask = np.array([len(w) >= 3 and w not in STOPWORDS for w in words])
+
+    targets = load_targets()
+
+    missing = [t for t, _ in targets if t not in index]
+    if missing:
+        raise SystemExit(f"targets not in the vocabulary: {missing}")
+    items = [{"id": "_vocab", "words": " ".join(words)}]
+    by_category = {}
+    for t, category in targets:
+        by_category.setdefault(category, set()).add(t)
+    for t, category in targets:
+        item = build_target(t, category, words, vecs, index, cand_mask, by_category.get(category, ()))
+        items.append(item)
+        if args.show:
+            near = item["near"].split()[: args.show]
+            print(f"{t:>14}: {' '.join(near)}  | starter {item.get('starter', '-')} hint {item.get('hint', '-')} hits {item['hits']} forms {item['forms']}")
+
+    write_pack(items, len(targets), len(words))
 
 
 if __name__ == "__main__":

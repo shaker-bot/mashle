@@ -58,7 +58,7 @@ export default function Home() {
 const GAMES: { mode: Mode; how: string; example: React.ReactNode }[] = [
   { mode: "krillion", how: "Name something that fits the clue. Rarer answers score more.", example: <>A mammal: <b>platypus</b> is a Deep Cut, worth 85.</> },
   { mode: "chainle", how: "Find one word that links all the clue words.", example: <>Salt and pepper: <b>seasoning</b> scores 1,000.</> },
-  { mode: "hotcold", how: "Guess the secret word. Each guess shows how close you are.", example: <>An animal: <b>dog</b> ranks #1 when the secret word is cat.</> },
+  { mode: "hotcold", how: "Guess the secret word. You start with the category, the length, and a related word.", example: <>Food or drink, 7 letters: <b>waffle</b> is Burning when the secret word is pancake.</> },
   { mode: "herd", how: "Give the answer most of the room will give.", example: <>Name a red fruit: <b>apple</b> is the likely crowd pick.</> },
   { mode: "ladder", how: "Change one letter at a time to reach the end word.", example: <><b>Cold</b> to <b>warm</b> in four steps.</> },
   { mode: "fakedef", how: "Write a fake meaning for a rare word, then spot the real one.", example: <><b>Gongoozler</b>: a person who enjoys watching canal boats.</> },
